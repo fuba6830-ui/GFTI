@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>工业线缆 | 特种电缆·电子线束·汽车线束 | GTFI</title>
+  <meta name="google" content="notranslate">
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #1E293B; background: #F8FAFC; line-height:1.6; }
+    .container { max-width: 1400px; margin:0 auto; padding:0 24px; }
+    .btn { display:inline-block; padding:14px 36px; border-radius:50px; font-weight:700; font-size:1rem; cursor:pointer; text-align:center; transition:all 0.3s; border:none; }
+    .btn-primary { background:linear-gradient(105deg,#3B82F6,#2563EB); color:#fff; box-shadow:0 8px 25px rgba(59,130,246,0.35); }
+    .btn-primary:hover { transform:translateY(-4px); box-shadow:0 15px 30px rgba(59,130,246,0.45); }
+    .btn-outline { border:2px solid #3B82F6; color:#3B82F6; background:transparent; }
+    .btn-outline:hover { background:#3B82F6; color:#fff; transform:translateY(-2px); }
+    .btn-success { background:linear-gradient(105deg,#10B981,#059669); color:#fff; box-shadow:0 8px 25px rgba(16,185,129,0.35); }
+    .btn-success:hover { transform:translateY(-4px); box-shadow:0 15px 30px rgba(16,185,129,0.45); }
+    header { background:rgba(255,255,255,0.95); backdrop-filter:blur(12px); box-shadow:0 2px 20px rgba(0,0,0,0.05); position:sticky; top:0; z-index:100; border-bottom:1px solid rgba(59,130,246,0.1); }
+    .nav-wrapper { display:flex; justify-content:space-between; align-items:center; padding:14px 0; flex-wrap:wrap; gap:12px; }
+    .logo-main { font-size:24px; font-weight:800; background:linear-gradient(135deg,#0F172A,#3B82F6); -webkit-background-clip:text; background-clip:text; color:transparent; }
+    .logo-main span { background:none; color:#3B82F6; }
+    .logo-chinese { font-size:14px; font-weight:600; color:#3B82F6; }
+    .nav-right { display:flex; align-items:center; gap:20px; }
+    .goog-te-gadget-simple { background:#F1F5F9 !important; border:none !important; border-radius:40px !important; padding:6px 16px !important; font-family:inherit !important; font-size:14px !important; font-weight:600 !important; }
+    .goog-te-gadget-simple .goog-te-menu-value span { color:#1E293B !important; }
+    .goog-te-gadget-simple img { display:none !important; }
+    .goog-te-banner-frame.skiptranslate, .goog-te-balloon-frame { display:none !important; }
+    body { top:0px !important; }
+    nav ul { display:flex; gap:32px; list-style:none; align-items:center; }
+    nav a { font-weight:600; color:#1E293B; text-decoration:none; cursor:pointer; }
+    nav a:hover { color:#2563EB; }
+    .mobile-menu-btn { display:none; background:none; border:none; font-size:28px; cursor:pointer; }
+    .breadcrumb { background:#F1F5F9; padding:16px 0; font-size:0.9rem; color:#475569; }
+    .breadcrumb a { color:#3B82F6; }
+    .breadcrumb a:hover { text-decoration:underline; }
+    .product-main { padding:50px 0; }
+    .product-grid { display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:start; }
+    .product-gallery .main-image { width:100%; border-radius:24px; overflow:hidden; box-shadow:0 20px 40px rgba(0,0,0,0.08); background:#EFF6FF; }
+    .product-gallery .main-image img { width:100%; height:auto; display:block; }
+    .thumbnails { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-top:16px; }
+    .thumbnails img { width:100%; height:80px; object-fit:cover; border-radius:12px; cursor:pointer; border:2px solid transparent; transition:0.2s; }
+    .thumbnails img:hover { border-color:#3B82F6; }
+    @media (max-width:600px){ .thumbnails { grid-template-columns:repeat(2,1fr); } }
+    .product-info h1 { font-size:2.8rem; font-weight:800; color:#0F172A; margin-bottom:12px; }
+    .product-info .subtitle { font-size:1.2rem; color:#475569; margin-bottom:20px; border-left:4px solid #3B82F6; padding-left:16px; }
+    .price-area { background:linear-gradient(135deg,#F8FAFC,#EFF6FF); border-radius:20px; padding:20px 24px; margin:20px 0; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; }
+    .price-area .price { font-size:2rem; font-weight:800; color:#0F172A; }
+    .price-area .price small { font-size:1rem; font-weight:400; color:#64748B; }
+    .product-description p { margin-bottom:16px; color:#334155; }
+    .brand-mini {
+      background:linear-gradient(135deg,#F8FAFC,#EFF6FF);
+      border-radius:16px;
+      padding:20px 24px;
+      margin:20px 0;
+      border-left:4px solid #3B82F6;
+    }
+    .brand-mini h4 { font-size:1rem; color:#0F172A; margin-bottom:6px; }
+    .brand-mini h4 i { color:#3B82F6; margin-right:8px; }
+    .brand-mini p { font-size:0.9rem; color:#475569; line-height:1.7; margin:0; }
+    .specs-table { width:100%; border-collapse:collapse; margin:20px 0; font-size:0.85rem; }
+    .specs-table th { background:#F1F5F9; padding:10px 10px; text-align:left; font-weight:700; color:#0F172A; border-bottom:2px solid #E2E8F0; }
+    .specs-table td { padding:8px 10px; border-bottom:1px solid #E2E8F0; vertical-align:middle; }
+    .specs-table tr:hover { background:#F8FAFC; }
+    .specs-table .badge { display:inline-block; background:#DBEAFE; color:#1E40AF; padding:1px 8px; border-radius:12px; font-size:0.7rem; font-weight:600; margin-right:3px; }
+    .specs-table .badge.ul { background:#D1FAE5; color:#065F46; }
+    .specs-table .badge.ccc { background:#FEF3C7; color:#92400E; }
+    .specs-table .badge.iso { background:#E0E7FF; color:#3730A3; }
+    @media (max-width:768px){ .specs-table { font-size:0.7rem; } .specs-table th, .specs-table td { padding:4px 6px; } }
+    .section-title { font-size:1.5rem; margin-top:30px; margin-bottom:15px; color:#0F172A; border-bottom:2px solid #E2E8F0; padding-bottom:8px; }
+    /* 醒目提示条 */
+    .custom-notice {
+      background:linear-gradient(135deg,#DBEAFE,#EFF6FF);
+      border:2px solid #3B82F6;
+      border-radius:16px;
+      padding:16px 20px;
+      margin:15px 0 20px 0;
+      display:flex;
+      align-items:center;
+      gap:14px;
+      flex-wrap:wrap;
+    }
+    .custom-notice .icon { font-size:2.4rem; line-height:1; }
+    .custom-notice .content { flex:1; }
+    .custom-notice .content .title { font-weight:700; color:#1E40AF; font-size:1.1rem; }
+    .custom-notice .content .desc { color:#1E293B; font-size:0.95rem; }
+    .custom-notice .content .desc strong { color:#3B82F6; }
+    .custom-notice .btn-link { background:#3B82F6; color:white; padding:8px 24px; border-radius:40px; text-decoration:none; font-weight:600; font-size:0.9rem; white-space:nowrap; transition:0.2s; }
+    .custom-notice .btn-link:hover { background:#2563EB; }
+    @media (max-width:600px){ .custom-notice { flex-direction:column; align-items:stretch; text-align:center; } .custom-notice .btn-link { text-align:center; } }
+    .video-section { margin:30px 0; }
+    .video-wrapper { position:relative; padding-bottom:56.25%; height:0; overflow:hidden; border-radius:20px; background:#000; box-shadow:0 12px 30px rgba(0,0,0,0.1); }
+    .video-wrapper iframe { position:absolute; top:0; left:0; width:100%; height:100%; border:0; }
+    .video-section h4 { font-size:1.4rem; margin-bottom:12px; }
+    .video-section h4 i { font-size:2rem; color:#3B82F6; margin-right:8px; }
+    .action-buttons { display:flex; gap:16px; flex-wrap:wrap; margin:30px 0; }
+    .action-buttons .btn { flex:1; min-width:180px; }
+    .features-bar { background:white; padding:40px 0; border-top:1px solid #E2E8F0; border-bottom:1px solid #E2E8F0; }
+    .features-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:30px; text-align:center; }
+    .feature-item i { font-size:36px; color:#3B82F6; margin-bottom:12px; }
+    .feature-item h4 { font-size:1.1rem; margin-bottom:6px; color:#0F172A; }
+    .feature-item p { font-size:0.85rem; color:#64748B; }
+    .inquiry-section { background:linear-gradient(135deg,#F8FAFC,#EFF6FF); padding:60px 0; border-radius:48px; margin:40px 0; }
+    .inquiry-form { max-width:700px; margin:0 auto; background:white; padding:40px; border-radius:36px; box-shadow:0 20px 40px rgba(0,0,0,0.05); }
+    .inquiry-form h2 { text-align:center; margin-bottom:30px; }
+    .form-group { margin-bottom:20px; }
+    .form-group label { display:block; font-weight:500; margin-bottom:6px; font-size:0.95rem; }
+    .form-group input, .form-group textarea, .form-group select { width:100%; padding:14px 18px; border:1.5px solid #E2E8F0; border-radius:18px; font-size:1rem; transition:0.2s; background:#FAFDFF; }
+    .form-group input:focus, .form-group textarea:focus, .form-group select:focus { border-color:#3B82F6; outline:none; box-shadow:0 0 0 4px rgba(59,130,246,0.1); }
+    .checkbox-group { display:flex; align-items:center; gap:10px; margin-top:8px; }
+    .checkbox-group input[type="checkbox"] { width:18px; height:18px; }
+    .submit-btn { width:100%; padding:16px; background:linear-gradient(105deg,#3B82F6,#2563EB); color:white; border:none; border-radius:40px; font-weight:700; font-size:1.1rem; cursor:pointer; transition:0.2s; }
+    .submit-btn:hover { transform:translateY(-2px); box-shadow:0 12px 25px rgba(59,130,246,0.3); }
+    .related-products { padding:60px 0; }
+    .related-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:30px; }
+    .related-card { background:white; border-radius:20px; padding:24px; text-align:center; box-shadow:0 6px 14px rgba(0,0,0,0.04); transition:0.3s; border:1px solid #E2E8F0; }
+    .related-card:hover { transform:translateY(-6px); box-shadow:0 16px 30px rgba(0,0,0,0.08); }
+    .related-card i { font-size:40px; color:#3B82F6; margin-bottom:12px; }
+    .related-card h4 { font-size:1.1rem; margin-bottom:6px; }
+    .related-card p { font-size:0.8rem; color:#64748B; }
+    footer { background:#0F172A; color:#94A3B8; padding:40px 0 20px; margin-top:40px; }
+    .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:30px; }
+    .footer-grid h4 { color:white; margin-bottom:16px; }
+    .footer-grid ul { list-style:none; }
+    .footer-grid ul li { margin-bottom:8px; }
+    .footer-grid a { color:#94A3B8; text-decoration:none; }
+    .footer-grid a:hover { color:#3B82F6; }
+    .brand-note { font-size:0.75rem; opacity:0.7; margin-top:8px; }
+    .footer-bottom { text-align:center; padding-top:20px; border-top:1px solid #2D3A5E; margin-top:20px; font-size:0.8rem; }
+    .footer-legal-links { display:flex; gap:20px; justify-content:center; margin-top:10px; flex-wrap:wrap; }
+    .footer-legal-links a { color:#94A3B8; text-decoration:none; cursor:pointer; }
+    .footer-legal-links a:hover { color:#3B82F6; }
+    .video-modal { display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.85); z-index:9999; justify-content:center; align-items:center; padding:40px; }
+    .video-modal.show { display:flex; }
+    .video-modal-content { background:#1E293B; border-radius:28px; max-width:900px; width:100%; max-height:90vh; overflow-y:auto; padding:30px; position:relative; }
+    .video-modal-close { position:absolute; top:15px; right:20px; font-size:32px; color:white; cursor:pointer; background:none; border:none; }
+    .video-modal-close:hover { color:#3B82F6; }
+    .video-modal-grid { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-top:20px; }
+    .video-modal-item { background:#2D3748; border-radius:16px; overflow:hidden; cursor:pointer; transition:0.2s; }
+    .video-modal-item:hover { transform:scale(1.02); }
+    .video-modal-item img { width:100%; height:120px; object-fit:cover; }
+    .video-modal-item .info { padding:12px; color:#E2E8F0; }
+    .video-modal-item .info h4 { font-size:0.95rem; color:white; margin-bottom:4px; }
+    .video-modal-item .info p { font-size:0.8rem; color:#94A3B8; }
+    .contact-methods { margin-top:20px; }
+    .method { display:flex; align-items:center; gap:14px; margin-bottom:12px; background:white; padding:12px 20px; border-radius:60px; transition:0.2s; box-shadow:0 2px 8px rgba(0,0,0,0.04); }
+    .method:hover { transform:translateX(6px); box-shadow:0 6px 16px rgba(0,0,0,0.08); }
+    .method i { font-size:20px; color:#3B82F6; width:28px; text-align:center; }
+    .method a { color:inherit; text-decoration:none; font-weight:500; }
+    .method a:hover { color:#3B82F6; }
+    @media (max-width:768px){
+      .mobile-menu-btn { display:block; }
+      nav ul { display:none; position:absolute; top:100%; left:0; right:0; background:white; flex-direction:column; padding:20px; box-shadow:0 12px 20px rgba(0,0,0,0.1); border-radius:0 0 24px 24px; }
+      nav ul.active { display:flex; }
+      .product-grid { grid-template-columns:1fr; gap:30px; }
+      .product-info h1 { font-size:2rem; }
+      .price-area { flex-direction:column; align-items:flex-start; gap:10px; }
+      .action-buttons .btn { flex:1 1 100%; }
+      .footer-grid { grid-template-columns:1fr; }
+      .video-modal { padding:20px; }
+      .video-modal-grid { grid-template-columns:1fr; }
+      .specs-table { font-size:0.65rem; }
+    }
+    .skiptranslate iframe { display:none; }
+    .notranslate { transition:none; }
+    #translate-status { font-size:0.8rem; color:#94A3B8; margin-left:8px; }
+    #translate-status.error { color:#ef4444; }
+    #translate-status.success { color:#10B981; }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container nav-wrapper">
+    <div>
+      <div class="logo-main notranslate">GTFI · <span>Great Third Front Industry</span></div>
+      <div class="logo-chinese notranslate">大三线工业</div>
+    </div>
+    <div class="nav-right">
+      <div id="google_translate_element" style="display:inline-block;"></div>
+      <span id="translate-status">Loading...</span>
+      <button class="mobile-menu-btn" onclick="toggleMenu()"><i class="fas fa-bars"></i></button>
+    </div>
+    <nav>
+      <ul id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#products">Products</a></li>
+        <li><a href="index.html#factory">OEM & Factory</a></li>
+        <li><a href="index.html#contact">Inquiry</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="breadcrumb">
+  <div class="container">
+    <a href="index.html">Home</a> &gt; <a href="index.html#products">Products</a> &gt; <strong>工业线缆 · Industrial Cable</strong>
+  </div>
+</div>
+
+<section class="product-main">
+  <div class="container">
+    <div class="product-grid">
+      <!-- 左列：图片+视频 -->
+      <div class="product-gallery">
+        <div class="main-image">
+          <img src="https://picsum.photos/800/600?random=501" alt="Industrial Cable" id="mainImg">
+        </div>
+        <div class="thumbnails">
+          <img src="https://picsum.photos/200/150?random=511" alt="view1" onclick="document.getElementById('mainImg').src=this.src">
+          <img src="https://picsum.photos/200/150?random=512" alt="view2" onclick="document.getElementById('mainImg').src=this.src">
+          <img src="https://picsum.photos/200/150?random=513" alt="view3" onclick="document.getElementById('mainImg').src=this.src">
+          <img src="https://picsum.photos/200/150?random=514" alt="view4" onclick="document.getElementById('mainImg').src=this.src">
+          <img src="https://picsum.photos/200/150?random=515" alt="view5" onclick="document.getElementById('mainImg').src=this.src">
+          <img src="https://picsum.photos/200/150?random=516" alt="view6" onclick="document.getElementById('mainImg').src=this.src">
+          <img src="https://picsum.photos/200/150?random=517" alt="view7" onclick="document.getElementById('mainImg').src=this.src">
+          <img src="https://picsum.photos/200/150?random=518" alt="view8" onclick="document.getElementById('mainImg').src=this.src">
+          <img src="https://picsum.photos/200/150?random=519" alt="view9" onclick="document.getElementById('mainImg').src=this.src">
+        </div>
+        <div class="video-section">
+          <h4><i class="fas fa-play-circle"></i> Product Video</h4>
+          <div class="video-wrapper">
+            <iframe src="https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?rel=0" allowfullscreen></iframe>
+          </div>
+          <div style="margin-top:12px; text-align:right;">
+            <button onclick="openVideoModal()" style="background:none; border:none; color:#3B82F6; font-weight:600; font-size:1rem; cursor:pointer;">
+              <i class="fas fa-plus-circle"></i> More Videos
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 右列：产品信息 -->
+      <div class="product-info">
+        <h1>工业线缆 · Industrial Cable</h1>
+        <div class="subtitle">特种电缆 · 电子线束 · 机器人线束 · 汽车/摩托车线束</div>
+
+        <!-- 认证标识 -->
+        <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:20px;">
+          <span style="background:#DBEAFE; color:#1E40AF; padding:4px 14px; border-radius:30px; font-size:0.8rem; font-weight:600;">CE</span>
+          <span style="background:#D1FAE5; color:#065F46; padding:4px 14px; border-radius:30px; font-size:0.8rem; font-weight:600;">RoHS</span>
+          <span style="background:#DBEAFE; color:#1E40AF; padding:4px 14px; border-radius:30px; font-size:0.8rem; font-weight:600;">UL</span>
+          <span style="background:#FEF3C7; color:#92400E; padding:4px 14px; border-radius:30px; font-size:0.8rem; font-weight:600;">3C</span>
+          <span style="background:#E0E7FF; color:#3730A3; padding:4px 14px; border-radius:30px; font-size:0.8rem; font-weight:600;">ISO9001</span>
+        </div>
+
+        <div class="price-area">
+          <div><span class="price">$0.1</span> <small>起 / 米 · 条</small></div>
+          <span style="color:#10B981; font-weight:600;"><i class="fas fa-check-circle"></i> OEM定制</span>
+        </div>
+
+        <div class="product-description">
+          <p>GTFI 工业线缆产品线整合特种电缆与精密线束两大板块，涵盖高柔拖链电缆、工业机器人电缆、重工卷盘电缆、耐高温特种电缆、新能源储能电缆、电子线束、机器人线束、汽车/摩托车线束等全系列产品。产品通过CE、RoHS、UL、3C、ISO9001等多项国际认证，广泛应用于数控机床、工业机器人、港口机械、矿山设备、新能源汽车、自动化产线等领域。</p>
+          <p>支持全系列定制：可根据客户图纸、样品或需求定制线缆规格、长度、连接器类型、护套材质等。专业团队提供从设计到量产的一站式服务。</p>
+        </div>
+
+        <!-- 品牌故事模块 -->
+        <div class="brand-mini">
+          <h4><i class="fas fa-industry"></i> GTFI · 大三线工业</h4>
+          <p>源自1964年国家大三线建设，数十年的重型工业积累形成了严格的加工标准与持久的工匠精神。我们传承这份工业遗产，专注于为全球工业客户提供可靠的机械制造与精密加工服务。</p>
+        </div>
+
+        <!-- ===== 一、特种电缆系列 ===== -->
+        <h2 class="section-title">一、特种电缆系列</h2>
+
+        <!-- 醒目提示条 -->
+        <div class="custom-notice">
+          <div class="icon">📋</div>
+          <div class="content">
+            <div class="title">篇幅有限，规格未能全部表现</div>
+            <div class="desc">若有其余规格需求，请下方联系 — <strong>你想要的，我们都有</strong></div>
+          </div>
+          <a href="#inquiry" class="btn-link">立即询盘 →</a>
+        </div>
+
+        <table class="specs-table">
+          <thead>
+            <tr>
+              <th>型号</th>
+              <th>特性</th>
+              <th>应用场景</th>
+              <th>认证</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>G610</td><td>高柔PVC拖链，1200万次弯曲</td><td>木工机械、输送系统</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>GP609</td><td>高柔PVC拖链屏蔽</td><td>需要屏蔽的工业控制</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>GP689</td><td>高柔PVC双绞屏蔽</td><td>数据信号传输</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>G669/GP669</td><td>高柔PVC伺服电缆</td><td>伺服系统、包装机械</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>GD610</td><td>高柔PVC动力电缆</td><td>起重机、木工机械</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>GDP609</td><td>高柔PVC动力屏蔽</td><td>需屏蔽的动力应用</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>F610</td><td>超柔PUR拖链，2000万次</td><td>高机械负载频繁弯曲</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>FP609</td><td>超柔PUR拖链屏蔽</td><td>高负载+电磁屏蔽</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>FP689</td><td>超柔PUR双绞屏蔽</td><td>高负载数据信号</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>FD689</td><td>超柔PUR动力电缆</td><td>高负载动力传输</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>888</td><td>耐扭转机器人电缆，±180°</td><td>机器人系统</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>P888</td><td>耐扭转机器人屏蔽电缆</td><td>抗电磁干扰机器人</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>H888/H889</td><td>环保型焊接电缆</td><td>电焊机、发电机连接</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>JTY</td><td>低压卷盘圆电缆，芳纶抗扭</td><td>岸桥、门式起重机</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>JTB</td><td>低压卷盘扁电缆</td><td>门式起重机、桥式起重机</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>GJTY</td><td>中压卷盘圆电缆，6/10kV</td><td>集装箱起重机、卸船机</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>GJTB</td><td>中压卷盘扁电缆，6/10kV</td><td>堆取料机、斗轮机</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>DJJB</td><td>吊具电缆（卷盘用），180m/min</td><td>轨道吊、轮胎吊、岸桥</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>DJQZ</td><td>吊具电缆（储缆框用）</td><td>轨道吊、轮胎吊</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>TL200</td><td>拖令电缆（圆形）</td><td>岸桥、抓斗起重机</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>TLP200</td><td>拖令屏蔽电缆（圆形）</td><td>需屏蔽的拖令系统</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>TLB200</td><td>拖令电缆（扁形）</td><td>门式起重机、物料搬运</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>TLBP200</td><td>拖令屏蔽电缆（扁形）</td><td>需屏蔽的扁形拖令</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>200G10/G20</td><td>电动葫芦手柄控制电缆</td><td>起重葫芦、升降机</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>PUTH</td><td>弹簧电缆/螺旋电缆</td><td>数控机床、机器人、起重机</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>GWF200</td><td>氟塑料耐高温200°C</td><td>冶金、化工、热处理</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span><span class="badge">UL</span></td></tr>
+            <tr><td>GWF250</td><td>氟塑料耐高温250°C</td><td>高温极端环境</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span><span class="badge">UL</span></td></tr>
+            <tr><td>GWF200D</td><td>氟塑料多芯护套电缆</td><td>高温控制柜、测量设备</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span><span class="badge">UL</span></td></tr>
+            <tr><td>GWF200DP</td><td>氟塑料多芯屏蔽护套</td><td>高温+电磁屏蔽</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span><span class="badge">UL</span></td></tr>
+            <tr><td>AGR</td><td>软硅胶电线，-60°C~180°C</td><td>高低温环境</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>AGRP</td><td>软硅胶玻纤编织电线</td><td>加热光源、高温电机</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>YGZ</td><td>软硅胶护套电缆</td><td>钢铁、航空、船舶</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>YGZP</td><td>软硅胶护套屏蔽电缆</td><td>需屏蔽的高低温环境</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>JGG</td><td>软硅胶高压电线，3-10kV</td><td>高压高温场合</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>YGZF</td><td>氟塑绝缘硅胶护套电缆</td><td>空间受限的高温环境</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>YGZPF</td><td>氟塑绝缘硅胶护套屏蔽</td><td>空间受限+屏蔽</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>GWX500/GWDN800</td><td>耐高温云母线，最高1200°C</td><td>超高温工业环境</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>AGG</td><td>特软硅胶直流电缆，储能级</td><td>新能源电池组、储能</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span><span class="badge">UL</span></td></tr>
+            <tr><td>EV/EVR</td><td>新能源高压直流电缆，DC1500V</td><td>电动汽车、充电桩</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span><span class="badge">UL</span></td></tr>
+            <tr><td>EVP/EVRP</td><td>新能源高压直流屏蔽电缆</td><td>需抗干扰的高压直流</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span><span class="badge">UL</span></td></tr>
+          </tbody>
+        </table>
+
+        <!-- ===== 二、电子线束系列 ===== -->
+        <h2 class="section-title">二、电子线束系列</h2>
+
+        <div class="custom-notice">
+          <div class="icon">📋</div>
+          <div class="content">
+            <div class="title">篇幅有限，规格未能全部表现</div>
+            <div class="desc">若有其余规格需求，请下方联系 — <strong>你想要的，我们都有</strong></div>
+          </div>
+          <a href="#inquiry" class="btn-link">立即询盘 →</a>
+        </div>
+
+        <table class="specs-table">
+          <thead>
+            <tr>
+              <th>系列</th>
+              <th>特性</th>
+              <th>应用场景</th>
+              <th>认证</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>多芯接插件线束</td><td>多芯端子对接</td><td>消费电子内部连接</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span><span class="badge">UL</span></td></tr>
+            <tr><td>多接口设备主连接线束</td><td>多接口集成</td><td>大型电子设备内部主连接</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span><span class="badge">UL</span></td></tr>
+            <tr><td>多接头定制集成控制线束</td><td>同步连接多部件</td><td>游戏机、主板连接</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>多芯排线信号传输线束</td><td>排线结构，节省空间</td><td>各类电子设备内部信号</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>USB-C转多芯端子连接线</td><td>USB-C接口</td><td>电子开发与设备改装</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>FFC/FPC软排线</td><td>柔性扁平线</td><td>工业创客机器人</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>彩色杜邦端子排线</td><td>杜邦端子</td><td>多传感器与控制板</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>多芯IDC扁平排线</td><td>IDC连接器</td><td>工控设备、开发板</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>多芯护套式设备连接专用线束</td><td>护套防护</td><td>大型设备控制模块</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>2P PH转插簧双芯电源线束</td><td>插簧连接</td><td>工控设备、小型电子装置</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>XT60插头双芯电源线</td><td>XT60连接器</td><td>航模、RC模型</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+          </tbody>
+        </table>
+
+        <!-- ===== 三、机器人线束系列 ===== -->
+        <h2 class="section-title">三、机器人线束系列</h2>
+
+        <div class="custom-notice">
+          <div class="icon">📋</div>
+          <div class="content">
+            <div class="title">篇幅有限，规格未能全部表现</div>
+            <div class="desc">若有其余规格需求，请下方联系 — <strong>你想要的，我们都有</strong></div>
+          </div>
+          <a href="#inquiry" class="btn-link">立即询盘 →</a>
+        </div>
+
+        <table class="specs-table">
+          <thead>
+            <tr>
+              <th>系列</th>
+              <th>特性</th>
+              <th>应用场景</th>
+              <th>认证</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>设备信号电源分接排线</td><td>信号分接</td><td>智能小车、机械臂</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>杜邦2.54mm排线</td><td>标准杜邦</td><td>教育机器人、创客</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>2.54mm杜邦线</td><td>标准杜邦</td><td>教育机器人、原型机</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>多色多芯分接杜邦跳线束</td><td>多色区分</td><td>智能小车、创客机械臂</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+          </tbody>
+        </table>
+
+        <!-- ===== 四、汽车线束系列 ===== -->
+        <h2 class="section-title">四、汽车线束系列</h2>
+
+        <div class="custom-notice">
+          <div class="icon">📋</div>
+          <div class="content">
+            <div class="title">篇幅有限，规格未能全部表现</div>
+            <div class="desc">若有其余规格需求，请下方联系 — <strong>你想要的，我们都有</strong></div>
+          </div>
+          <a href="#inquiry" class="btn-link">立即询盘 →</a>
+        </div>
+
+        <table class="specs-table">
+          <thead>
+            <tr>
+              <th>系列</th>
+              <th>特性</th>
+              <th>应用场景</th>
+              <th>认证</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>整车集成线束总成</td><td>整车电气系统</td><td>乘用车/商用车</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span><span class="badge iso">ISO9001</span></td></tr>
+            <tr><td>汽车发动机舱主线束</td><td>发动机舱专用</td><td>动力与电器系统</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span><span class="badge iso">ISO9001</span></td></tr>
+            <tr><td>防水型多芯连接器线束</td><td>防水设计</td><td>发动机舱、车身防水区域</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span><span class="badge">UL</span></td></tr>
+            <tr><td>新能源汽车高压分线线束</td><td>高压分线</td><td>新能源高压系统</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span><span class="badge">UL</span></td></tr>
+            <tr><td>汽车LED灯条控制线束</td><td>LED控制</td><td>LED辅助灯</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>汽车保险丝座线束</td><td>保险丝座</td><td>电路过载保护</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>多芯信号电源复合线束</td><td>信号+电源复合</td><td>BCM、ECU等核心部件</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span><span class="badge iso">ISO9001</span></td></tr>
+          </tbody>
+        </table>
+
+        <!-- ===== 五、摩托车线束系列 ===== -->
+        <h2 class="section-title">五、摩托车线束系列</h2>
+
+        <div class="custom-notice">
+          <div class="icon">📋</div>
+          <div class="content">
+            <div class="title">篇幅有限，规格未能全部表现</div>
+            <div class="desc">若有其余规格需求，请下方联系 — <strong>你想要的，我们都有</strong></div>
+          </div>
+          <a href="#inquiry" class="btn-link">立即询盘 →</a>
+        </div>
+
+        <table class="specs-table">
+          <thead>
+            <tr>
+              <th>系列</th>
+              <th>特性</th>
+              <th>应用场景</th>
+              <th>认证</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>摩托车整车主线束</td><td>整车布线</td><td>全电器系统</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span><span class="badge iso">ISO9001</span></td></tr>
+            <tr><td>摩托车全套电气总成线束</td><td>电气总成</td><td>点火、整流、核心部件</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>摩托车全车电气主线束</td><td>全车电气</td><td>仪表盘、灯光、开关</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span><span class="badge iso">ISO9001</span></td></tr>
+            <tr><td>摩托车集成控制线束</td><td>集成控制</td><td>仪表盘、灯光、功能开关</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>摩托车点火发电总成线束组件</td><td>点火发电</td><td>磁电机、点火线圈</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>防水对接线束</td><td>防水对接</td><td>户外连接</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span><span class="badge">UL</span></td></tr>
+            <tr><td>温度传感器连接线束</td><td>传感器连接</td><td>动力系统温度检测</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span></td></tr>
+            <tr><td>摩托车整车控制集成主线束</td><td>主控制线束</td><td>仪表盘、灯光、开关</td><td><span class="badge">CE</span><span class="badge ul">RoHS</span><span class="badge iso">ISO9001</span></td></tr>
+          </tbody>
+        </table>
+
+        <!-- 认证资质汇总 -->
+        <h2 class="section-title" style="margin-top:30px;">认证资质</h2>
+        <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:15px; margin:15px 0; background:#F8FAFC; padding:20px; border-radius:16px;">
+          <div style="background:white; padding:12px; border-radius:12px; text-align:center; border:1px solid #E2E8F0;">
+            <div style="font-size:2rem; font-weight:800; color:#1E40AF;">CE</div>
+            <div style="font-size:0.8rem; color:#64748B;">全系列</div>
+          </div>
+          <div style="background:white; padding:12px; border-radius:12px; text-align:center; border:1px solid #E2E8F0;">
+            <div style="font-size:2rem; font-weight:800; color:#065F46;">RoHS</div>
+            <div style="font-size:0.8rem; color:#64748B;">全系列</div>
+          </div>
+          <div style="background:white; padding:12px; border-radius:12px; text-align:center; border:1px solid #E2E8F0;">
+            <div style="font-size:2rem; font-weight:800; color:#1D4ED8;">UL</div>
+            <div style="font-size:0.8rem; color:#64748B;">拖链·机器人·新能源·电子线束·汽车线束</div>
+          </div>
+          <div style="background:white; padding:12px; border-radius:12px; text-align:center; border:1px solid #E2E8F0;">
+            <div style="font-size:2rem; font-weight:800; color:#92400E;">3C</div>
+            <div style="font-size:0.8rem; color:#64748B;">电子·汽车·摩托车线束</div>
+          </div>
+          <div style="background:white; padding:12px; border-radius:12px; text-align:center; border:1px solid #E2E8F0;">
+            <div style="font-size:2rem; font-weight:800; color:#3730A3;">ISO9001</div>
+            <div style="font-size:0.8rem; color:#64748B;">全系列生产管理体系</div>
+          </div>
+        </div>
+
+        <div style="background:#F8FAFC; padding:16px 20px; border-radius:12px; margin-top:10px; border-left:4px solid #3B82F6;">
+          <p style="margin:0; font-size:0.9rem; color:#475569;"><strong>💡 定制说明：</strong>支持全系列产品根据客户图纸、样品或需求定制。请告知产品型号、规格、长度、连接器类型及数量，我们将提供专属报价。</p>
+        </div>
+
+        <div class="action-buttons">
+          <a href="#inquiry" class="btn btn-primary" onclick="document.getElementById('inquiry').scrollIntoView({behavior:'smooth'})"><i class="fas fa-envelope"></i> Get Quote</a>
+          <a href="#" class="btn btn-success" target="_blank"><i class="fas fa-file-pdf"></i> Download Datasheet</a>
+          <a href="index.html" class="btn btn-outline"><i class="fas fa-arrow-left"></i> Back to Products</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="features-bar">
+  <div class="container">
+    <div class="features-grid">
+      <div class="feature-item"><i class="fas fa-certificate"></i><h4>多国认证</h4><p>CE·RoHS·UL·3C·ISO9001</p></div>
+      <div class="feature-item"><i class="fas fa-tools"></i><h4>全系列定制</h4><p>按图纸/样品定制</p></div>
+      <div class="feature-item"><i class="fas fa-industry"></i><h4>工业级品质</h4><p>特种电缆·精密线束</p></div>
+      <div class="feature-item"><i class="fas fa-rocket"></i><h4>快速交付</h4><p>样品7-15天·批量25-35天</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="inquiry-section" id="inquiry">
+  <div class="container">
+    <div class="inquiry-form">
+      <h2>询价 · 工业线缆</h2>
+      <form action="https://formspree.io/f/xqkrgvda" method="POST">
+        <input type="hidden" name="_subject" value="Industrial Cable Inquiry">
+        <div class="form-group">
+          <label>全名 *</label>
+          <input type="text" name="name" required placeholder="您的姓名 / 公司">
+        </div>
+        <div class="form-group">
+          <label>邮箱 *</label>
+          <input type="email" name="email" required placeholder="sales@company.com">
+        </div>
+        <div class="form-group">
+          <label>WhatsApp / 电话</label>
+          <input type="text" name="phone" placeholder="+86 123 4567">
+        </div>
+        <div class="form-group">
+          <label>感兴趣产品</label>
+          <input type="text" name="product_interest" placeholder="如：拖链电缆·G610·100米·CE认证">
+        </div>
+        <div class="form-group">
+          <label>您的需求</label>
+          <textarea name="message" rows="4" placeholder="请注明产品型号、规格、长度、数量、连接器类型、目标市场..."></textarea>
+        </div>
+        <div class="checkbox-group">
+          <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+          <label for="newsletter">我同意接收产品更新和行业资讯（可随时退订）</label>
+        </div>
+        <button type="submit" class="submit-btn"><i class="fas fa-paper-plane"></i> 提交询价</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="related-products">
+  <div class="container">
+    <h2 style="text-align:center; margin-bottom:40px;">您可能还感兴趣</h2>
+    <div class="related-grid">
+      <a href="tracked-transporter.html" class="related-card"><i class="fas fa-tractor"></i><h4>履带运输车</h4><p>工地·山林·农业运输</p></a>
+      <a href="mini-excavator.html" class="related-card"><i class="fas fa-digging"></i><h4>微型挖掘机</h4><p>农场·工地·室内破碎</p></a>
+      <a href="coming-soon.html" class="related-card"><i class="fas fa-bolt"></i><h4>综合发电系统</h4><p>家用·工业·光伏·风力</p></a>
+      <a href="coming-soon.html" class="related-card"><i class="fas fa-water"></i><h4>动力泵阀系列</h4><p>柴油机·水泵·阀门</p></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4 style="color:white;">GTFI · <span style="color:#3B82F6;">Great Third Front Industry</span></h4>
+        <p style="color:#94A3B8; margin-top:8px;" class="notranslate">大三线工业</p>
+        <div class="brand-note notranslate" style="color:#94A3B8; font-size:0.75rem; max-width:300px;">
+          Inheriting industrial heritage from China's Great Third Front Construction (1964–1980s).<br>
+          （传承中国大三线建设工业遗产，1964–1980年代）
+        </div>
+        <div style="margin-top:12px; font-size:0.7rem; color:#62748e;">GTFI · Great Third Front Industry</div>
+        <div style="margin-top:12px; font-size:0.75rem; color:#94A3B8;">
+          <strong>Address:</strong> 中国重庆两江新区工业园中心 (Chongqing Liangjiang New Area Industrial Park Center, China)
+        </div>
+        <div style="margin-top:8px; display:flex; flex-direction:column; gap:6px;">
+          <div style="display:flex; align-items:center; gap:10px; color:#94A3B8;">
+            <i class="fab fa-whatsapp" style="color:#25D366; font-size:18px;"></i>
+            <a href="https://wa.me/8618710873319" target="_blank" style="color:#94A3B8; text-decoration:none; font-weight:500;">
+              +86 187 1087 3319
+            </a>
+          </div>
+          <div style="display:flex; align-items:center; gap:10px; color:#94A3B8;">
+            <i class="fas fa-envelope" style="color:#3B82F6; font-size:16px;"></i>
+            <a href="mailto:fuba6830@gmail.com" style="color:#94A3B8; text-decoration:none; font-weight:500;">
+              fuba6830@gmail.com
+            </a>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h4 style="color:white;">Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#products">Products</a></li>
+          <li><a href="index.html#factory">OEM & Factory</a></li>
+          <li><a href="index.html#contact">Inquiry</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 style="color:white;">Legal</h4>
+        <ul>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms-of-service.html">Terms of Service</a></li>
+          <li><a href="warranty-policy.html">Warranty Policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 style="color:white;">Certifications</h4>
+        <ul>
+          <li style="color:#94A3B8;">CE / RoHS / UL / 3C / ISO9001</li>
+          <li style="color:#94A3B8;">EPA / Euro5</li>
+          <li style="color:#94A3B8;">IP68 Waterproof</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2025 GTFI · Great Third Front Industry (大三线工业) — Inheriting Industrial Heritage · Serving Global Industry</div>
+      <div class="footer-legal-links">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-of-service.html">Terms of Service</a>
+        <a href="warranty-policy.html">Warranty Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  function toggleMenu(){ document.getElementById('nav-links').classList.toggle('active'); }
+
+  (function(){
+    var statusEl=document.getElementById('translate-status');
+    if(window.location.protocol==='file:'){ statusEl.textContent='⚠️ Translate unavailable in local preview'; statusEl.className='error'; return; }
+    statusEl.textContent='Loading...';
+    var script=document.createElement('script');
+    script.src='//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
+    script.onload=function(){ statusEl.textContent='✓ Translate ready'; statusEl.className='success'; };
+    script.onerror=function(){ statusEl.textContent='⚠️ Translate failed to load'; statusEl.className='error'; };
+    document.head.appendChild(script);
+  })();
+  window.googleTranslateElementInit=function(){
+    new google.translate.TranslateElement({pageLanguage:'en', includedLanguages:'en,zh-CN,es,ar,fr,ru,pt,ja', layout:google.translate.TranslateElement.InlineLayout.SIMPLE, autoDisplay:false}, 'google_translate_element');
+    document.querySelectorAll('.notranslate').forEach(el=>el.classList.add('notranslate'));
+  };
+
+  var tawkLoaded=false;
+  function loadTawkTo(){
+    if(tawkLoaded) return;
+    tawkLoaded=true;
+    var s1=document.createElement("script"), s0=document.getElementsByTagName("script")[0];
+    s1.async=true;
+    s1.src='https://embed.tawk.to/YOUR_PROPERTY_ID/YOUR_WIDGET_ID';
+    s1.charset='UTF-8';
+    s1.setAttribute('crossorigin','*');
+    s0.parentNode.insertBefore(s1,s0);
+  }
+  setTimeout(loadTawkTo,3000);
+  window.addEventListener('scroll', function checkScroll(){
+    var scrollPercent=(window.scrollY+window.innerHeight)/document.documentElement.scrollHeight;
+    if(scrollPercent>0.7){ loadTawkTo(); window.removeEventListener('scroll',checkScroll); }
+  });
+
+  document.querySelectorAll('a[href^="#"]').forEach(anchor=>{
+    anchor.addEventListener('click',function(e){
+      e.preventDefault();
+      var target=document.querySelector(this.getAttribute('href'));
+      if(target) target.scrollIntoView({behavior:'smooth'});
+    });
+  });
+
+  function openVideoModal(){
+    document.getElementById('videoModal').classList.add('show');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeVideoModal(){
+    document.getElementById('videoModal').classList.remove('show');
+    document.body.style.overflow = 'auto';
+  }
+  function playVideo(url){
+    document.querySelector('.video-wrapper iframe').src = url;
+    closeVideoModal();
+  }
+  document.getElementById('videoModal')?.addEventListener('click', function(e){
+    if(e.target === this) closeVideoModal();
+  });
+</script>
+
+<!-- Video Modal -->
+<div id="videoModal" class="video-modal">
+  <div class="video-modal-content">
+    <button class="video-modal-close" onclick="closeVideoModal()">✕</button>
+    <h3 style="color:white; margin-bottom:10px;">更多视频</h3>
+    <div class="video-modal-grid">
+      <div class="video-modal-item" onclick="playVideo('https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?rel=0')">
+        <img src="https://picsum.photos/400/200?random=601" alt="Factory">
+        <div class="info"><h4>电缆生产线</h4><p>拖链电缆制造流程</p></div>
+      </div>
+      <div class="video-modal-item" onclick="playVideo('https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?rel=0')">
+        <img src="https://picsum.photos/400/200?random=602" alt="Application">
+        <div class="info"><h4>应用场景</h4><p>工业线缆在机器人/起重机/汽车中的应用</p></div>
+      </div>
+      <div class="video-modal-item" onclick="playVideo('https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?rel=0')">
+        <img src="https://picsum.photos/400/200?random=603" alt="Custom">
+        <div class="info"><h4>定制流程</h4><p>从图纸到量产全流程</p></div>
+      </div>
+      <div class="video-modal-item" onclick="playVideo('https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?rel=0')">
+        <img src="https://picsum.photos/400/200?random=604" alt="Testing">
+        <div class="info"><h4>检测中心</h4><p>耐温·耐油·弯曲测试</p></div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

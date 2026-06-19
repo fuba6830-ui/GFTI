@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>综合发电系统 | 家用·工业·光伏·风力 | GTFI</title>
+  <meta name="google" content="notranslate">
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #1E293B; background: #F8FAFC; line-height:1.6; }
+    .container { max-width: 1400px; margin:0 auto; padding:0 24px; }
+    .btn { display:inline-block; padding:14px 36px; border-radius:50px; font-weight:700; font-size:1rem; cursor:pointer; text-align:center; transition:all 0.3s; border:none; }
+    .btn-primary { background:linear-gradient(105deg,#3B82F6,#2563EB); color:#fff; box-shadow:0 8px 25px rgba(59,130,246,0.35); }
+    .btn-primary:hover { transform:translateY(-4px); box-shadow:0 15px 30px rgba(59,130,246,0.45); }
+    .btn-outline { border:2px solid #3B82F6; color:#3B82F6; background:transparent; }
+    .btn-outline:hover { background:#3B82F6; color:#fff; transform:translateY(-2px); }
+    .btn-success { background:linear-gradient(105deg,#10B981,#059669); color:#fff; box-shadow:0 8px 25px rgba(16,185,129,0.35); }
+    .btn-success:hover { transform:translateY(-4px); box-shadow:0 15px 30px rgba(16,185,129,0.45); }
+    header { background:rgba(255,255,255,0.95); backdrop-filter:blur(12px); box-shadow:0 2px 20px rgba(0,0,0,0.05); position:sticky; top:0; z-index:100; border-bottom:1px solid rgba(59,130,246,0.1); }
+    .nav-wrapper { display:flex; justify-content:space-between; align-items:center; padding:14px 0; flex-wrap:wrap; gap:12px; }
+    .logo-main { font-size:24px; font-weight:800; background:linear-gradient(135deg,#0F172A,#3B82F6); -webkit-background-clip:text; background-clip:text; color:transparent; }
+    .logo-main span { background:none; color:#3B82F6; }
+    .logo-chinese { font-size:14px; font-weight:600; color:#3B82F6; }
+    .nav-right { display:flex; align-items:center; gap:20px; }
+    .goog-te-gadget-simple { background:#F1F5F9 !important; border:none !important; border-radius:40px !important; padding:6px 16px !important; font-family:inherit !important; font-size:14px !important; font-weight:600 !important; }
+    .goog-te-gadget-simple .goog-te-menu-value span { color:#1E293B !important; }
+    .goog-te-gadget-simple img { display:none !important; }
+    .goog-te-banner-frame.skiptranslate, .goog-te-balloon-frame { display:none !important; }
+    body { top:0px !important; }
+    nav ul { display:flex; gap:32px; list-style:none; align-items:center; }
+    nav a { font-weight:600; color:#1E293B; text-decoration:none; cursor:pointer; }
+    nav a:hover { color:#2563EB; }
+    .mobile-menu-btn { display:none; background:none; border:none; font-size:28px; cursor:pointer; }
+    .breadcrumb { background:#F1F5F9; padding:16px 0; font-size:0.9rem; color:#475569; }
+    .breadcrumb a { color:#3B82F6; }
+    .breadcrumb a:hover { text-decoration:underline; }
+    .product-main { padding:50px 0; }
+    .product-grid { display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:start; }
+    .product-gallery .main-image { width:100%; border-radius:24px; overflow:hidden; box-shadow:0 20px 40px rgba(0,0,0,0.08); background:#EFF6FF; }
+    .product-gallery .main-image img { width:100%; height:auto; display:block; }
+    .thumbnails { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-top:16px; }
+    .thumbnails img { width:100%; height:80px; object-fit:cover; border-radius:12px; cursor:pointer; border:2px solid transparent; transition:0.2s; }
+    .thumbnails img:hover { border-color:#3B82F6; }
+    @media (max-width:600px){ .thumbnails { grid-template-columns:repeat(2,1fr); } }
+    .product-info h1 { font-size:2.8rem; font-weight:800; color:#0F172A; margin-bottom:12px; }
+    .product-info .subtitle { font-size:1.2rem; color:#475569; margin-bottom:20px; border-left:4px solid #3B82F6; padding-left:16px; }
+    .price-area { background:linear-gradient(135deg,#F8FAFC,#EFF6FF); border-radius:20px; padding:20px 24px; margin:20px 0; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; }
+    .price-area .price { font-size:2rem; font-weight:800; color:#0F172A; }
+    .price-area .price small { font-size:1rem; font-weight:400; color:#64748B; }
+    .product-description p { margin-bottom:16px; color:#334155; }
+    .brand-mini {
+      background:linear-gradient(135deg,#F8FAFC,#EFF6FF);
+      border-radius:16px;
+      padding:20px 24px;
+      margin:20px 0;
+      border-left:4px solid #3B82F6;
+    }
+    .brand-mini h4 { font-size:1rem; color:#0F172A; margin-bottom:6px; }
+    .brand-mini h4 i { color:#3B82F6; margin-right:8px; }
+    .brand-mini p { font-size:0.9rem; color:#475569; line-height:1.7; margin:0; }
+    .specs-table { width:100%; border-collapse:collapse; margin:20px 0; font-size:0.85rem; }
+    .specs-table th { background:#F1F5F9; padding:10px 10px; text-align:left; font-weight:700; color:#0F172A; border-bottom:2px solid #E2E8F0; }
+    .specs-table td { padding:8px 10px; border-bottom:1px solid #E2E8F0; vertical-align:middle; }
+    .specs-table tr:hover { background:#F8FAFC; }
+    .specs-table .badge { display:inline-block; background:#DBEAFE; color:#1E40AF; padding:1px 8px; border-radius:12px; font-size:0.7rem; font-weight:600; margin-right:3px; }
+    .specs-table .badge.ul { background:#D1FAE5; color:#065F46; }
+    .specs-table .badge.iso { background:#E0E7FF; color:#3730A3; }
+    @media (max-width:768px){ .specs-table { font-size:0.7rem; } .specs-table th, .specs-table td { padding:4px 6px; } }
+    .section-title { font-size:1.5rem; margin-top:30px; margin-bottom:15px; color:#0F172A; border-bottom:2px solid #E2E8F0; padding-bottom:8px; }
+    .sub-section-title { font-size:1.2rem; margin-top:20px; margin-bottom:10px; color:#0F172A; }
+    .video-section { margin:30px 0; }
+    .video-wrapper { position:relative; padding-bottom:56.25%; height:0; overflow:hidden; border-radius:20px; background:#000; box-shadow:0 12px 30px rgba(0,0,0,0.1); }
+    .video-wrapper iframe { position:absolute; top:0; left:0; width:100%; height:100%; border:0; }
+    .video-section h4 { font-size:1.4rem; margin-bottom:12px; }
+    .video-section h4 i { font-size:2rem; color:#3B82F6; margin-right:8px; }
+    .action-buttons { display:flex; gap:16px; flex-wrap:wrap; margin:30px 0; }
+    .action-buttons .btn { flex:1; min-width:180px; }
+    .features-bar { background:white; padding:40px 0; border-top:1px solid #E2E8F0; border-bottom:1px solid #E2E8F0; }
+    .features-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:30px; text-align:center; }
+    .feature-item i { font-size:36px; color:#3B82F6; margin-bottom:12px; }
+    .feature-item h4 { font-size:1.1rem; margin-bottom:6px; color:#0F172A; }
+    .feature-item p { font-size:0.85rem; color:#64748B; }
+    .inquiry-section { background:linear-gradient(135deg,#F8FAFC,#EFF6FF); padding:60px 0; border-radius:48px; margin:40px 0; }
+    .inquiry-form { max-width:700px; margin:0 auto; background:white; padding:40px; border-radius:36px; box-shadow:0 20px 40px rgba(0,0,0,0.05); }
+    .inquiry-form h2 { text-align:center; margin-bottom:30px; }
+    .form-group { margin-bottom:20px; }
+    .form-group label { display:block; font-weight:500; margin-bottom:6px; font-size:0.95rem; }
+    .form-group input, .form-group textarea, .form-group select { width:100%; padding:14px 18px; border:1.5px solid #E2E8F0; border-radius:18px; font-size:1rem; transition:0.2s; background:#FAFDFF; }
+    .form-group input:focus, .form-group textarea:focus, .form-group select:focus { border-color:#3B82F6; outline:none; box-shadow:0 0 0 4px rgba(59,130,246,0.1); }
+    .checkbox-group { display:flex; align-items:center; gap:10px; margin-top:8px; }
+    .checkbox-group input[type="checkbox"] { width:18px; height:18px; }
+    .submit-btn { width:100%; padding:16px; background:linear-gradient(105deg,#3B82F6,#2563EB); color:white; border:none; border-radius:40px; font-weight:700; font-size:1.1rem; cursor:pointer; transition:0.2s; }
+    .submit-btn:hover { transform:translateY(-2px); box-shadow:0 12px 25px rgba(59,130,246,0.3); }
+    .related-products { padding:60px 0; }
+    .related-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:30px; }
+    .related-card { background:white; border-radius:20px; padding:24px; text-align:center; box-shadow:0 6px 14px rgba(0,0,0,0.04); transition:0.3s; border:1px solid #E2E8F0; }
+    .related-card:hover { transform:translateY(-6px); box-shadow:0 16px 30px rgba(0,0,0,0.08); }
+    .related-card i { font-size:40px; color:#3B82F6; margin-bottom:12px; }
+    .related-card h4 { font-size:1.1rem; margin-bottom:6px; }
+    .related-card p { font-size:0.8rem; color:#64748B; }
+    footer { background:#0F172A; color:#94A3B8; padding:40px 0 20px; margin-top:40px; }
+    .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:30px; }
+    .footer-grid h4 { color:white; margin-bottom:16px; }
+    .footer-grid ul { list-style:none; }
+    .footer-grid ul li { margin-bottom:8px; }
+    .footer-grid a { color:#94A3B8; text-decoration:none; }
+    .footer-grid a:hover { color:#3B82F6; }
+    .brand-note { font-size:0.75rem; opacity:0.7; margin-top:8px; }
+    .footer-bottom { text-align:center; padding-top:20px; border-top:1px solid #2D3A5E; margin-top:20px; font-size:0.8rem; }
+    .footer-legal-links { display:flex; gap:20px; justify-content:center; margin-top:10px; flex-wrap:wrap; }
+    .footer-legal-links a { color:#94A3B8; text-decoration:none; cursor:pointer; }
+    .footer-legal-links a:hover { color:#3B82F6; }
+    .video-modal { display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.85); z-index:9999; justify-content:center; align-items:center; padding:40px; }
+    .video-modal.show { display:flex; }
+    .video-modal-content { background:#1E293B; border-radius:28px; max-width:900px; width:100%; max-height:90vh; overflow-y:auto; padding:30px; position:relative; }
+    .video-modal-close { position:absolute; top:15px; right:20px; font-size:32px; color:white; cursor:pointer; background:none; border:none; }
+    .video-modal-close:hover { color:#3B82F6; }
+    .video-modal-grid { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-top:20px; }
+    .video-modal-item { background:#2D3748; border-radius:16px; overflow:hidden; cursor:pointer; transition:0.2s; }
+    .video-modal-item:hover { transform:scale(1.02); }
+    .video-modal-item img { width:100%; height:120px; object-fit:cover; }
+    .video-modal-item .info { padding:12px; color:#E2E8F0; }
+    .video-modal-item .info h4 { font-size:0.95rem; color:white; margin-bottom:4px; }
+    .video-modal-item .info p { font-size:0.8rem; color:#94A3B8; }
+    .contact-methods { margin-top:20px; }
+    .method { display:flex; align-items:center; gap:14px; margin-bottom:12px; background:white; padding:12px 20px; border-radius:60px; transition:0.2s; box-shadow:0 2px 8px rgba(0,0,0,0.04); }
+    .method:hover { transform:translateX(6px); box-shadow:0 6px 16px rgba(0,0,0,0.08); }
+    .method i { font-size:20px; color:#3B82F6; width:28px; text-align:center; }
+    .method a { color:inherit; text-decoration:none; font-weight:500; }
+    .method a:hover { color:#3B82F6; }
+    @media (max-width:768px){
+      .mobile-menu-btn { display:block; }
+      nav ul { display:none; position:absolute; top:100%; left:0; right:0; background:white; flex-direction:column; padding:20px; box-shadow:0 12px 20px rgba(0,0,0,0.1); border-radius:0 0 24px 24px; }
+      nav ul.active { display:flex; }
+      .product-grid { grid-template-columns:1fr; gap:30px; }
+      .product-info h1 { font-size:2rem; }
+      .price-area { flex-direction:column; align-items:flex-start; gap:10px; }
+      .action-buttons .btn { flex:1 1 100%; }
+      .footer-grid { grid-template-columns:1fr; }
+      .video-modal { padding:20px; }
+      .video-modal-grid { grid-template-columns:1fr; }
+      .specs-table { font-size:0.65rem; }
+    }
+    .skiptranslate iframe { display:none; }
+    .notranslate { transition:none; }
+    #translate-status { font-size:0.8rem; color:#94A3B8; margin-left:8px; }
+    #translate-status.error { color:#ef4444; }
+    #translate-status.success { color:#10B981; }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container nav-wrapper">
+    <div>
+      <div class="logo-main notranslate">GTFI · <span>Great Third Front Industry</span></div>
+      <div class="logo-chinese notranslate">大三线工业</div>
+    </div>
+    <div class="nav-right">
+      <div id="google_translate_element" style="display:inline-block;"></div>
+      <span id="translate-status">Loading...</span>
+      <button class="mobile-menu-btn" onclick="toggleMenu()"><i class="fas fa-bars"></i></button>
+    </div>
+    <nav>
+      <ul id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#products">Products</a></li>
+        <li><a href="index.html#factory">OEM & Factory</a></li>
+        <li><a href="index.html#contact">Inquiry</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="breadcrumb">
+  <div class="container">
+    <a href="index.html">Home</a> &gt; <a href="index.html#products">Products</a> &gt; <strong>综合发电系统 · Power Generation System</strong>
+  </div>
+</div>
+
+<section class="product-main">
+  <div class="container">
+    <div class="product-grid">
+      <div class="product-gallery">
+        <div class="main-image">
+          <img src="https://picsum.photos/800/600?random=1701" alt="Power Generation System" id="mainImg">
+        </div>
+        <div class="thumbnails">
+          <img src="https://picsum.photos/200/150?random=1711" alt="view1" onclick="document.getElementById('mainImg').src=this.src">
+          <img src="https://picsum.photos/200/150?random=1712" alt="view2" onclick="document.getElementById('mainImg').src=this.src">
+          <img src="https://picsum.photos/200/150?random=1713" alt="view3" onclick="document.getElementById('mainImg').src=this.src">
+          <img src="https://picsum.photos/200/150?random=1714" alt="view4" onclick="document.getElementById('mainImg').src=this.src">
+          <img src="https://picsum.photos/200/150?random=1715" alt="view5" onclick="document.getElementById('mainImg').src=this.src">
+          <img src="https://picsum.photos/200/150?random=1716" alt="view6" onclick="document.getElementById('mainImg').src=this.src">
+          <img src="https://picsum.photos/200/150?random=1717" alt="view7" onclick="document.getElementById('mainImg').src=this.src">
+          <img src="https://picsum.photos/200/150?random=1718" alt="view8" onclick="document.getElementById('mainImg').src=this.src">
+          <img src="https://picsum.photos/200/150?random=1719" alt="view9" onclick="document.getElementById('mainImg').src=this.src">
+        </div>
+        <div class="video-section">
+          <h4><i class="fas fa-play-circle"></i> Product Video</h4>
+          <div class="video-wrapper">
+            <iframe src="https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?rel=0" allowfullscreen></iframe>
+          </div>
+          <div style="margin-top:12px; text-align:right;">
+            <button onclick="openVideoModal()" style="background:none; border:none; color:#3B82F6; font-weight:600; font-size:1rem; cursor:pointer;">
+              <i class="fas fa-plus-circle"></i> More Videos
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-info">
+        <h1>综合发电系统 · Power Generation System</h1>
+        <div class="subtitle">家用燃油发电机 · 工业发电机组 · 户外光伏发电机组 · 风力发电机组</div>
+
+        <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:20px;">
+          <span style="background:#DBEAFE; color:#1E40AF; padding:4px 14px; border-radius:30px; font-size:0.8rem; font-weight:600;">CE</span>
+          <span style="background:#D1FAE5; color:#065F46; padding:4px 14px; border-radius:30px; font-size:0.8rem; font-weight:600;">RoHS</span>
+          <span style="background:#FEF3C7; color:#92400E; padding:4px 14px; border-radius:30px; font-size:0.8rem; font-weight:600;">ISO9001</span>
+        </div>
+
+        <div class="price-area">
+          <div><span class="price">$100</span> <small>起 / unit</small></div>
+          <span style="color:#10B981; font-weight:600;"><i class="fas fa-check-circle"></i> In Stock</span>
+        </div>
+
+        <div class="product-description">
+          <p>GTFI 综合发电系统覆盖家用燃油发电机、工业发电机组、户外光伏发电机组、风力发电机组四大品类，提供从便携应急到大型并网电站的全场景电力解决方案。产品通过CE、RoHS、ISO9001等国际认证，广泛应用于家庭备用、工厂应急、野外作业、离网供电、风光互补、并网发电等领域。</p>
+          <p>核心优势：品类齐全（燃油/光伏/风电全覆盖）；功率范围广（300W-4000kW）；静音/开架/集装箱/光储一体多种款式；支持风光储柴多能互补系统集成；OEM定制服务。</p>
+        </div>
+
+        <div class="brand-mini">
+          <h4><i class="fas fa-industry"></i> GTFI · 大三线工业</h4>
+          <p>源自1964年国家大三线建设，数十年的重型工业积累形成了严格的加工标准与持久的工匠精神。我们传承这份工业遗产，专注于为全球工业客户提供可靠的机械制造与精密加工服务。</p>
+        </div>
+
+        <!-- ===== 一、家用燃油发电机 ===== -->
+        <h2 class="section-title">一、家用燃油发电机</h2>
+        <p style="color:#475569; margin-bottom:10px;">汽油/柴油/双燃料，1-12kW，单相220V为主，适合家庭应急、露营、房车、工地等场景。</p>
+
+        <h3 class="sub-section-title">1. 数码变频静音款</h3>
+        <table class="specs-table">
+          <thead>
+            <tr><th>功率</th><th>峰值功率</th><th>电压</th><th>噪音</th><th>油耗</th><th>油箱</th><th>续航</th><th>重量</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>1kW</td><td>1.2kW</td><td>220V/50Hz</td><td>48-52dB</td><td>0.25L/h</td><td>5L</td><td>8h</td><td>18kg</td></tr>
+            <tr><td>2.5kW</td><td>3.0kW</td><td>220V/50Hz</td><td>48-56dB</td><td>0.38-0.45L/h</td><td>9L</td><td>12h</td><td>28-35kg</td></tr>
+            <tr><td>3kW</td><td>3.3kW</td><td>220V/50Hz</td><td>50-58dB</td><td>0.5L/h</td><td>12L</td><td>10h</td><td>38kg</td></tr>
+            <tr><td>4kW</td><td>4.5kW</td><td>220V/50Hz</td><td>52-60dB</td><td>0.6L/h</td><td>15L</td><td>10h</td><td>42kg</td></tr>
+          </tbody>
+        </table>
+
+        <h3 class="sub-section-title">2. 开架通用款</h3>
+        <table class="specs-table">
+          <thead>
+            <tr><th>功率</th><th>峰值功率</th><th>电压</th><th>噪音</th><th>油耗</th><th>油箱</th><th>续航</th><th>启动方式</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>5kW</td><td>5.5kW</td><td>220/380V</td><td>72-75dB</td><td>1.0L/h</td><td>12L</td><td>8h</td><td>手/电启动</td></tr>
+            <tr><td>6kW</td><td>6.5kW</td><td>220/380V</td><td>73-76dB</td><td>1.1L/h</td><td>15L</td><td>8h</td><td>手/电启动</td></tr>
+            <tr><td>7.5kW</td><td>8.0kW</td><td>220/380V</td><td>75-78dB</td><td>1.2L/h</td><td>15L</td><td>7h</td><td>电启动</td></tr>
+            <tr><td>10kW</td><td>11kW</td><td>220/380V</td><td>76-80dB</td><td>1.5L/h</td><td>20L</td><td>8h</td><td>电启动</td></tr>
+          </tbody>
+        </table>
+
+        <h3 class="sub-section-title">3. 双燃料款（汽油+液化气）</h3>
+        <table class="specs-table">
+          <thead>
+            <tr><th>功率</th><th>峰值功率</th><th>燃料</th><th>噪音</th><th>油箱</th><th>整机重量</th><th>特殊功能</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>6.5kW</td><td>7.2kW</td><td>汽油/液化气</td><td>72-76dB</td><td>15L</td><td>65kg</td><td>CO保护停机</td></tr>
+            <tr><td>9.5kW</td><td>12.5kW</td><td>汽油/液化气</td><td>75-78dB</td><td>25L</td><td>95kg</td><td>CO保护停机</td></tr>
+            <tr><td>12.5kW</td><td>15kW</td><td>汽油/液化气</td><td>76-80dB</td><td>30L</td><td>110kg</td><td>CO保护停机</td></tr>
+          </tbody>
+        </table>
+
+        <h3 class="sub-section-title">4. 家用小型柴油机</h3>
+        <table class="specs-table">
+          <thead>
+            <tr><th>功率</th><th>电压</th><th>油耗</th><th>噪音</th><th>启动方式</th><th>适用场景</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>3kW</td><td>220V</td><td>0.6L/h</td><td>62-65dB</td><td>手/电启动</td><td>长期停电备用</td></tr>
+            <tr><td>5kW</td><td>220V</td><td>0.8L/h</td><td>63-66dB</td><td>电启动</td><td>长期停电备用</td></tr>
+            <tr><td>8kW</td><td>220/380V</td><td>1.2L/h</td><td>65-68dB</td><td>电启动</td><td>小型工厂备用</td></tr>
+            <tr><td>12kW</td><td>220/380V</td><td>1.6L/h</td><td>68-72dB</td><td>电启动</td><td>小型工厂备用</td></tr>
+          </tbody>
+        </table>
+
+        <!-- ===== 二、工业发电机组 ===== -->
+        <h2 class="section-title">二、工业发电机组</h2>
+        <p style="color:#475569; margin-bottom:10px;">柴油/天然气/沼气，10kW-4000kW，三相400V，适用于工厂备用、医院、数据中心、油田矿山等。</p>
+
+        <h3 class="sub-section-title">款式分类</h3>
+        <table class="specs-table">
+          <thead>
+            <tr><th>款式</th><th>适用场景</th><th>噪音</th><th>防护等级</th><th>特点</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>开架标准机组</td><td>厂房机房固定备用</td><td>85-95dB</td><td>IP23</td><td>散热好、维护方便</td></tr>
+            <tr><td>静音箱式</td><td>小区、医院、商超</td><td>60-75dB</td><td>IP54</td><td>降噪、防雨</td></tr>
+            <tr><td>集装箱一体化电站</td><td>野外油田、矿山、数据中心</td><td>65-80dB</td><td>IP54</td><td>整体运输、快速部署</td></tr>
+            <tr><td>燃气发电机组</td><td>天然气/沼气/煤层气</td><td>75-85dB</td><td>IP23</td><td>环保、分布式能源</td></tr>
+          </tbody>
+        </table>
+
+        <h3 class="sub-section-title">柴油工业机组（10-200kW）</h3>
+        <table class="specs-table">
+          <thead>
+            <tr><th>型号</th><th>常用功率</th><th>备用功率</th><th>电压</th><th>转速</th><th>油耗</th><th>尺寸(mm)</th><th>净重</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>30GF</td><td>30kW</td><td>33kW</td><td>400/230V</td><td>1500rpm</td><td>210g/kWh</td><td>1800×800×1200</td><td>850kg</td></tr>
+            <tr><td>50GF</td><td>50kW</td><td>55kW</td><td>400/230V</td><td>1500rpm</td><td>208g/kWh</td><td>2000×850×1300</td><td>1050kg</td></tr>
+            <tr><td>100GF</td><td>100kW</td><td>110kW</td><td>400/230V</td><td>1500rpm</td><td>202g/kWh</td><td>2200×900×1500</td><td>1350kg</td></tr>
+            <tr><td>150GF</td><td>150kW</td><td>165kW</td><td>400/230V</td><td>1500rpm</td><td>200g/kWh</td><td>2500×1000×1700</td><td>1800kg</td></tr>
+            <tr><td>200GF</td><td>200kW</td><td>220kW</td><td>400/230V</td><td>1500rpm</td><td>198g/kWh</td><td>2800×1100×1800</td><td>2200kg</td></tr>
+          </tbody>
+        </table>
+
+        <h3 class="sub-section-title">中大型工业机组（200-1000kW）</h3>
+        <table class="specs-table">
+          <thead>
+            <tr><th>型号</th><th>常用功率</th><th>备用功率</th><th>电压</th><th>油耗</th><th>尺寸(mm)</th><th>净重</th><th>保护功能</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>KC300GF</td><td>270kW</td><td>300kW</td><td>400/230V</td><td>205g/kWh</td><td>3000×1400×1900</td><td>3200kg</td><td>过压/欠频/超速</td></tr>
+            <tr><td>KC400GF</td><td>360kW</td><td>400kW</td><td>400/230V</td><td>205g/kWh</td><td>3200×1500×2000</td><td>3800kg</td><td>过压/欠频/超速</td></tr>
+            <tr><td>KC600GF</td><td>540kW</td><td>600kW</td><td>400/230V</td><td>205g/kWh</td><td>3350×1560×2135</td><td>4500kg</td><td>过压/欠频/超速</td></tr>
+            <tr><td>KC800GF</td><td>720kW</td><td>800kW</td><td>400/230V</td><td>208g/kWh</td><td>3800×1700×2300</td><td>5800kg</td><td>过压/欠频/超速</td></tr>
+          </tbody>
+        </table>
+
+        <h3 class="sub-section-title">燃气工业机组</h3>
+        <table class="specs-table">
+          <thead>
+            <tr><th>功率范围</th><th>燃料</th><th>耗气量</th><th>机油更换周期</th><th>热效率</th><th>适用场景</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>10-200kW</td><td>天然气/沼气</td><td>0.28-0.32m³/kWh</td><td>800-1000h</td><td>38-42%</td><td>分布式能源站</td></tr>
+            <tr><td>200-1000kW</td><td>天然气/沼气</td><td>0.28-0.32m³/kWh</td><td>800-1000h</td><td>40-44%</td><td>LNG分布式能源</td></tr>
+            <tr><td>1000-4200kW</td><td>天然气/煤层气</td><td>0.28-0.32m³/kWh</td><td>1000h</td><td>44%+</td><td>大型电厂、油田</td></tr>
+          </tbody>
+        </table>
+
+        <!-- ===== 三、户外光伏发电机组 ===== -->
+        <h2 class="section-title">三、户外光伏发电机组</h2>
+        <p style="color:#475569; margin-bottom:10px;">离网光储一体机，便携储能+户用成套，适用于露营、摆摊、农村自建房、基站、工地等。</p>
+
+        <h3 class="sub-section-title">1. 便携式光储电源</h3>
+        <table class="specs-table">
+          <thead>
+            <tr><th>功率</th><th>峰值功率</th><th>储能</th><th>光伏输入</th><th>输出电压</th><th>重量</th><th>特殊功能</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>300W</td><td>450W</td><td>0.3-0.5kWh</td><td>100W</td><td>220V</td><td>5kg</td><td>USB/DC输出</td></tr>
+            <tr><td>1000W</td><td>1500W</td><td>1-1.5kWh</td><td>400W</td><td>220V</td><td>12kg</td><td>带轮移动</td></tr>
+            <tr><td>3000W</td><td>4500W</td><td>2-3kWh</td><td>1200W</td><td>220V</td><td>25kg</td><td>APP监控</td></tr>
+            <tr><td>6000W</td><td>9000W</td><td>2-5kWh</td><td>2400W</td><td>220V</td><td>45kg</td><td>UPS切换</td></tr>
+          </tbody>
+        </table>
+
+        <h3 class="sub-section-title">2. 户用离网光伏成套</h3>
+        <table class="specs-table">
+          <thead>
+            <tr><th>型号</th><th>功率</th><th>光伏输入</th><th>MPPT范围</th><th>储能</th><th>输出</th><th>互补充电</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>HZ-MPS3L1</td><td>3kW</td><td>3500W</td><td>125-550Vdc</td><td>48V/100Ah</td><td>220V单相</td><td>光伏+燃油</td></tr>
+            <tr><td>HZ-MPS5L1</td><td>5kW</td><td>5600W</td><td>125-550Vdc</td><td>48V/200Ah</td><td>220V单相</td><td>光伏+燃油</td></tr>
+            <tr><td>HZ-MPS6L1</td><td>6kW</td><td>6500W</td><td>125-550Vdc</td><td>48V/300Ah</td><td>220V单相</td><td>光伏+燃油</td></tr>
+          </tbody>
+        </table>
+
+        <h3 class="sub-section-title">3. 工商业光储一体机</h3>
+        <table class="specs-table">
+          <thead>
+            <tr><th>型号</th><th>功率</th><th>储能容量</th><th>电压</th><th>防护等级</th><th>工作温度</th><th>功能</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>GCS-62.5/215</td><td>62.5kW</td><td>215kWh</td><td>400Vac三相</td><td>IP54</td><td>-20~55℃</td><td>PCS+BMS+EMS</td></tr>
+          </tbody>
+        </table>
+
+        <h3 class="sub-section-title">光伏组件（单晶主流）</h3>
+        <table class="specs-table">
+          <thead>
+            <tr><th>功率</th><th>转换效率</th><th>开路电压</th><th>尺寸</th><th>寿命</th><th>适用场景</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>450W</td><td>22%</td><td>48-50V</td><td>2094×1038×35mm</td><td>25年</td><td>户用、工商业</td></tr>
+            <tr><td>550W</td><td>23%</td><td>50-52V</td><td>2278×1134×35mm</td><td>25年</td><td>户用、工商业</td></tr>
+            <tr><td>700W</td><td>24%</td><td>52-55V</td><td>2384×1303×35mm</td><td>25年</td><td>大型电站</td></tr>
+          </tbody>
+        </table>
+
+        <!-- ===== 四、风力发电机组 ===== -->
+        <h2 class="section-title">四、风力发电机组</h2>
+        <p style="color:#475569; margin-bottom:10px;">家用小型水平轴/垂直轴风机、大型工业并网风机，适用于风光互补、离网供电、并网电站。</p>
+
+        <h3 class="sub-section-title">1. 水平轴三叶片风机（家用/商用）</h3>
+        <table class="specs-table">
+          <thead>
+            <tr><th>型号</th><th>额定功率</th><th>电压</th><th>启动风速</th><th>额定风速</th><th>风轮直径</th><th>主机重量</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>WTL600W</td><td>600W</td><td>24V/48V</td><td>2m/s</td><td>12m/s</td><td>1.2m</td><td>11kg</td></tr>
+            <tr><td>GWS-1KW</td><td>1000W</td><td>48V</td><td>2.5m/s</td><td>12m/s</td><td>1.8m</td><td>35kg</td></tr>
+            <tr><td>3kW家用款</td><td>3000W</td><td>96V</td><td>2.5m/s</td><td>12m/s</td><td>3.2m</td><td>70kg</td></tr>
+            <tr><td>5kW商用款</td><td>5000W</td><td>120V</td><td>2.5m/s</td><td>12m/s</td><td>4.0m</td><td>100kg</td></tr>
+          </tbody>
+        </table>
+
+        <h3 class="sub-section-title">2. 垂直轴风机（静音、屋顶安装）</h3>
+        <table class="specs-table">
+          <thead>
+            <tr><th>功率</th><th>启动风速</th><th>噪音</th><th>受风方式</th><th>适用场景</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>300W-2kW</td><td>1.8m/s</td><td>&lt;40dB</td><td>360°受风</td><td>居民区屋顶、市区</td></tr>
+          </tbody>
+        </table>
+
+        <h3 class="sub-section-title">3. 大型工业风机（并网电站）</h3>
+        <table class="specs-table">
+          <thead>
+            <tr><th>单机功率</th><th>轮毂高度</th><th>叶轮直径</th><th>切入风速</th><th>额定风速</th><th>输出电压</th><th>适用场景</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>2MW</td><td>80-100m</td><td>120-140m</td><td>3m/s</td><td>12-14m/s</td><td>690V</td><td>陆上风电场</td></tr>
+            <tr><td>3MW</td><td>100-120m</td><td>140-160m</td><td>3m/s</td><td>12-14m/s</td><td>690V</td><td>陆上/海上</td></tr>
+            <tr><td>5MW</td><td>120-140m</td><td>160-200m</td><td>3m/s</td><td>12-14m/s</td><td>690V</td><td>海上风电</td></tr>
+            <tr><td>15MW</td><td>140-160m</td><td>200-240m</td><td>3m/s</td><td>12-14m/s</td><td>690V</td><td>海上风电</td></tr>
+          </tbody>
+        </table>
+
+        <!-- ===== 五、综合混合发电系统 ===== -->
+        <h2 class="section-title" style="margin-top:30px;">五、综合混合发电系统</h2>
+        <table class="specs-table">
+          <thead>
+            <tr><th>系统类型</th><th>配置</th><th>适用场景</th><th>特点</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>家用离网型</td><td>3kW光伏 + 1kW风机 + 3kW静音汽油机 + 储能电池</td><td>偏远山区、无电网家庭</td><td>全天候不间断供电</td></tr>
+            <tr><td>工业备用型</td><td>50kW光伏储能 + 200kW柴油静音箱</td><td>工厂、农场、基站</td><td>光伏优先，阴天自动启动柴油机</td></tr>
+          </tbody>
+        </table>
+
+        <!-- ===== 核心配置 ===== -->
+        <h2 class="section-title" style="margin-top:30px;">核心配置</h2>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:15px; margin:15px 0; background:#F8FAFC; padding:20px; border-radius:16px;">
+          <div style="background:white; padding:12px 16px; border-radius:12px; border:1px solid #E2E8F0;">
+            <div style="font-weight:700; color:#0F172A;">⚡ 品类覆盖</div>
+            <div style="font-size:0.9rem; color:#475569;">燃油·光伏·风电·混合系统</div>
+          </div>
+          <div style="background:white; padding:12px 16px; border-radius:12px; border:1px solid #E2E8F0;">
+            <div style="font-weight:700; color:#0F172A;">📐 功率范围</div>
+            <div style="font-size:0.9rem; color:#475569;">300W - 4000kW</div>
+          </div>
+          <div style="background:white; padding:12px 16px; border-radius:12px; border:1px solid #E2E8F0;">
+            <div style="font-weight:700; color:#0F172A;">🔌 电压制式</div>
+            <div style="font-size:0.9rem; color:#475569;">单相220V / 三相400V / 690V</div>
+          </div>
+          <div style="background:white; padding:12px 16px; border-radius:12px; border:1px solid #E2E8F0;">
+            <div style="font-weight:700; color:#0F172A;">🛡️ 防护等级</div>
+            <div style="font-size:0.9rem; color:#475569;">IP23 / IP54 / IP65 可选</div>
+          </div>
+          <div style="background:white; padding:12px 16px; border-radius:12px; border:1px solid #E2E8F0;">
+            <div style="font-weight:700; color:#0F172A;">🌱 新能源</div>
+            <div style="font-size:0.9rem; color:#475569;">光伏板25年寿命 / 风机20年寿命</div>
+          </div>
+          <div style="background:white; padding:12px 16px; border-radius:12px; border:1px solid #E2E8F0;">
+            <div style="font-weight:700; color:#0F172A;">🎯 系统集成</div>
+            <div style="font-size:0.9rem; color:#475569;">风光储柴多能互补</div>
+          </div>
+        </div>
+
+        <!-- ===== 认证资质 ===== -->
+        <h2 class="section-title">认证资质</h2>
+        <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:15px; margin:15px 0; background:#F8FAFC; padding:20px; border-radius:16px;">
+          <div style="background:white; padding:12px; border-radius:12px; text-align:center; border:1px solid #E2E8F0;">
+            <div style="font-size:2rem; font-weight:800; color:#1E40AF;">CE</div>
+            <div style="font-size:0.8rem; color:#64748B;">全系列</div>
+          </div>
+          <div style="background:white; padding:12px; border-radius:12px; text-align:center; border:1px solid #E2E8F0;">
+            <div style="font-size:2rem; font-weight:800; color:#065F46;">RoHS</div>
+            <div style="font-size:0.8rem; color:#64748B;">全系列</div>
+          </div>
+          <div style="background:white; padding:12px; border-radius:12px; text-align:center; border:1px solid #E2E8F0;">
+            <div style="font-size:2rem; font-weight:800; color:#3730A3;">ISO9001</div>
+            <div style="font-size:0.8rem; color:#64748B;">生产管理体系</div>
+          </div>
+          <div style="background:white; padding:12px; border-radius:12px; text-align:center; border:1px solid #E2E8F0;">
+            <div style="font-size:2rem; font-weight:800; color:#1D4ED8;">TÜV</div>
+            <div style="font-size:0.8rem; color:#64748B;">光伏组件</div>
+          </div>
+        </div>
+
+        <!-- ===== 质保说明 ===== -->
+        <h2 class="section-title">质保说明</h2>
+        <div style="background:#F8FAFC; padding:16px 20px; border-radius:12px; margin-top:8px; border-left:4px solid #3B82F6;">
+          <p style="margin:0; color:#1E293B;"><strong>整机质保1年，核心部件（发电机/光伏板/风机）质保3-5年。</strong> 质保期内因质量问题出现故障，由我方负责维修技术和更换配件。</p>
+          <p style="margin:8px 0 0 0; font-size:0.85rem; color:#64748B;">注：所有产品出厂前经过100%全检测试。易损件、消耗品、人为损坏不在此范围内。</p>
+        </div>
+
+        <div style="background:#F8FAFC; padding:16px 20px; border-radius:12px; margin-top:10px; border-left:4px solid #10B981;">
+          <p style="margin:0; font-size:0.9rem; color:#475569;"><strong>💡 定制说明：</strong>支持全系列定制，包括功率、电压、燃料类型、防护等级、控制系统等。可根据客户需求提供风光储柴多能互补系统集成方案。</p>
+        </div>
+
+        <div class="action-buttons">
+          <a href="#inquiry" class="btn btn-primary" onclick="document.getElementById('inquiry').scrollIntoView({behavior:'smooth'})"><i class="fas fa-envelope"></i> Get Quote</a>
+          <a href="#" class="btn btn-success" target="_blank"><i class="fas fa-file-pdf"></i> Download Datasheet</a>
+          <a href="index.html" class="btn btn-outline"><i class="fas fa-arrow-left"></i> Back to Products</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="features-bar">
+  <div class="container">
+    <div class="features-grid">
+      <div class="feature-item"><i class="fas fa-certificate"></i><h4>多国认证</h4><p>CE·RoHS·ISO·TÜV</p></div>
+      <div class="feature-item"><i class="fas fa-bolt"></i><h4>全品类覆盖</h4><p>燃油·光伏·风电·混合</p></div>
+      <div class="feature-item"><i class="fas fa-leaf"></i><h4>清洁能源</h4><p>光伏·风电·燃气机组</p></div>
+      <div class="feature-item"><i class="fas fa-sync-alt"></i><h4>多能互补</h4><p>风光储柴一体化</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="inquiry-section" id="inquiry">
+  <div class="container">
+    <div class="inquiry-form">
+      <h2>询价 · 综合发电系统</h2>
+      <form action="https://formspree.io/f/xqkrgvda" method="POST">
+        <input type="hidden" name="_subject" value="Power Generation System Inquiry">
+        <div class="form-group">
+          <label>全名 *</label>
+          <input type="text" name="name" required placeholder="您的姓名 / 公司">
+        </div>
+        <div class="form-group">
+          <label>邮箱 *</label>
+          <input type="email" name="email" required placeholder="sales@company.com">
+        </div>
+        <div class="form-group">
+          <label>WhatsApp / 电话</label>
+          <input type="text" name="phone" placeholder="+86 123 4567">
+        </div>
+        <div class="form-group">
+          <label>感兴趣产品</label>
+          <input type="text" name="product_interest" placeholder="如：100kW柴油发电机组·静音型·2台">
+        </div>
+        <div class="form-group">
+          <label>您的需求</label>
+          <textarea name="message" rows="4" placeholder="请注明品类、功率、燃料、数量、目标市场、使用场景..."></textarea>
+        </div>
+        <div class="checkbox-group">
+          <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+          <label for="newsletter">我同意接收产品更新和行业资讯（可随时退订）</label>
+        </div>
+        <button type="submit" class="submit-btn"><i class="fas fa-paper-plane"></i> 提交询价</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="related-products">
+  <div class="container">
+    <h2 style="text-align:center; margin-bottom:40px;">您可能还感兴趣</h2>
+    <div class="related-grid">
+      <a href="power-pump-valve-series.html" class="related-card"><i class="fas fa-water"></i><h4>动力泵阀系列</h4><p>柴油机·水泵·阀门</p></a>
+      <a href="tracked-transporter.html" class="related-card"><i class="fas fa-tractor"></i><h4>履带运输车</h4><p>工地·山林·农业运输</p></a>
+      <a href="industrial-cable.html" class="related-card"><i class="fas fa-plug"></i><h4>工业线缆</h4><p>特种电缆·线束</p></a>
+      <a href="industrial-fan.html" class="related-card"><i class="fas fa-fan"></i><h4>工业风扇</h4><p>永磁变频吊扇·移动风扇</p></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4 style="color:white;">GTFI · <span style="color:#3B82F6;">Great Third Front Industry</span></h4>
+        <p style="color:#94A3B8; margin-top:8px;" class="notranslate">大三线工业</p>
+        <div class="brand-note notranslate" style="color:#94A3B8; font-size:0.75rem; max-width:300px;">
+          Inheriting industrial heritage from China's Great Third Front Construction (1964–1980s).<br>
+          （传承中国大三线建设工业遗产，1964–1980年代）
+        </div>
+        <div style="margin-top:12px; font-size:0.7rem; color:#62748e;">GTFI · Great Third Front Industry</div>
+        <div style="margin-top:12px; font-size:0.75rem; color:#94A3B8;">
+          <strong>Address:</strong> 中国重庆两江新区工业园中心 (Chongqing Liangjiang New Area Industrial Park Center, China)
+        </div>
+        <div style="margin-top:8px; display:flex; flex-direction:column; gap:6px;">
+          <div style="display:flex; align-items:center; gap:10px; color:#94A3B8;">
+            <i class="fab fa-whatsapp" style="color:#25D366; font-size:18px;"></i>
+            <a href="https://wa.me/8618710873319" target="_blank" style="color:#94A3B8; text-decoration:none; font-weight:500;">
+              +86 187 1087 3319
+            </a>
+          </div>
+          <div style="display:flex; align-items:center; gap:10px; color:#94A3B8;">
+            <i class="fas fa-envelope" style="color:#3B82F6; font-size:16px;"></i>
+            <a href="mailto:fuba6830@gmail.com" style="color:#94A3B8; text-decoration:none; font-weight:500;">
+              fuba6830@gmail.com
+            </a>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h4 style="color:white;">Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#products">Products</a></li>
+          <li><a href="index.html#factory">OEM & Factory</a></li>
+          <li><a href="index.html#contact">Inquiry</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 style="color:white;">Legal</h4>
+        <ul>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms-of-service.html">Terms of Service</a></li>
+          <li><a href="warranty-policy.html">Warranty Policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 style="color:white;">Certifications</h4>
+        <ul>
+          <li style="color:#94A3B8;">CE / RoHS / ISO9001 / TÜV</li>
+          <li style="color:#94A3B8;">风光储柴多能互补</li>
+          <li style="color:#94A3B8;">IP23/IP54/IP65</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2025 GTFI · Great Third Front Industry (大三线工业) — Inheriting Industrial Heritage · Serving Global Industry</div>
+      <div class="footer-legal-links">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-of-service.html">Terms of Service</a>
+        <a href="warranty-policy.html">Warranty Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  function toggleMenu(){ document.getElementById('nav-links').classList.toggle('active'); }
+
+  (function(){
+    var statusEl=document.getElementById('translate-status');
+    if(window.location.protocol==='file:'){ statusEl.textContent='⚠️ Translate unavailable in local preview'; statusEl.className='error'; return; }
+    statusEl.textContent='Loading...';
+    var script=document.createElement('script');
+    script.src='//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
+    script.onload=function(){ statusEl.textContent='✓ Translate ready'; statusEl.className='success'; };
+    script.onerror=function(){ statusEl.textContent='⚠️ Translate failed to load'; statusEl.className='error'; };
+    document.head.appendChild(script);
+  })();
+  window.googleTranslateElementInit=function(){
+    new google.translate.TranslateElement({pageLanguage:'en', includedLanguages:'en,zh-CN,es,ar,fr,ru,pt,ja', layout:google.translate.TranslateElement.InlineLayout.SIMPLE, autoDisplay:false}, 'google_translate_element');
+    document.querySelectorAll('.notranslate').forEach(el=>el.classList.add('notranslate'));
+  };
+
+  var tawkLoaded=false;
+  function loadTawkTo(){
+    if(tawkLoaded) return;
+    tawkLoaded=true;
+    var s1=document.createElement("script"), s0=document.getElementsByTagName("script")[0];
+    s1.async=true;
+    s1.src='https://embed.tawk.to/YOUR_PROPERTY_ID/YOUR_WIDGET_ID';
+    s1.charset='UTF-8';
+    s1.setAttribute('crossorigin','*');
+    s0.parentNode.insertBefore(s1,s0);
+  }
+  setTimeout(loadTawkTo,3000);
+  window.addEventListener('scroll', function checkScroll(){
+    var scrollPercent=(window.scrollY+window.innerHeight)/document.documentElement.scrollHeight;
+    if(scrollPercent>0.7){ loadTawkTo(); window.removeEventListener('scroll',checkScroll); }
+  });
+
+  document.querySelectorAll('a[href^="#"]').forEach(anchor=>{
+    anchor.addEventListener('click',function(e){
+      e.preventDefault();
+      var target=document.querySelector(this.getAttribute('href'));
+      if(target) target.scrollIntoView({behavior:'smooth'});
+    });
+  });
+
+  function openVideoModal(){
+    document.getElementById('videoModal').classList.add('show');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeVideoModal(){
+    document.getElementById('videoModal').classList.remove('show');
+    document.body.style.overflow = 'auto';
+  }
+  function playVideo(url){
+    document.querySelector('.video-wrapper iframe').src = url;
+    closeVideoModal();
+  }
+  document.getElementById('videoModal')?.addEventListener('click', function(e){
+    if(e.target === this) closeVideoModal();
+  });
+</script>
+
+<!-- Video Modal -->
+<div id="videoModal" class="video-modal">
+  <div class="video-modal-content">
+    <button class="video-modal-close" onclick="closeVideoModal()">✕</button>
+    <h3 style="color:white; margin-bottom:10px;">更多视频</h3>
+    <div class="video-modal-grid">
+      <div class="video-modal-item" onclick="playVideo('https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?rel=0')">
+        <img src="https://picsum.photos/400/200?random=1801" alt="Factory">
+        <div class="info"><h4>发电机组生产线</h4><p>燃油/燃气机组制造</p></div>
+      </div>
+      <div class="video-modal-item" onclick="playVideo('https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?rel=0')">
+        <img src="https://picsum.photos/400/200?random=1802" alt="Solar">
+        <div class="info"><h4>光伏系统</h4><p>户用离网·光储一体</p></div>
+      </div>
+      <div class="video-modal-item" onclick="playVideo('https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?rel=0')">
+        <img src="https://picsum.photos/400/200?random=1803" alt="Wind">
+        <div class="info"><h4>风力发电</h4><p>小型风机·风光互补</p></div>
+      </div>
+      <div class="video-modal-item" onclick="playVideo('https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?rel=0')">
+        <img src="https://picsum.photos/400/200?random=1804" alt="Hybrid">
+        <div class="info"><h4>混合系统</h4><p>风光储柴联动演示</p></div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

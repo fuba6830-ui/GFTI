@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>电焊机全系列 | 焊机·焊材·自动焊接 | GTFI</title>
+  <meta name="google" content="notranslate">
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #1E293B; background: #F8FAFC; line-height:1.6; }
+    .container { max-width: 1400px; margin:0 auto; padding:0 24px; }
+    .btn { display:inline-block; padding:14px 36px; border-radius:50px; font-weight:700; font-size:1rem; cursor:pointer; text-align:center; transition:all 0.3s; border:none; }
+    .btn-primary { background:linear-gradient(105deg,#3B82F6,#2563EB); color:#fff; box-shadow:0 8px 25px rgba(59,130,246,0.35); }
+    .btn-primary:hover { transform:translateY(-4px); box-shadow:0 15px 30px rgba(59,130,246,0.45); }
+    .btn-outline { border:2px solid #3B82F6; color:#3B82F6; background:transparent; }
+    .btn-outline:hover { background:#3B82F6; color:#fff; transform:translateY(-2px); }
+    .btn-success { background:linear-gradient(105deg,#10B981,#059669); color:#fff; box-shadow:0 8px 25px rgba(16,185,129,0.35); }
+    .btn-success:hover { transform:translateY(-4px); box-shadow:0 15px 30px rgba(16,185,129,0.45); }
+    header { background:rgba(255,255,255,0.95); backdrop-filter:blur(12px); box-shadow:0 2px 20px rgba(0,0,0,0.05); position:sticky; top:0; z-index:100; border-bottom:1px solid rgba(59,130,246,0.1); }
+    .nav-wrapper { display:flex; justify-content:space-between; align-items:center; padding:14px 0; flex-wrap:wrap; gap:12px; }
+    .logo-main { font-size:24px; font-weight:800; background:linear-gradient(135deg,#0F172A,#3B82F6); -webkit-background-clip:text; background-clip:text; color:transparent; }
+    .logo-main span { background:none; color:#3B82F6; }
+    .logo-chinese { font-size:14px; font-weight:600; color:#3B82F6; }
+    .nav-right { display:flex; align-items:center; gap:20px; }
+    .goog-te-gadget-simple { background:#F1F5F9 !important; border:none !important; border-radius:40px !important; padding:6px 16px !important; font-family:inherit !important; font-size:14px !important; font-weight:600 !important; }
+    .goog-te-gadget-simple .goog-te-menu-value span { color:#1E293B !important; }
+    .goog-te-gadget-simple img { display:none !important; }
+    .goog-te-banner-frame.skiptranslate, .goog-te-balloon-frame { display:none !important; }
+    body { top:0px !important; }
+    nav ul { display:flex; gap:32px; list-style:none; align-items:center; }
+    nav a { font-weight:600; color:#1E293B; text-decoration:none; cursor:pointer; }
+    nav a:hover { color:#2563EB; }
+    .mobile-menu-btn { display:none; background:none; border:none; font-size:28px; cursor:pointer; }
+    .breadcrumb { background:#F1F5F9; padding:16px 0; font-size:0.9rem; color:#475569; }
+    .breadcrumb a { color:#3B82F6; }
+    .breadcrumb a:hover { text-decoration:underline; }
+    .product-main { padding:50px 0; }
+    .product-grid { display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:start; }
+    .product-gallery .main-image { width:100%; border-radius:24px; overflow:hidden; box-shadow:0 20px 40px rgba(0,0,0,0.08); background:#EFF6FF; }
+    .product-gallery .main-image img { width:100%; height:auto; display:block; }
+    .thumbnails { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-top:16px; }
+    .thumbnails img { width:100%; height:80px; object-fit:cover; border-radius:12px; cursor:pointer; border:2px solid transparent; transition:0.2s; }
+    .thumbnails img:hover { border-color:#3B82F6; }
+    @media (max-width:600px){ .thumbnails { grid-template-columns:repeat(2,1fr); } }
+    .product-info h1 { font-size:2.8rem; font-weight:800; color:#0F172A; margin-bottom:12px; }
+    .product-info .subtitle { font-size:1.2rem; color:#475569; margin-bottom:20px; border-left:4px solid #3B82F6; padding-left:16px; }
+    .price-area { background:linear-gradient(135deg,#F8FAFC,#EFF6FF); border-radius:20px; padding:20px 24px; margin:20px 0; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; }
+    .price-area .price { font-size:2rem; font-weight:800; color:#0F172A; }
+    .price-area .price small { font-size:1rem; font-weight:400; color:#64748B; }
+    .product-description p { margin-bottom:16px; color:#334155; }
+    .brand-mini {
+      background:linear-gradient(135deg,#F8FAFC,#EFF6FF);
+      border-radius:16px;
+      padding:20px 24px;
+      margin:20px 0;
+      border-left:4px solid #3B82F6;
+    }
+    .brand-mini h4 { font-size:1rem; color:#0F172A; margin-bottom:6px; }
+    .brand-mini h4 i { color:#3B82F6; margin-right:8px; }
+    .brand-mini p { font-size:0.9rem; color:#475569; line-height:1.7; margin:0; }
+    .specs-table { width:100%; border-collapse:collapse; margin:20px 0; font-size:0.85rem; }
+    .specs-table th { background:#F1F5F9; padding:10px 10px; text-align:left; font-weight:700; color:#0F172A; border-bottom:2px solid #E2E8F0; }
+    .specs-table td { padding:8px 10px; border-bottom:1px solid #E2E8F0; vertical-align:middle; }
+    .specs-table tr:hover { background:#F8FAFC; }
+    .specs-table .badge { display:inline-block; background:#DBEAFE; color:#1E40AF; padding:1px 8px; border-radius:12px; font-size:0.7rem; font-weight:600; margin-right:3px; }
+    .specs-table .badge.ul { background:#D1FAE5; color:#065F46; }
+    .specs-table .badge.ccc { background:#FEF3C7; color:#92400E; }
+    .specs-table .badge.iso { background:#E0E7FF; color:#3730A3; }
+    @media (max-width:768px){ .specs-table { font-size:0.7rem; } .specs-table th, .specs-table td { padding:4px 6px; } }
+    .section-title { font-size:1.5rem; margin-top:30px; margin-bottom:15px; color:#0F172A; border-bottom:2px solid #E2E8F0; padding-bottom:8px; }
+    .video-section { margin:30px 0; }
+    .video-wrapper { position:relative; padding-bottom:56.25%; height:0; overflow:hidden; border-radius:20px; background:#000; box-shadow:0 12px 30px rgba(0,0,0,0.1); }
+    .video-wrapper iframe { position:absolute; top:0; left:0; width:100%; height:100%; border:0; }
+    .video-section h4 { font-size:1.4rem; margin-bottom:12px; }
+    .video-section h4 i { font-size:2rem; color:#3B82F6; margin-right:8px; }
+    .action-buttons { display:flex; gap:16px; flex-wrap:wrap; margin:30px 0; }
+    .action-buttons .btn { flex:1; min-width:180px; }
+    .features-bar { background:white; padding:40px 0; border-top:1px solid #E2E8F0; border-bottom:1px solid #E2E8F0; }
+    .features-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:30px; text-align:center; }
+    .feature-item i { font-size:36px; color:#3B82F6; margin-bottom:12px; }
+    .feature-item h4 { font-size:1.1rem; margin-bottom:6px; color:#0F172A; }
+    .feature-item p { font-size:0.85rem; color:#64748B; }
+    .inquiry-section { background:linear-gradient(135deg,#F8FAFC,#EFF6FF); padding:60px 0; border-radius:48px; margin:40px 0; }
+    .inquiry-form { max-width:700px; margin:0 auto; background:white; padding:40px; border-radius:36px; box-shadow:0 20px 40px rgba(0,0,0,0.05); }
+    .inquiry-form h2 { text-align:center; margin-bottom:30px; }
+    .form-group { margin-bottom:20px; }
+    .form-group label { display:block; font-weight:500; margin-bottom:6px; font-size:0.95rem; }
+    .form-group input, .form-group textarea, .form-group select { width:100%; padding:14px 18px; border:1.5px solid #E2E8F0; border-radius:18px; font-size:1rem; transition:0.2s; background:#FAFDFF; }
+    .form-group input:focus, .form-group textarea:focus, .form-group select:focus { border-color:#3B82F6; outline:none; box-shadow:0 0 0 4px rgba(59,130,246,0.1); }
+    .checkbox-group { display:flex; align-items:center; gap:10px; margin-top:8px; }
+    .checkbox-group input[type="checkbox"] { width:18px; height:18px; }
+    .submit-btn { width:100%; padding:16px; background:linear-gradient(105deg,#3B82F6,#2563EB); color:white; border:none; border-radius:40px; font-weight:700; font-size:1.1rem; cursor:pointer; transition:0.2s; }
+    .submit-btn:hover { transform:translateY(-2px); box-shadow:0 12px 25px rgba(59,130,246,0.3); }
+    .related-products { padding:60px 0; }
+    .related-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:30px; }
+    .related-card { background:white; border-radius:20px; padding:24px; text-align:center; box-shadow:0 6px 14px rgba(0,0,0,0.04); transition:0.3s; border:1px solid #E2E8F0; }
+    .related-card:hover { transform:translateY(-6px); box-shadow:0 16px 30px rgba(0,0,0,0.08); }
+    .related-card i { font-size:40px; color:#3B82F6; margin-bottom:12px; }
+    .related-card h4 { font-size:1.1rem; margin-bottom:6px; }
+    .related-card p { font-size:0.8rem; color:#64748B; }
+    footer { background:#0F172A; color:#94A3B8; padding:40px 0 20px; margin-top:40px; }
+    .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:30px; }
+    .footer-grid h4 { color:white; margin-bottom:16px; }
+    .footer-grid ul { list-style:none; }
+    .footer-grid ul li { margin-bottom:8px; }
+    .footer-grid a { color:#94A3B8; text-decoration:none; }
+    .footer-grid a:hover { color:#3B82F6; }
+    .brand-note { font-size:0.75rem; opacity:0.7; margin-top:8px; }
+    .footer-bottom { text-align:center; padding-top:20px; border-top:1px solid #2D3A5E; margin-top:20px; font-size:0.8rem; }
+    .footer-legal-links { display:flex; gap:20px; justify-content:center; margin-top:10px; flex-wrap:wrap; }
+    .footer-legal-links a { color:#94A3B8; text-decoration:none; cursor:pointer; }
+    .footer-legal-links a:hover { color:#3B82F6; }
+    .video-modal { display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.85); z-index:9999; justify-content:center; align-items:center; padding:40px; }
+    .video-modal.show { display:flex; }
+    .video-modal-content { background:#1E293B; border-radius:28px; max-width:900px; width:100%; max-height:90vh; overflow-y:auto; padding:30px; position:relative; }
+    .video-modal-close { position:absolute; top:15px; right:20px; font-size:32px; color:white; cursor:pointer; background:none; border:none; }
+    .video-modal-close:hover { color:#3B82F6; }
+    .video-modal-grid { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-top:20px; }
+    .video-modal-item { background:#2D3748; border-radius:16px; overflow:hidden; cursor:pointer; transition:0.2s; }
+    .video-modal-item:hover { transform:scale(1.02); }
+    .video-modal-item img { width:100%; height:120px; object-fit:cover; }
+    .video-modal-item .info { padding:12px; color:#E2E8F0; }
+    .video-modal-item .info h4 { font-size:0.95rem; color:white; margin-bottom:4px; }
+    .video-modal-item .info p { font-size:0.8rem; color:#94A3B8; }
+    .contact-methods { margin-top:20px; }
+    .method { display:flex; align-items:center; gap:14px; margin-bottom:12px; background:white; padding:12px 20px; border-radius:60px; transition:0.2s; box-shadow:0 2px 8px rgba(0,0,0,0.04); }
+    .method:hover { transform:translateX(6px); box-shadow:0 6px 16px rgba(0,0,0,0.08); }
+    .method i { font-size:20px; color:#3B82F6; width:28px; text-align:center; }
+    .method a { color:inherit; text-decoration:none; font-weight:500; }
+    .method a:hover { color:#3B82F6; }
+    @media (max-width:768px){
+      .mobile-menu-btn { display:block; }
+      nav ul { display:none; position:absolute; top:100%; left:0; right:0; background:white; flex-direction:column; padding:20px; box-shadow:0 12px 20px rgba(0,0,0,0.1); border-radius:0 0 24px 24px; }
+      nav ul.active { display:flex; }
+      .product-grid { grid-template-columns:1fr; gap:30px; }
+      .product-info h1 { font-size:2rem; }
+      .price-area { flex-direction:column; align-items:flex-start; gap:10px; }
+      .action-buttons .btn { flex:1 1 100%; }
+      .footer-grid { grid-template-columns:1fr; }
+      .video-modal { padding:20px; }
+      .video-modal-grid { grid-template-columns:1fr; }
+      .specs-table { font-size:0.65rem; }
+    }
+    .skiptranslate iframe { display:none; }
+    .notranslate { transition:none; }
+    #translate-status { font-size:0.8rem; color:#94A3B8; margin-left:8px; }
+    #translate-status.error { color:#ef4444; }
+    #translate-status.success { color:#10B981; }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container nav-wrapper">
+    <div>
+      <div class="logo-main notranslate">GTFI · <span>Great Third Front Industry</span></div>
+      <div class="logo-chinese notranslate">大三线工业</div>
+    </div>
+    <div class="nav-right">
+      <div id="google_translate_element" style="display:inline-block;"></div>
+      <span id="translate-status">Loading...</span>
+      <button class="mobile-menu-btn" onclick="toggleMenu()"><i class="fas fa-bars"></i></button>
+    </div>
+    <nav>
+      <ul id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#products">Products</a></li>
+        <li><a href="index.html#factory">OEM & Factory</a></li>
+        <li><a href="index.html#contact">Inquiry</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="breadcrumb">
+  <div class="container">
+    <a href="index.html">Home</a> &gt; <a href="index.html#products">Products</a> &gt; <strong>电焊机全系列 · Welding Machine</strong>
+  </div>
+</div>
+
+<section class="product-main">
+  <div class="container">
+    <div class="product-grid">
+      <!-- 左列：图片+视频 -->
+      <div class="product-gallery">
+        <div class="main-image">
+          <img src="https://picsum.photos/800/600?random=901" alt="Welding Machine" id="mainImg">
+        </div>
+        <div class="thumbnails">
+          <img src="https://picsum.photos/200/150?random=911" alt="view1" onclick="document.getElementById('mainImg').src=this.src">
+          <img src="https://picsum.photos/200/150?random=912" alt="view2" onclick="document.getElementById('mainImg').src=this.src">
+          <img src="https://picsum.photos/200/150?random=913" alt="view3" onclick="document.getElementById('mainImg').src=this.src">
+          <img src="https://picsum.photos/200/150?random=914" alt="view4" onclick="document.getElementById('mainImg').src=this.src">
+          <img src="https://picsum.photos/200/150?random=915" alt="view5" onclick="document.getElementById('mainImg').src=this.src">
+          <img src="https://picsum.photos/200/150?random=916" alt="view6" onclick="document.getElementById('mainImg').src=this.src">
+          <img src="https://picsum.photos/200/150?random=917" alt="view7" onclick="document.getElementById('mainImg').src=this.src">
+          <img src="https://picsum.photos/200/150?random=918" alt="view8" onclick="document.getElementById('mainImg').src=this.src">
+          <img src="https://picsum.photos/200/150?random=919" alt="view9" onclick="document.getElementById('mainImg').src=this.src">
+        </div>
+        <div class="video-section">
+          <h4><i class="fas fa-play-circle"></i> Product Video</h4>
+          <div class="video-wrapper">
+            <iframe src="https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?rel=0" allowfullscreen></iframe>
+          </div>
+          <div style="margin-top:12px; text-align:right;">
+            <button onclick="openVideoModal()" style="background:none; border:none; color:#3B82F6; font-weight:600; font-size:1rem; cursor:pointer;">
+              <i class="fas fa-plus-circle"></i> More Videos
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 右列：产品信息 -->
+      <div class="product-info">
+        <h1>电焊机全系列 · Welding Machine</h1>
+        <div class="subtitle">焊机 · 焊材 · 自动焊接机 · 全系列工业焊接解决方案</div>
+
+        <!-- 认证标识 -->
+        <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:20px;">
+          <span style="background:#DBEAFE; color:#1E40AF; padding:4px 14px; border-radius:30px; font-size:0.8rem; font-weight:600;">CE</span>
+          <span style="background:#D1FAE5; color:#065F46; padding:4px 14px; border-radius:30px; font-size:0.8rem; font-weight:600;">RoHS</span>
+          <span style="background:#FEF3C7; color:#92400E; padding:4px 14px; border-radius:30px; font-size:0.8rem; font-weight:600;">CCC</span>
+          <span style="background:#E0E7FF; color:#3730A3; padding:4px 14px; border-radius:30px; font-size:0.8rem; font-weight:600;">ISO9001</span>
+          <span style="background:#DBEAFE; color:#1E40AF; padding:4px 14px; border-radius:30px; font-size:0.8rem; font-weight:600;">能效等级</span>
+        </div>
+
+        <div class="price-area">
+          <div><span class="price">$150</span> <small>起 / unit</small></div>
+          <span style="color:#10B981; font-weight:600;"><i class="fas fa-check-circle"></i> In Stock</span>
+        </div>
+
+        <div class="product-description">
+          <p>GTFI 电焊机全系列产品涵盖逆变式手工焊、氩弧焊、脉冲氩弧焊、交直流脉冲氩弧焊、气体保护焊、手持激光焊、等离子切割、埋弧焊、碳弧气刨等全品类焊接设备。产品采用数字化芯片控制技术，电弧精准稳定，广泛应用于钢结构、船舶制造、压力容器、石油化工、电力建设、建筑施工、机械加工等行业。</p>
+          <p>核心优势：数字化控制，电弧精准稳定；双IGBT模块，功率强劲；宽电压自适应（110V-540V）；高效节能，能效等级认证；三防工艺（防潮、防尘、防盐雾），坚固耐用。</p>
+        </div>
+
+        <!-- 品牌故事模块 -->
+        <div class="brand-mini">
+          <h4><i class="fas fa-industry"></i> GTFI · 大三线工业</h4>
+          <p>源自1964年国家大三线建设，数十年的重型工业积累形成了严格的加工标准与持久的工匠精神。我们传承这份工业遗产，专注于为全球工业客户提供可靠的机械制造与精密加工服务。</p>
+        </div>
+
+        <!-- ===== 一、逆变式手工焊 ===== -->
+        <h2 class="section-title">一、逆变式手工焊</h2>
+
+        <table class="specs-table">
+          <thead>
+            <tr><th>型号</th><th>电压</th><th>电流范围</th><th>特色功能</th><th>应用领域</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>ZX7-200GTE</td><td>220V</td><td>20-200A</td><td>防粘条，新手易上手</td><td>家用、工地、装潢</td></tr>
+            <tr><td>ZX7-250GTE</td><td>220V</td><td>20-250A</td><td>防粘条，内置热引弧</td><td>家用、工地、维修</td></tr>
+            <tr><td>ZX7-280GTS</td><td>220/380V</td><td>20-280A</td><td>双电压自适应，多板结构</td><td>工地、钢结构</td></tr>
+            <tr><td>ZX7-315GTS</td><td>220/380V</td><td>20-315A</td><td>双电压自适应，多板结构</td><td>工地、钢结构</td></tr>
+            <tr><td>ZX7-400GTE</td><td>380V</td><td>20-400A</td><td>双IGBT模块，碳钢/不锈钢/铜</td><td>重工、造船</td></tr>
+            <tr><td>ZX7-400GTI</td><td>110-540V</td><td>20-400A</td><td>全相位全电压自适应</td><td>全球市场通用</td></tr>
+            <tr><td>ZX7-400T</td><td>380V</td><td>20-400A</td><td>双IGBT模块，三防工艺</td><td>钢结构、造船</td></tr>
+            <tr><td>ZX7-400T PRO</td><td>380V</td><td>20-400A</td><td>双表显示，防触电功能</td><td>重工、造船</td></tr>
+            <tr><td>ZX7-500T</td><td>380V</td><td>20-500A</td><td>双IGBT模块，三防工艺</td><td>钢结构、重工</td></tr>
+            <tr><td>ZX7-630T</td><td>380V</td><td>20-630A</td><td>碳弧气刨，8mm碳棒</td><td>重工、铸造</td></tr>
+            <tr><td>TZ-400</td><td>380V</td><td>20-400A</td><td>经典手工焊，坚固耐用</td><td>建筑、钢结构</td></tr>
+            <tr><td>TZ-500</td><td>380V</td><td>20-500A</td><td>经典手工焊，坚固耐用</td><td>建筑、钢结构</td></tr>
+            <tr><td>BX1-500-2</td><td>380V</td><td>50-500A</td><td>100%无氧铜，交流经典</td><td>建筑、钢结构、船舶</td></tr>
+          </tbody>
+        </table>
+
+        <!-- ===== 二、氩弧焊 ===== -->
+        <h2 class="section-title">二、氩弧焊</h2>
+
+        <table class="specs-table">
+          <thead>
+            <tr><th>型号</th><th>电压</th><th>电流范围</th><th>特色功能</th><th>应用领域</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>WS-200GTE</td><td>220V</td><td>5-200A</td><td>高起弧成功率</td><td>不锈钢制品、管道</td></tr>
+            <tr><td>WS-250GTE</td><td>220V</td><td>5-250A</td><td>高起弧成功率</td><td>不锈钢制品、管道</td></tr>
+            <tr><td>WS-300GTS</td><td>220/380V</td><td>5-300A</td><td>双电压自适应，有手工焊</td><td>石油化工、压力容器</td></tr>
+            <tr><td>WS-300V</td><td>220V</td><td>5-300A</td><td>数字化控制</td><td>不锈钢制品、管道</td></tr>
+          </tbody>
+        </table>
+
+        <!-- ===== 三、脉冲氩弧焊 ===== -->
+        <h2 class="section-title">三、脉冲氩弧焊</h2>
+
+        <table class="specs-table">
+          <thead>
+            <tr><th>型号</th><th>电压</th><th>电流范围</th><th>特色功能</th><th>应用领域</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>WSM-250GTE</td><td>220V</td><td>5-250A</td><td>脉冲/直流/手工焊</td><td>不锈钢、钛合金</td></tr>
+            <tr><td>WSM-400T</td><td>380V</td><td>5-400A</td><td>脉冲2000Hz，数控接口</td><td>压力容器、管道</td></tr>
+            <tr><td>WSM-400T PRO</td><td>380V</td><td>5-400A</td><td>提拉/高频/脉冲/手工焊</td><td>石油化工、核电</td></tr>
+            <tr><td>WSM-500T</td><td>380V</td><td>5-500A</td><td>脉冲2000Hz，数控接口</td><td>压力容器、管道</td></tr>
+            <tr><td>WSME-250V</td><td>220V</td><td>5-250A</td><td>交直流脉冲，6项功能</td><td>铝、镁、不锈钢</td></tr>
+            <tr><td>WSME-350T</td><td>380V</td><td>5-350A</td><td>交直流脉冲，6项功能</td><td>铝、镁、不锈钢</td></tr>
+          </tbody>
+        </table>
+
+        <!-- ===== 四、气体保护焊 ===== -->
+        <h2 class="section-title">四、气体保护焊</h2>
+
+        <table class="specs-table">
+          <thead>
+            <tr><th>型号</th><th>电压</th><th>电流范围</th><th>特色功能</th><th>应用领域</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>NB-250V</td><td>220V</td><td>30-250A</td><td>1/5kg药芯焊丝</td><td>家用、野外作业</td></tr>
+            <tr><td>NB-315V</td><td>220/380V</td><td>30-315A</td><td>5/20kg药芯/实心焊丝</td><td>建筑工地、机械加工</td></tr>
+            <tr><td>NB-280YT</td><td>380V</td><td>30-280A</td><td>矢量加速技术，快速点焊</td><td>车辆制造、金属网格</td></tr>
+            <tr><td>NB-280</td><td>380V</td><td>30-280A</td><td>双IGBT，专家参数</td><td>钢结构、机械加工</td></tr>
+            <tr><td>NB-350</td><td>380V</td><td>30-350A</td><td>双IGBT，专家参数</td><td>钢结构、车辆制造</td></tr>
+            <tr><td>NB-500</td><td>380V</td><td>30-500A</td><td>双IGBT，专家参数</td><td>钢结构、造船</td></tr>
+            <tr><td>NB-500 PRO</td><td>380V</td><td>30-500A</td><td>100%暂载率，专家参数</td><td>重工、造船</td></tr>
+            <tr><td>NB-500H</td><td>380V</td><td>30-500A</td><td>100%暂载率，自锁可调</td><td>重工、造船</td></tr>
+            <tr><td>NB-350T</td><td>380V</td><td>30-350A</td><td>软开关，双驱送丝</td><td>钢结构、造船</td></tr>
+            <tr><td>NB-500T</td><td>380V</td><td>30-500A</td><td>软开关，三防工艺</td><td>钢结构、造船</td></tr>
+            <tr><td>TR-630</td><td>380V</td><td>30-630A</td><td>100%暂载率，重工造型</td><td>钢结构、造船</td></tr>
+          </tbody>
+        </table>
+
+        <!-- ===== 五、手持激光焊 ===== -->
+        <h2 class="section-title">五、手持激光焊</h2>
+
+        <table class="specs-table">
+          <thead>
+            <tr><th>型号</th><th>功率</th><th>模式</th><th>特色功能</th><th>应用领域</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>TS-1500</td><td>1500W</td><td>连续/脉冲</td><td>7寸触屏，适合手持/机器人</td><td>不锈钢、碳钢、铝</td></tr>
+            <tr><td>TS-2000</td><td>2000W</td><td>连续/脉冲</td><td>7寸触屏，适合手持/机器人</td><td>不锈钢、碳钢、铝</td></tr>
+            <tr><td>TS-3000</td><td>3000W</td><td>连续/脉冲</td><td>双送丝，适合中厚板</td><td>不锈钢、碳钢、铝</td></tr>
+            <tr><td>TS-2000CX</td><td>2000W</td><td>连续/脉冲</td><td>激光除锈功能</td><td>除锈、表面处理</td></tr>
+            <tr><td>TS-3000CX</td><td>3000W</td><td>连续/脉冲</td><td>激光除锈功能</td><td>除锈、表面处理</td></tr>
+          </tbody>
+        </table>
+
+        <!-- ===== 六、等离子切割 ===== -->
+        <h2 class="section-title">六、等离子切割</h2>
+
+        <table class="specs-table">
+          <thead>
+            <tr><th>型号</th><th>电压</th><th>切割能力</th><th>特色功能</th><th>应用领域</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>LGK-80GTS</td><td>220/380V</td><td>品质切割30mm</td><td>内置气泵，双电压自适应</td><td>工地、维修</td></tr>
+            <tr><td>LGK-100T</td><td>380V</td><td>品质切割30mm</td><td>双IGBT模块</td><td>钢结构、船舶</td></tr>
+            <tr><td>LGK-120T</td><td>380V</td><td>品质切割35mm</td><td>双IGBT模块</td><td>钢结构、船舶</td></tr>
+            <tr><td>LGK-100B</td><td>380V</td><td>品质切割30mm</td><td>内置气泵，脚轮</td><td>工地、野外</td></tr>
+            <tr><td>LGK-120B</td><td>380V</td><td>品质切割35mm</td><td>内置气泵，脚轮</td><td>工地、野外</td></tr>
+            <tr><td>LGK-160B</td><td>380V</td><td>品质切割40mm</td><td>大功率气泵，油水分离</td><td>重工、造船</td></tr>
+            <tr><td>TL-160</td><td>380V</td><td>极限切割80mm</td><td>中厚板利器</td><td>重工、钢结构</td></tr>
+          </tbody>
+        </table>
+
+        <!-- ===== 七、埋弧焊 & 碳弧气刨 ===== -->
+        <h2 class="section-title">七、埋弧焊 & 碳弧气刨</h2>
+
+        <table class="specs-table">
+          <thead>
+            <tr><th>型号</th><th>类型</th><th>功率/电流</th><th>特色功能</th><th>应用领域</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>TM-1250</td><td>埋弧焊</td><td>1250A</td><td>全数字控制，模块化组合</td><td>重工、钢结构</td></tr>
+            <tr><td>TM-1600</td><td>埋弧焊</td><td>1600A</td><td>全数字控制，模块化组合</td><td>重工、钢结构</td></tr>
+            <tr><td>TB-1000</td><td>碳弧气刨</td><td>1000A</td><td>强劲气刨，模块化组合</td><td>铸造、重工</td></tr>
+          </tbody>
+        </table>
+
+        <!-- ===== 核心配置 ===== -->
+        <h2 class="section-title" style="margin-top:30px;">核心配置</h2>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:15px; margin:15px 0; background:#F8FAFC; padding:20px; border-radius:16px;">
+          <div style="background:white; padding:12px 16px; border-radius:12px; border:1px solid #E2E8F0;">
+            <div style="font-weight:700; color:#0F172A;">⚡ 控制技术</div>
+            <div style="font-size:0.9rem; color:#475569;">数字化芯片控制，PWM脉宽调制</div>
+          </div>
+          <div style="background:white; padding:12px 16px; border-radius:12px; border:1px solid #E2E8F0;">
+            <div style="font-weight:700; color:#0F172A;">🔌 电压范围</div>
+            <div style="font-size:0.9rem; color:#475569;">110V-540V全相位全电压自适应</div>
+          </div>
+          <div style="background:white; padding:12px 16px; border-radius:12px; border:1px solid #E2E8F0;">
+            <div style="font-weight:700; color:#0F172A;">🔧 核心器件</div>
+            <div style="font-size:0.9rem; color:#475569;">双IGBT模块，纯铜变压器</div>
+          </div>
+          <div style="background:white; padding:12px 16px; border-radius:12px; border:1px solid #E2E8F0;">
+            <div style="font-weight:700; color:#0F172A;">🛡️ 防护工艺</div>
+            <div style="font-size:0.9rem; color:#475569;">三防工艺（防潮/防尘/防盐雾），IP23</div>
+          </div>
+          <div style="background:white; padding:12px 16px; border-radius:12px; border:1px solid #E2E8F0;">
+            <div style="font-weight:700; color:#0F172A;">🎯 焊接功能</div>
+            <div style="font-size:0.9rem; color:#475569;">防粘条、热引弧、推力电流、防触电</div>
+          </div>
+          <div style="background:white; padding:12px 16px; border-radius:12px; border:1px solid #E2E8F0;">
+            <div style="font-weight:700; color:#0F172A;">📊 能效等级</div>
+            <div style="font-size:0.9rem; color:#475569;">全部产品通过能效等级认证</div>
+          </div>
+        </div>
+
+        <!-- ===== 认证资质 ===== -->
+        <h2 class="section-title">认证资质</h2>
+        <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:15px; margin:15px 0; background:#F8FAFC; padding:20px; border-radius:16px;">
+          <div style="background:white; padding:12px; border-radius:12px; text-align:center; border:1px solid #E2E8F0;">
+            <div style="font-size:2rem; font-weight:800; color:#1E40AF;">CE</div>
+            <div style="font-size:0.8rem; color:#64748B;">全系列</div>
+          </div>
+          <div style="background:white; padding:12px; border-radius:12px; text-align:center; border:1px solid #E2E8F0;">
+            <div style="font-size:2rem; font-weight:800; color:#065F46;">RoHS</div>
+            <div style="font-size:0.8rem; color:#64748B;">全系列</div>
+          </div>
+          <div style="background:white; padding:12px; border-radius:12px; text-align:center; border:1px solid #E2E8F0;">
+            <div style="font-size:2rem; font-weight:800; color:#92400E;">CCC</div>
+            <div style="font-size:0.8rem; color:#64748B;">全系列</div>
+          </div>
+          <div style="background:white; padding:12px; border-radius:12px; text-align:center; border:1px solid #E2E8F0;">
+            <div style="font-size:2rem; font-weight:800; color:#3730A3;">ISO9001</div>
+            <div style="font-size:0.8rem; color:#64748B;">生产管理体系</div>
+          </div>
+          <div style="background:white; padding:12px; border-radius:12px; text-align:center; border:1px solid #E2E8F0;">
+            <div style="font-size:2rem; font-weight:800; color:#1D4ED8;">能效等级</div>
+            <div style="font-size:0.8rem; color:#64748B;">全部产品通过</div>
+          </div>
+        </div>
+
+        <!-- ===== 质保说明 ===== -->
+        <h2 class="section-title">质保说明</h2>
+        <div style="background:#F8FAFC; padding:16px 20px; border-radius:12px; margin-top:8px; border-left:4px solid #3B82F6;">
+          <p style="margin:0; color:#1E293B;"><strong>电焊机整机质保1年（易损件除外），</strong> 质保期内因质量问题出现故障，由我方负责维修技术和更换配件。</p>
+          <p style="margin:8px 0 0 0; font-size:0.85rem; color:#64748B;">注：所有产品出厂前经过100%全检测试，确保品质稳定。焊枪、线缆、焊钳等易损件不在此范围内。</p>
+        </div>
+
+        <div style="background:#F8FAFC; padding:16px 20px; border-radius:12px; margin-top:10px; border-left:4px solid #10B981;">
+          <p style="margin:0; font-size:0.9rem; color:#475569;"><strong>💡 定制说明：</strong>支持全系列产品定制，包括电压、电流、接口、防护等级等。另可配套焊材、自动焊接机、焊接机器人等整体解决方案。请告知焊接工艺及需求，我们将提供专属方案。</p>
+        </div>
+
+        <div class="action-buttons">
+          <a href="#inquiry" class="btn btn-primary" onclick="document.getElementById('inquiry').scrollIntoView({behavior:'smooth'})"><i class="fas fa-envelope"></i> Get Quote</a>
+          <a href="#" class="btn btn-success" target="_blank"><i class="fas fa-file-pdf"></i> Download Datasheet</a>
+          <a href="index.html" class="btn btn-outline"><i class="fas fa-arrow-left"></i> Back to Products</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="features-bar">
+  <div class="container">
+    <div class="features-grid">
+      <div class="feature-item"><i class="fas fa-certificate"></i><h4>多国认证</h4><p>CE·RoHS·CCC·ISO9001</p></div>
+      <div class="feature-item"><i class="fas fa-microchip"></i><h4>数字化控制</h4><p>精准稳定，智能焊接</p></div>
+      <div class="feature-item"><i class="fas fa-bolt"></i><h4>宽电压自适应</h4><p>110V-540V全球通用</p></div>
+      <div class="feature-item"><i class="fas fa-shield-alt"></i><h4>三防工艺</h4><p>防潮·防尘·防盐雾</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="inquiry-section" id="inquiry">
+  <div class="container">
+    <div class="inquiry-form">
+      <h2>询价 · 电焊机全系列</h2>
+      <form action="https://formspree.io/f/xqkrgvda" method="POST">
+        <input type="hidden" name="_subject" value="Welding Machine Inquiry">
+        <div class="form-group">
+          <label>全名 *</label>
+          <input type="text" name="name" required placeholder="您的姓名 / 公司">
+        </div>
+        <div class="form-group">
+          <label>邮箱 *</label>
+          <input type="email" name="email" required placeholder="sales@company.com">
+        </div>
+        <div class="form-group">
+          <label>WhatsApp / 电话</label>
+          <input type="text" name="phone" placeholder="+86 123 4567">
+        </div>
+        <div class="form-group">
+          <label>感兴趣产品</label>
+          <input type="text" name="product_interest" placeholder="如：ZX7-400T手工焊·10台·CE认证">
+        </div>
+        <div class="form-group">
+          <label>您的需求</label>
+          <textarea name="message" rows="4" placeholder="请注明焊接工艺、材料、厚度、数量、目标市场..."></textarea>
+        </div>
+        <div class="checkbox-group">
+          <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+          <label for="newsletter">我同意接收产品更新和行业资讯（可随时退订）</label>
+        </div>
+        <button type="submit" class="submit-btn"><i class="fas fa-paper-plane"></i> 提交询价</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="related-products">
+  <div class="container">
+    <h2 style="text-align:center; margin-bottom:40px;">您可能还感兴趣</h2>
+    <div class="related-grid">
+      <a href="tracked-transporter.html" class="related-card"><i class="fas fa-tractor"></i><h4>履带运输车</h4><p>工地·山林·农业运输</p></a>
+      <a href="mini-excavator.html" class="related-card"><i class="fas fa-digging"></i><h4>微型挖掘机</h4><p>农场·工地·室内破碎</p></a>
+      <a href="industrial-cable.html" class="related-card"><i class="fas fa-plug"></i><h4>工业线缆</h4><p>特种电缆·线束</p></a>
+      <a href="coming-soon.html" class="related-card"><i class="fas fa-bolt"></i><h4>综合发电系统</h4><p>家用·工业·光伏·风力</p></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4 style="color:white;">GTFI · <span style="color:#3B82F6;">Great Third Front Industry</span></h4>
+        <p style="color:#94A3B8; margin-top:8px;" class="notranslate">大三线工业</p>
+        <div class="brand-note notranslate" style="color:#94A3B8; font-size:0.75rem; max-width:300px;">
+          Inheriting industrial heritage from China's Great Third Front Construction (1964–1980s).<br>
+          （传承中国大三线建设工业遗产，1964–1980年代）
+        </div>
+        <div style="margin-top:12px; font-size:0.7rem; color:#62748e;">GTFI · Great Third Front Industry</div>
+        <div style="margin-top:12px; font-size:0.75rem; color:#94A3B8;">
+          <strong>Address:</strong> 中国重庆两江新区工业园中心 (Chongqing Liangjiang New Area Industrial Park Center, China)
+        </div>
+        <div style="margin-top:8px; display:flex; flex-direction:column; gap:6px;">
+          <div style="display:flex; align-items:center; gap:10px; color:#94A3B8;">
+            <i class="fab fa-whatsapp" style="color:#25D366; font-size:18px;"></i>
+            <a href="https://wa.me/8618710873319" target="_blank" style="color:#94A3B8; text-decoration:none; font-weight:500;">
+              +86 187 1087 3319
+            </a>
+          </div>
+          <div style="display:flex; align-items:center; gap:10px; color:#94A3B8;">
+            <i class="fas fa-envelope" style="color:#3B82F6; font-size:16px;"></i>
+            <a href="mailto:fuba6830@gmail.com" style="color:#94A3B8; text-decoration:none; font-weight:500;">
+              fuba6830@gmail.com
+            </a>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h4 style="color:white;">Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#products">Products</a></li>
+          <li><a href="index.html#factory">OEM & Factory</a></li>
+          <li><a href="index.html#contact">Inquiry</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 style="color:white;">Legal</h4>
+        <ul>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms-of-service.html">Terms of Service</a></li>
+          <li><a href="warranty-policy.html">Warranty Policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 style="color:white;">Certifications</h4>
+        <ul>
+          <li style="color:#94A3B8;">CE / RoHS / CCC / ISO9001</li>
+          <li style="color:#94A3B8;">能效等级认证</li>
+          <li style="color:#94A3B8;">IP23 / 三防工艺</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2025 GTFI · Great Third Front Industry (大三线工业) — Inheriting Industrial Heritage · Serving Global Industry</div>
+      <div class="footer-legal-links">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-of-service.html">Terms of Service</a>
+        <a href="warranty-policy.html">Warranty Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  function toggleMenu(){ document.getElementById('nav-links').classList.toggle('active'); }
+
+  (function(){
+    var statusEl=document.getElementById('translate-status');
+    if(window.location.protocol==='file:'){ statusEl.textContent='⚠️ Translate unavailable in local preview'; statusEl.className='error'; return; }
+    statusEl.textContent='Loading...';
+    var script=document.createElement('script');
+    script.src='//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
+    script.onload=function(){ statusEl.textContent='✓ Translate ready'; statusEl.className='success'; };
+    script.onerror=function(){ statusEl.textContent='⚠️ Translate failed to load'; statusEl.className='error'; };
+    document.head.appendChild(script);
+  })();
+  window.googleTranslateElementInit=function(){
+    new google.translate.TranslateElement({pageLanguage:'en', includedLanguages:'en,zh-CN,es,ar,fr,ru,pt,ja', layout:google.translate.TranslateElement.InlineLayout.SIMPLE, autoDisplay:false}, 'google_translate_element');
+    document.querySelectorAll('.notranslate').forEach(el=>el.classList.add('notranslate'));
+  };
+
+  var tawkLoaded=false;
+  function loadTawkTo(){
+    if(tawkLoaded) return;
+    tawkLoaded=true;
+    var s1=document.createElement("script"), s0=document.getElementsByTagName("script")[0];
+    s1.async=true;
+    s1.src='https://embed.tawk.to/YOUR_PROPERTY_ID/YOUR_WIDGET_ID';
+    s1.charset='UTF-8';
+    s1.setAttribute('crossorigin','*');
+    s0.parentNode.insertBefore(s1,s0);
+  }
+  setTimeout(loadTawkTo,3000);
+  window.addEventListener('scroll', function checkScroll(){
+    var scrollPercent=(window.scrollY+window.innerHeight)/document.documentElement.scrollHeight;
+    if(scrollPercent>0.7){ loadTawkTo(); window.removeEventListener('scroll',checkScroll); }
+  });
+
+  document.querySelectorAll('a[href^="#"]').forEach(anchor=>{
+    anchor.addEventListener('click',function(e){
+      e.preventDefault();
+      var target=document.querySelector(this.getAttribute('href'));
+      if(target) target.scrollIntoView({behavior:'smooth'});
+    });
+  });
+
+  function openVideoModal(){
+    document.getElementById('videoModal').classList.add('show');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeVideoModal(){
+    document.getElementById('videoModal').classList.remove('show');
+    document.body.style.overflow = 'auto';
+  }
+  function playVideo(url){
+    document.querySelector('.video-wrapper iframe').src = url;
+    closeVideoModal();
+  }
+  document.getElementById('videoModal')?.addEventListener('click', function(e){
+    if(e.target === this) closeVideoModal();
+  });
+</script>
+
+<!-- Video Modal -->
+<div id="videoModal" class="video-modal">
+  <div class="video-modal-content">
+    <button class="video-modal-close" onclick="closeVideoModal()">✕</button>
+    <h3 style="color:white; margin-bottom:10px;">更多视频</h3>
+    <div class="video-modal-grid">
+      <div class="video-modal-item" onclick="playVideo('https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?rel=0')">
+        <img src="https://picsum.photos/400/200?random=1001" alt="Factory">
+        <div class="info"><h4>焊机生产线</h4><p>数字化焊机制造流程</p></div>
+      </div>
+      <div class="video-modal-item" onclick="playVideo('https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?rel=0')">
+        <img src="https://picsum.photos/400/200?random=1002" alt="Application">
+        <div class="info"><h4>焊接应用</h4><p>钢结构·船舶·管道</p></div>
+      </div>
+      <div class="video-modal-item" onclick="playVideo('https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?rel=0')">
+        <img src="https://picsum.photos/400/200?random=1003" alt="Robot">
+        <div class="info"><h4>机器人焊接</h4><p>自动化焊接解决方案</p></div>
+      </div>
+      <div class="video-modal-item" onclick="playVideo('https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?rel=0')">
+        <img src="https://picsum.photos/400/200?random=1004" alt="Laser">
+        <div class="info"><h4>手持激光焊</h4><p>高效焊接演示</p></div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

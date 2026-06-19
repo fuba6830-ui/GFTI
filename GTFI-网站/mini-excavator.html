@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>微型挖掘机 | 农场·工地·室内破碎 | GTFI</title>
+  <meta name="google" content="notranslate">
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #1E293B; background: #F8FAFC; line-height:1.6; }
+    .container { max-width: 1400px; margin:0 auto; padding:0 24px; }
+    .btn { display:inline-block; padding:14px 36px; border-radius:50px; font-weight:700; font-size:1rem; cursor:pointer; text-align:center; transition:all 0.3s; border:none; }
+    .btn-primary { background:linear-gradient(105deg,#3B82F6,#2563EB); color:#fff; box-shadow:0 8px 25px rgba(59,130,246,0.35); }
+    .btn-primary:hover { transform:translateY(-4px); box-shadow:0 15px 30px rgba(59,130,246,0.45); }
+    .btn-outline { border:2px solid #3B82F6; color:#3B82F6; background:transparent; }
+    .btn-outline:hover { background:#3B82F6; color:#fff; transform:translateY(-2px); }
+    .btn-success { background:linear-gradient(105deg,#10B981,#059669); color:#fff; box-shadow:0 8px 25px rgba(16,185,129,0.35); }
+    .btn-success:hover { transform:translateY(-4px); box-shadow:0 15px 30px rgba(16,185,129,0.45); }
+    header { background:rgba(255,255,255,0.95); backdrop-filter:blur(12px); box-shadow:0 2px 20px rgba(0,0,0,0.05); position:sticky; top:0; z-index:100; border-bottom:1px solid rgba(59,130,246,0.1); }
+    .nav-wrapper { display:flex; justify-content:space-between; align-items:center; padding:14px 0; flex-wrap:wrap; gap:12px; }
+    .logo-main { font-size:24px; font-weight:800; background:linear-gradient(135deg,#0F172A,#3B82F6); -webkit-background-clip:text; background-clip:text; color:transparent; }
+    .logo-main span { background:none; color:#3B82F6; }
+    .logo-chinese { font-size:14px; font-weight:600; color:#3B82F6; }
+    .nav-right { display:flex; align-items:center; gap:20px; }
+    .goog-te-gadget-simple { background:#F1F5F9 !important; border:none !important; border-radius:40px !important; padding:6px 16px !important; font-family:inherit !important; font-size:14px !important; font-weight:600 !important; }
+    .goog-te-gadget-simple .goog-te-menu-value span { color:#1E293B !important; }
+    .goog-te-gadget-simple img { display:none !important; }
+    .goog-te-banner-frame.skiptranslate, .goog-te-balloon-frame { display:none !important; }
+    body { top:0px !important; }
+    nav ul { display:flex; gap:32px; list-style:none; align-items:center; }
+    nav a { font-weight:600; color:#1E293B; text-decoration:none; cursor:pointer; }
+    nav a:hover { color:#2563EB; }
+    .mobile-menu-btn { display:none; background:none; border:none; font-size:28px; cursor:pointer; }
+    .breadcrumb { background:#F1F5F9; padding:16px 0; font-size:0.9rem; color:#475569; }
+    .breadcrumb a { color:#3B82F6; }
+    .breadcrumb a:hover { text-decoration:underline; }
+    .product-main { padding:50px 0; }
+    .product-grid { display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:start; }
+    .product-gallery .main-image { width:100%; border-radius:24px; overflow:hidden; box-shadow:0 20px 40px rgba(0,0,0,0.08); background:#EFF6FF; }
+    .product-gallery .main-image img { width:100%; height:auto; display:block; }
+    .thumbnails { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-top:16px; }
+    .thumbnails img { width:100%; height:80px; object-fit:cover; border-radius:12px; cursor:pointer; border:2px solid transparent; transition:0.2s; }
+    .thumbnails img:hover { border-color:#3B82F6; }
+    @media (max-width:600px){ .thumbnails { grid-template-columns:repeat(2,1fr); } }
+    .product-info h1 { font-size:2.8rem; font-weight:800; color:#0F172A; margin-bottom:12px; }
+    .product-info .subtitle { font-size:1.2rem; color:#475569; margin-bottom:20px; border-left:4px solid #3B82F6; padding-left:16px; }
+    .price-area { background:linear-gradient(135deg,#F8FAFC,#EFF6FF); border-radius:20px; padding:20px 24px; margin:20px 0; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; }
+    .price-area .price { font-size:2rem; font-weight:800; color:#0F172A; }
+    .price-area .price small { font-size:1rem; font-weight:400; color:#64748B; }
+    .product-description p { margin-bottom:16px; color:#334155; }
+
+    /* ===== 品牌故事小模块 ===== */
+    .brand-mini {
+      background:linear-gradient(135deg,#F8FAFC,#EFF6FF);
+      border-radius:16px;
+      padding:20px 24px;
+      margin:20px 0;
+      border-left:4px solid #3B82F6;
+    }
+    .brand-mini h4 { font-size:1rem; color:#0F172A; margin-bottom:6px; }
+    .brand-mini h4 i { color:#3B82F6; margin-right:8px; }
+    .brand-mini p { font-size:0.9rem; color:#475569; line-height:1.7; margin:0; }
+
+    /* ===== 规格表 ===== */
+    .specs-table { width:100%; border-collapse:collapse; margin:20px 0; font-size:0.95rem; }
+    .specs-table th { background:#F1F5F9; padding:12px 12px; text-align:left; font-weight:700; color:#0F172A; border-bottom:2px solid #E2E8F0; }
+    .specs-table td { padding:10px 12px; border-bottom:1px solid #E2E8F0; vertical-align:middle; }
+    .specs-table tr:hover { background:#F8FAFC; }
+    .specs-table .model-name { font-weight:700; color:#0F172A; }
+    @media (max-width:768px){
+      .specs-table { font-size:0.8rem; }
+      .specs-table th, .specs-table td { padding:6px 8px; }
+    }
+
+    /* ===== 配件清单 ===== */
+    .accessories-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin:15px 0; }
+    .accessories-grid .item { background:#F8FAFC; padding:6px 12px; border-radius:8px; font-size:0.85rem; color:#1E293B; border:1px solid #E2E8F0; text-align:center; }
+    @media (max-width:768px){ .accessories-grid { grid-template-columns:repeat(2,1fr); } }
+    @media (max-width:480px){ .accessories-grid { grid-template-columns:1fr 1fr; } }
+
+    .video-section { margin:30px 0; }
+    .video-wrapper { position:relative; padding-bottom:56.25%; height:0; overflow:hidden; border-radius:20px; background:#000; box-shadow:0 12px 30px rgba(0,0,0,0.1); }
+    .video-wrapper iframe { position:absolute; top:0; left:0; width:100%; height:100%; border:0; }
+    .video-section h4 { font-size:1.4rem; margin-bottom:12px; }
+    .video-section h4 i { font-size:2rem; color:#3B82F6; margin-right:8px; }
+    .action-buttons { display:flex; gap:16px; flex-wrap:wrap; margin:30px 0; }
+    .action-buttons .btn { flex:1; min-width:180px; }
+    .features-bar { background:white; padding:40px 0; border-top:1px solid #E2E8F0; border-bottom:1px solid #E2E8F0; }
+    .features-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:30px; text-align:center; }
+    .feature-item i { font-size:36px; color:#3B82F6; margin-bottom:12px; }
+    .feature-item h4 { font-size:1.1rem; margin-bottom:6px; color:#0F172A; }
+    .feature-item p { font-size:0.85rem; color:#64748B; }
+    .inquiry-section { background:linear-gradient(135deg,#F8FAFC,#EFF6FF); padding:60px 0; border-radius:48px; margin:40px 0; }
+    .inquiry-form { max-width:700px; margin:0 auto; background:white; padding:40px; border-radius:36px; box-shadow:0 20px 40px rgba(0,0,0,0.05); }
+    .inquiry-form h2 { text-align:center; margin-bottom:30px; }
+    .form-group { margin-bottom:20px; }
+    .form-group label { display:block; font-weight:500; margin-bottom:6px; font-size:0.95rem; }
+    .form-group input, .form-group textarea, .form-group select { width:100%; padding:14px 18px; border:1.5px solid #E2E8F0; border-radius:18px; font-size:1rem; transition:0.2s; background:#FAFDFF; }
+    .form-group input:focus, .form-group textarea:focus, .form-group select:focus { border-color:#3B82F6; outline:none; box-shadow:0 0 0 4px rgba(59,130,246,0.1); }
+    .checkbox-group { display:flex; align-items:center; gap:10px; margin-top:8px; }
+    .checkbox-group input[type="checkbox"] { width:18px; height:18px; }
+    .submit-btn { width:100%; padding:16px; background:linear-gradient(105deg,#3B82F6,#2563EB); color:white; border:none; border-radius:40px; font-weight:700; font-size:1.1rem; cursor:pointer; transition:0.2s; }
+    .submit-btn:hover { transform:translateY(-2px); box-shadow:0 12px 25px rgba(59,130,246,0.3); }
+    .related-products { padding:60px 0; }
+    .related-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:30px; }
+    .related-card { background:white; border-radius:20px; padding:24px; text-align:center; box-shadow:0 6px 14px rgba(0,0,0,0.04); transition:0.3s; border:1px solid #E2E8F0; }
+    .related-card:hover { transform:translateY(-6px); box-shadow:0 16px 30px rgba(0,0,0,0.08); }
+    .related-card i { font-size:40px; color:#3B82F6; margin-bottom:12px; }
+    .related-card h4 { font-size:1.1rem; margin-bottom:6px; }
+    .related-card p { font-size:0.8rem; color:#64748B; }
+    footer { background:#0F172A; color:#94A3B8; padding:40px 0 20px; margin-top:40px; }
+    .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:30px; }
+    .footer-grid h4 { color:white; margin-bottom:16px; }
+    .footer-grid ul { list-style:none; }
+    .footer-grid ul li { margin-bottom:8px; }
+    .footer-grid a { color:#94A3B8; text-decoration:none; }
+    .footer-grid a:hover { color:#3B82F6; }
+    .brand-note { font-size:0.75rem; opacity:0.7; margin-top:8px; }
+    .footer-bottom { text-align:center; padding-top:20px; border-top:1px solid #2D3A5E; margin-top:20px; font-size:0.8rem; }
+    .footer-legal-links { display:flex; gap:20px; justify-content:center; margin-top:10px; flex-wrap:wrap; }
+    .footer-legal-links a { color:#94A3B8; text-decoration:none; cursor:pointer; }
+    .footer-legal-links a:hover { color:#3B82F6; }
+    .video-modal { display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.85); z-index:9999; justify-content:center; align-items:center; padding:40px; }
+    .video-modal.show { display:flex; }
+    .video-modal-content { background:#1E293B; border-radius:28px; max-width:900px; width:100%; max-height:90vh; overflow-y:auto; padding:30px; position:relative; }
+    .video-modal-close { position:absolute; top:15px; right:20px; font-size:32px; color:white; cursor:pointer; background:none; border:none; }
+    .video-modal-close:hover { color:#3B82F6; }
+    .video-modal-grid { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-top:20px; }
+    .video-modal-item { background:#2D3748; border-radius:16px; overflow:hidden; cursor:pointer; transition:0.2s; }
+    .video-modal-item:hover { transform:scale(1.02); }
+    .video-modal-item img { width:100%; height:120px; object-fit:cover; }
+    .video-modal-item .info { padding:12px; color:#E2E8F0; }
+    .video-modal-item .info h4 { font-size:0.95rem; color:white; margin-bottom:4px; }
+    .video-modal-item .info p { font-size:0.8rem; color:#94A3B8; }
+    .contact-methods { margin-top:20px; }
+    .method { display:flex; align-items:center; gap:14px; margin-bottom:12px; background:white; padding:12px 20px; border-radius:60px; transition:0.2s; box-shadow:0 2px 8px rgba(0,0,0,0.04); }
+    .method:hover { transform:translateX(6px); box-shadow:0 6px 16px rgba(0,0,0,0.08); }
+    .method i { font-size:20px; color:#3B82F6; width:28px; text-align:center; }
+    .method a { color:inherit; text-decoration:none; font-weight:500; }
+    .method a:hover { color:#3B82F6; }
+    @media (max-width:768px){
+      .mobile-menu-btn { display:block; }
+      nav ul { display:none; position:absolute; top:100%; left:0; right:0; background:white; flex-direction:column; padding:20px; box-shadow:0 12px 20px rgba(0,0,0,0.1); border-radius:0 0 24px 24px; }
+      nav ul.active { display:flex; }
+      .product-grid { grid-template-columns:1fr; gap:30px; }
+      .product-info h1 { font-size:2rem; }
+      .price-area { flex-direction:column; align-items:flex-start; gap:10px; }
+      .action-buttons .btn { flex:1 1 100%; }
+      .footer-grid { grid-template-columns:1fr; }
+      .video-modal { padding:20px; }
+      .video-modal-grid { grid-template-columns:1fr; }
+    }
+    .skiptranslate iframe { display:none; }
+    .notranslate { transition:none; }
+    #translate-status { font-size:0.8rem; color:#94A3B8; margin-left:8px; }
+    #translate-status.error { color:#ef4444; }
+    #translate-status.success { color:#10B981; }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container nav-wrapper">
+    <div>
+      <div class="logo-main notranslate">GTFI · <span>Great Third Front Industry</span></div>
+      <div class="logo-chinese notranslate">大三线工业</div>
+    </div>
+    <div class="nav-right">
+      <div id="google_translate_element" style="display:inline-block;"></div>
+      <span id="translate-status">Loading...</span>
+      <button class="mobile-menu-btn" onclick="toggleMenu()"><i class="fas fa-bars"></i></button>
+    </div>
+    <nav>
+      <ul id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#products">Products</a></li>
+        <li><a href="index.html#factory">OEM & Factory</a></li>
+        <li><a href="index.html#contact">Inquiry</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="breadcrumb">
+  <div class="container">
+    <a href="index.html">Home</a> &gt; <a href="index.html#products">Products</a> &gt; <strong>微型挖掘机 · Mini Excavator</strong>
+  </div>
+</div>
+
+<section class="product-main">
+  <div class="container">
+    <div class="product-grid">
+      <!-- 左列：图片+视频 -->
+      <div class="product-gallery">
+        <div class="main-image">
+          <img src="https://picsum.photos/800/600?random=201" alt="Mini Excavator" id="mainImg">
+        </div>
+        <div class="thumbnails">
+          <img src="https://picsum.photos/200/150?random=211" alt="view1" onclick="document.getElementById('mainImg').src=this.src">
+          <img src="https://picsum.photos/200/150?random=212" alt="view2" onclick="document.getElementById('mainImg').src=this.src">
+          <img src="https://picsum.photos/200/150?random=213" alt="view3" onclick="document.getElementById('mainImg').src=this.src">
+          <img src="https://picsum.photos/200/150?random=214" alt="view4" onclick="document.getElementById('mainImg').src=this.src">
+          <img src="https://picsum.photos/200/150?random=215" alt="view5" onclick="document.getElementById('mainImg').src=this.src">
+          <img src="https://picsum.photos/200/150?random=216" alt="view6" onclick="document.getElementById('mainImg').src=this.src">
+          <img src="https://picsum.photos/200/150?random=217" alt="view7" onclick="document.getElementById('mainImg').src=this.src">
+          <img src="https://picsum.photos/200/150?random=218" alt="view8" onclick="document.getElementById('mainImg').src=this.src">
+          <img src="https://picsum.photos/200/150?random=219" alt="view9" onclick="document.getElementById('mainImg').src=this.src">
+        </div>
+        <div class="video-section">
+          <h4><i class="fas fa-play-circle"></i> Product Video</h4>
+          <div class="video-wrapper">
+            <iframe src="https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?rel=0" allowfullscreen></iframe>
+          </div>
+          <div style="margin-top:12px; text-align:right;">
+            <button onclick="openVideoModal()" style="background:none; border:none; color:#3B82F6; font-weight:600; font-size:1rem; cursor:pointer;">
+              <i class="fas fa-plus-circle"></i> More Videos
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 右列：产品信息 -->
+      <div class="product-info">
+        <h1>微型挖掘机 · Mini Excavator</h1>
+        <div class="subtitle">专为农场、工地、室内破碎等狭窄空间作业设计，紧凑灵活，一机多用</div>
+
+        <!-- 无认证标识（该产品无CE认证） -->
+
+        <div class="price-area">
+          <div><span class="price">$4,500</span> <small>起 / unit</small></div>
+          <span style="color:#10B981; font-weight:600;"><i class="fas fa-check-circle"></i> In Stock</span>
+        </div>
+
+        <div class="product-description">
+          <p>微型挖掘机专为农场、果园、大棚、园林绿化、小型工地及室内破碎等狭窄空间作业场景设计。机身紧凑灵活，履带加宽加长设计，稳定性强，可轻松进入庭院、大棚等低矮受限区域作业。全系列标配液压油散热系统，保证长时间连续工作不高温。</p>
+          <p>所有机型出厂标配40公分宽挖斗1个，加送加厚草耙子1个、遮阳棚1个、工具箱1套。一机多用，可选配22种不同属具（挖斗、破碎锤、旋挖钻、夹木器等），满足多样化作业需求。</p>
+        </div>
+
+        <!-- ===== 品牌故事小模块 ===== -->
+        <div class="brand-mini">
+          <h4><i class="fas fa-industry"></i> GTFI · 大三线工业</h4>
+          <p>源自1964年国家大三线建设，数十年的重型工业积累形成了严格的加工标准与持久的工匠精神。我们传承这份工业遗产，专注于为全球工业客户提供可靠的机械制造与精密加工服务。</p>
+        </div>
+
+        <h3>技术规格</h3>
+        <table class="specs-table">
+          <thead>
+            <tr>
+              <th>型号</th>
+              <th>裸机重量</th>
+              <th>发动机</th>
+              <th>功率</th>
+              <th>最大挖掘深度</th>
+              <th>底盘宽度</th>
+              <th>操作方式</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="model-name">GA-13</td>
+              <td>1000 kg</td>
+              <td>常柴195</td>
+              <td>8 kW</td>
+              <td>1650 mm</td>
+              <td>980 mm</td>
+              <td>机械操作</td>
+            </tr>
+            <tr>
+              <td class="model-name">GA-先导款13</td>
+              <td>1000 kg</td>
+              <td>常柴195</td>
+              <td>8 kW</td>
+              <td>1650 mm</td>
+              <td>980 mm</td>
+              <td>液压先导</td>
+            </tr>
+            <tr>
+              <td class="model-name">GA-17Plus</td>
+              <td>1500 kg</td>
+              <td>华源莱动</td>
+              <td>14.7 kW</td>
+              <td>2100 mm</td>
+              <td>1160mm（可选1300mm）</td>
+              <td>液压先导</td>
+            </tr>
+          </tbody>
+        </table>
+        <div style="margin-top:8px; font-size:0.9rem; color:#475569; background:#F8FAFC; padding:8px 16px; border-radius:8px;">
+          <strong>整机尺寸参考：</strong> GA-13 / GA-先导款13: 2170×980×2200mm &nbsp;|&nbsp; GA-17Plus: 2300×1300×2300mm
+        </div>
+        <div style="margin-top:8px; font-size:0.9rem; color:#475569;">
+          <strong>标准铲斗容量：</strong> GA-13 / GA-先导款13: 0.03m³ &nbsp;|&nbsp; GA-17Plus: 0.04m³
+        </div>
+
+        <h3 style="margin-top:25px;">可选配件（共22种）</h3>
+        <div class="accessories-grid">
+          <div class="item">挖斗 200mm</div>
+          <div class="item">挖斗 300mm</div>
+          <div class="item">挖斗 400mm <span style="color:#10B981; font-weight:600;">（标配）</span></div>
+          <div class="item">挖斗 500mm</div>
+          <div class="item">挖斗 600mm</div>
+          <div class="item">挖斗 800mm</div>
+          <div class="item">挖斗 1000mm</div>
+          <div class="item">360°旋转挖斗</div>
+          <div class="item">旋转挖斗 600mm</div>
+          <div class="item">贝壳斗 600mm</div>
+          <div class="item">贝壳斗 800mm</div>
+          <div class="item">360°夹木器</div>
+          <div class="item">夹木器</div>
+          <div class="item">拇指夹</div>
+          <div class="item">液压拇指夹</div>
+          <div class="item">V形水桶</div>
+          <div class="item">松土器</div>
+          <div class="item">草耙子（加厚，标配）</div>
+          <div class="item">机械快换</div>
+          <div class="item">液压快换</div>
+          <div class="item">200mm旋挖钻</div>
+          <div class="item">350破碎锤</div>
+        </div>
+
+        <h3 style="margin-top:25px;">质保说明</h3>
+        <div style="background:#F8FAFC; padding:16px 20px; border-radius:12px; margin-top:8px;">
+          <p style="margin:0; color:#1E293B;">所有挖机整机质保一年（易损件除外），质保期内因质量问题出现故障，由我方负责维修技术和更换配件。</p>
+          <p style="margin:8px 0 0 0; font-size:0.85rem; color:#64748B;">注：所有机型出厂标配40公分宽挖斗1个，加厚草耙子1个、遮阳棚1个、工具箱1套。</p>
+        </div>
+
+        <div class="action-buttons">
+          <a href="#inquiry" class="btn btn-primary" onclick="document.getElementById('inquiry').scrollIntoView({behavior:'smooth'})"><i class="fas fa-envelope"></i> Get Quote</a>
+          <a href="#" class="btn btn-success" target="_blank"><i class="fas fa-file-pdf"></i> Download Datasheet</a>
+          <a href="index.html" class="btn btn-outline"><i class="fas fa-arrow-left"></i> Back to Products</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="features-bar">
+  <div class="container">
+    <div class="features-grid">
+      <div class="feature-item"><i class="fas fa-compact-disc"></i><h4>机身紧凑</h4><p>可进入狭窄空间作业</p></div>
+      <div class="feature-item"><i class="fas fa-arrows-alt-h"></i><h4>加宽履带</h4><p>稳定性强，不掉履带</p></div>
+      <div class="feature-item"><i class="fas fa-tint"></i><h4>液压油散热</h4><p>连续工作不高温</p></div>
+      <div class="feature-item"><i class="fas fa-gas-pump"></i><h4>低油耗</h4><p>每小时仅0.8-1.2升柴油</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="inquiry-section" id="inquiry">
+  <div class="container">
+    <div class="inquiry-form">
+      <h2>询价 · 微型挖掘机</h2>
+      <form action="https://formspree.io/f/xqkrgvda" method="POST">
+        <input type="hidden" name="_subject" value="Mini Excavator Inquiry">
+        <div class="form-group">
+          <label>全名 *</label>
+          <input type="text" name="name" required placeholder="您的姓名 / 公司">
+        </div>
+        <div class="form-group">
+          <label>邮箱 *</label>
+          <input type="email" name="email" required placeholder="sales@company.com">
+        </div>
+        <div class="form-group">
+          <label>WhatsApp / 电话</label>
+          <input type="text" name="phone" placeholder="+86 123 4567">
+        </div>
+        <div class="form-group">
+          <label>感兴趣型号 / 数量</label>
+          <input type="text" name="quantity" placeholder="如：GA-17Plus, 3台">
+        </div>
+        <div class="form-group">
+          <label>您的需求</label>
+          <textarea name="message" rows="4" placeholder="请注明型号、配件需求、用途、目标市场..."></textarea>
+        </div>
+        <div class="checkbox-group">
+          <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+          <label for="newsletter">我同意接收产品更新和行业资讯（可随时退订）</label>
+        </div>
+        <button type="submit" class="submit-btn"><i class="fas fa-paper-plane"></i> 提交询价</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="related-products">
+  <div class="container">
+    <h2 style="text-align:center; margin-bottom:40px;">您可能还感兴趣</h2>
+    <div class="related-grid">
+      <a href="tracked-transporter.html" class="related-card"><i class="fas fa-tractor"></i><h4>履带运输车</h4><p>工地·山林·农业运输</p></a>
+      <a href="coming-soon.html" class="related-card"><i class="fas fa-bolt"></i><h4>综合发电系统</h4><p>家用·工业·光伏·风力</p></a>
+      <a href="coming-soon.html" class="related-card"><i class="fas fa-water"></i><h4>动力泵阀系列</h4><p>柴油机·水泵·阀门</p></a>
+      <a href="coming-soon.html" class="related-card"><i class="fas fa-plug"></i><h4>工业线缆</h4><p>矿山·港口·工程·工厂</p></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4 style="color:white;">GTFI · <span style="color:#3B82F6;">Great Third Front Industry</span></h4>
+        <p style="color:#94A3B8; margin-top:8px;" class="notranslate">大三线工业</p>
+        <div class="brand-note notranslate" style="color:#94A3B8; font-size:0.75rem; max-width:300px;">
+          Inheriting industrial heritage from China's Great Third Front Construction (1964–1980s).<br>
+          （传承中国大三线建设工业遗产，1964–1980年代）
+        </div>
+        <div style="margin-top:12px; font-size:0.7rem; color:#62748e;">GTFI · Great Third Front Industry</div>
+        <div style="margin-top:12px; font-size:0.75rem; color:#94A3B8;">
+          <strong>Address:</strong> 中国重庆两江新区工业园中心 (Chongqing Liangjiang New Area Industrial Park Center, China)
+        </div>
+        <div style="margin-top:8px; display:flex; flex-direction:column; gap:6px;">
+          <div style="display:flex; align-items:center; gap:10px; color:#94A3B8;">
+            <i class="fab fa-whatsapp" style="color:#25D366; font-size:18px;"></i>
+            <a href="https://wa.me/8618710873319" target="_blank" style="color:#94A3B8; text-decoration:none; font-weight:500;">
+              +86 187 1087 3319
+            </a>
+          </div>
+          <div style="display:flex; align-items:center; gap:10px; color:#94A3B8;">
+            <i class="fas fa-envelope" style="color:#3B82F6; font-size:16px;"></i>
+            <a href="mailto:fuba6830@gmail.com" style="color:#94A3B8; text-decoration:none; font-weight:500;">
+              fuba6830@gmail.com
+            </a>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h4 style="color:white;">Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#products">Products</a></li>
+          <li><a href="index.html#factory">OEM & Factory</a></li>
+          <li><a href="index.html#contact">Inquiry</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 style="color:white;">Legal</h4>
+        <ul>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms-of-service.html">Terms of Service</a></li>
+          <li><a href="warranty-policy.html">Warranty Policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 style="color:white;">Certifications</h4>
+        <ul>
+          <li style="color:#94A3B8;">CE / RoHS / ISO9001</li>
+          <li style="color:#94A3B8;">EPA / Euro5</li>
+          <li style="color:#94A3B8;">IP68 Waterproof</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2025 GTFI · Great Third Front Industry (大三线工业) — Inheriting Industrial Heritage · Serving Global Industry</div>
+      <div class="footer-legal-links">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-of-service.html">Terms of Service</a>
+        <a href="warranty-policy.html">Warranty Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  function toggleMenu(){ document.getElementById('nav-links').classList.toggle('active'); }
+
+  (function(){
+    var statusEl=document.getElementById('translate-status');
+    if(window.location.protocol==='file:'){ statusEl.textContent='⚠️ Translate unavailable in local preview'; statusEl.className='error'; return; }
+    statusEl.textContent='Loading...';
+    var script=document.createElement('script');
+    script.src='//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
+    script.onload=function(){ statusEl.textContent='✓ Translate ready'; statusEl.className='success'; };
+    script.onerror=function(){ statusEl.textContent='⚠️ Translate failed to load'; statusEl.className='error'; };
+    document.head.appendChild(script);
+  })();
+  window.googleTranslateElementInit=function(){
+    new google.translate.TranslateElement({pageLanguage:'en', includedLanguages:'en,zh-CN,es,ar,fr,ru,pt,ja', layout:google.translate.TranslateElement.InlineLayout.SIMPLE, autoDisplay:false}, 'google_translate_element');
+    document.querySelectorAll('.notranslate').forEach(el=>el.classList.add('notranslate'));
+  };
+
+  var tawkLoaded=false;
+  function loadTawkTo(){
+    if(tawkLoaded) return;
+    tawkLoaded=true;
+    var s1=document.createElement("script"), s0=document.getElementsByTagName("script")[0];
+    s1.async=true;
+    s1.src='https://embed.tawk.to/YOUR_PROPERTY_ID/YOUR_WIDGET_ID';
+    s1.charset='UTF-8';
+    s1.setAttribute('crossorigin','*');
+    s0.parentNode.insertBefore(s1,s0);
+  }
+  setTimeout(loadTawkTo,3000);
+  window.addEventListener('scroll', function checkScroll(){
+    var scrollPercent=(window.scrollY+window.innerHeight)/document.documentElement.scrollHeight;
+    if(scrollPercent>0.7){ loadTawkTo(); window.removeEventListener('scroll',checkScroll); }
+  });
+
+  document.querySelectorAll('a[href^="#"]').forEach(anchor=>{
+    anchor.addEventListener('click',function(e){
+      e.preventDefault();
+      var target=document.querySelector(this.getAttribute('href'));
+      if(target) target.scrollIntoView({behavior:'smooth'});
+    });
+  });
+
+  function openVideoModal(){
+    document.getElementById('videoModal').classList.add('show');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeVideoModal(){
+    document.getElementById('videoModal').classList.remove('show');
+    document.body.style.overflow = 'auto';
+  }
+  function playVideo(url){
+    document.querySelector('.video-wrapper iframe').src = url;
+    closeVideoModal();
+  }
+  document.getElementById('videoModal')?.addEventListener('click', function(e){
+    if(e.target === this) closeVideoModal();
+  });
+</script>
+
+<!-- Video Modal -->
+<div id="videoModal" class="video-modal">
+  <div class="video-modal-content">
+    <button class="video-modal-close" onclick="closeVideoModal()">✕</button>
+    <h3 style="color:white; margin-bottom:10px;">更多视频</h3>
+    <div class="video-modal-grid">
+      <div class="video-modal-item" onclick="playVideo('https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?rel=0')">
+        <img src="https://picsum.photos/400/200?random=301" alt="Installation">
+        <div class="info"><h4>操作演示</h4><p>微型挖掘机操作教程</p></div>
+      </div>
+      <div class="video-modal-item" onclick="playVideo('https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?rel=0')">
+        <img src="https://picsum.photos/400/200?random=302" alt="Demo">
+        <div class="info"><h4>产品展示</h4><p>各型号实拍对比</p></div>
+      </div>
+      <div class="video-modal-item" onclick="playVideo('https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?rel=0')">
+        <img src="https://picsum.photos/400/200?random=303" alt="Factory">
+        <div class="info"><h4>工厂实拍</h4><p>生产装配流程</p></div>
+      </div>
+      <div class="video-modal-item" onclick="playVideo('https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?rel=0')">
+        <img src="https://picsum.photos/400/200?random=304" alt="Application">
+        <div class="info"><h4>应用场景</h4><p>农场·工地·室内作业</p></div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

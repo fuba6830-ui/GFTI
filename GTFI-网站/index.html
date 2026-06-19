@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>GTFI · Great Third Front Industry | 大三线工业</title>
+  <meta name="google" content="notranslate">
+  <meta name="description" content="GTFI - Great Third Front Industry. Inheriting industrial heritage from China's Great Third Front Construction, focusing on reliable mechanical manufacturing and precision processing for global industrial clients.">
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    /* ===== 全局样式 ===== */
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #1E293B; background: #F8FAFC; line-height:1.6; }
+    .container { max-width: 1400px; margin:0 auto; padding:0 24px; }
+    .btn { display:inline-block; padding:12px 28px; border-radius:40px; font-weight:600; cursor:pointer; text-align:center; transition:all 0.3s; border:none; font-size:0.95rem; }
+    .btn-primary { background:linear-gradient(105deg,#3B82F6,#2563EB); color:#fff; box-shadow:0 8px 18px rgba(59,130,246,0.25); }
+    .btn-primary:hover { transform:translateY(-3px); box-shadow:0 15px 25px -8px rgba(59,130,246,0.45); }
+    .btn-outline { border:2px solid #3B82F6; color:#3B82F6; background:transparent; }
+    .btn-outline:hover { background:#3B82F6; color:#fff; transform:translateY(-2px); }
+    .btn-sm { padding:8px 16px; font-size:0.8rem; }
+
+    /* ===== 头部 ===== */
+    header {
+      background:rgba(255,255,255,0.95);
+      backdrop-filter:blur(12px);
+      box-shadow:0 2px 20px rgba(0,0,0,0.05);
+      position:sticky; top:0; z-index:100;
+      border-bottom:1px solid rgba(59,130,246,0.1);
+    }
+    .nav-wrapper {
+      display:flex; justify-content:space-between; align-items:center;
+      padding:14px 0; flex-wrap:wrap; gap:12px;
+    }
+    .logo-main {
+      font-size:24px; font-weight:800;
+      background:linear-gradient(135deg,#0F172A,#3B82F6);
+      -webkit-background-clip:text; background-clip:text; color:transparent;
+    }
+    .logo-main span { background:none; color:#3B82F6; }
+    .logo-chinese {
+      font-size:14px; font-weight:600; color:#3B82F6; letter-spacing:1px; margin-top:2px;
+    }
+    .nav-right { display:flex; align-items:center; gap:20px; }
+    .goog-te-gadget-simple { background:#F1F5F9 !important; border:none !important; border-radius:40px !important; padding:6px 16px !important; font-family:inherit !important; font-size:14px !important; font-weight:600 !important; }
+    .goog-te-gadget-simple .goog-te-menu-value span { color:#1E293B !important; }
+    .goog-te-gadget-simple img { display:none !important; }
+    .goog-te-banner-frame.skiptranslate, .goog-te-balloon-frame { display:none !important; }
+    body { top:0px !important; }
+    nav ul { display:flex; gap:32px; list-style:none; }
+    nav a { font-weight:600; color:#1E293B; text-decoration:none; cursor:pointer; }
+    nav a:hover { color:#2563EB; }
+    .mobile-menu-btn { display:none; background:none; border:none; font-size:28px; cursor:pointer; }
+
+    /* ===== 页面容器（用于法律页面） ===== */
+    .page { display:none; animation:fadePage 0.4s ease; }
+    .page.active { display:block; }
+    @keyframes fadePage { from { opacity:0; transform:translateY(20px); } to { opacity:1; transform:translateY(0); } }
+    .section-anchor { scroll-margin-top:80px; }
+
+    /* ===== Hero ===== */
+    .hero {
+      position:relative;
+      background:linear-gradient(125deg,#0B1120,#1E293B);
+      padding:110px 0 90px;
+      text-align:center;
+      overflow:hidden;
+    }
+    .hero::before {
+      content:''; position:absolute; width:200%; height:200%;
+      background:radial-gradient(circle at 20% 40%, rgba(59,130,246,0.2) 0%, rgba(15,23,42,0) 60%);
+      top:-50%; left:-50%;
+      animation:slowDrift 18s infinite alternate;
+      pointer-events:none;
+    }
+    @keyframes slowDrift { 0%{transform:translate(0%,0%) rotate(0deg);} 100%{transform:translate(8%,6%) rotate(3deg);} }
+    .hero h1 {
+      font-size:clamp(2.2rem,6vw,4rem);
+      margin-bottom:24px;
+      background:linear-gradient(to right,#FFF,#BFDBFE);
+      -webkit-background-clip:text; background-clip:text; color:transparent;
+    }
+    .hero p {
+      font-size:1.2rem; max-width:700px; margin:0 auto 40px; color:#CBD5E1;
+    }
+    .hero .disclaimer {
+      font-size:0.8rem; color:#94A3B8; margin-top:-20px; margin-bottom:30px;
+    }
+
+    /* ===== Trust Bar ===== */
+    .trust-bar { background:white; padding:40px 0; border-bottom:1px solid #E2E8F0; }
+    .trust-items { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:32px; text-align:center; }
+    .trust-item { transition:all 0.25s; padding:8px; border-radius:28px; }
+    .trust-item:hover { transform:translateY(-5px); background:#F1F5F9; }
+    .trust-item i { font-size:36px; color:#3B82F6; margin-bottom:12px; }
+    .counter { font-size:36px; font-weight:800; color:#0F172A; line-height:1; }
+    .fade-up { opacity:0; transform:translateY(30px); transition:opacity 0.7s ease, transform 0.7s ease; }
+    .fade-up.visible { opacity:1; transform:translateY(0); }
+
+    /* ===== Brand Story ===== */
+    .brand-story { padding:80px 0; background:linear-gradient(135deg,#FFFFFF,#F8FAFC); }
+    .brand-grid { display:grid; grid-template-columns:1fr 1fr; gap:50px; align-items:center; }
+    .brand-grid .brand-text h2 { font-size:2.2rem; color:#0F172A; margin-bottom:16px; }
+    .brand-grid .brand-text p { color:#475569; margin-bottom:16px; line-height:1.8; }
+    .brand-grid .brand-text .mission { display:flex; gap:20px; flex-wrap:wrap; border-top:1px solid #E2E8F0; padding-top:24px; margin-top:24px; }
+    .brand-grid .brand-text .mission div span:first-child { font-weight:700; color:#0F172A; display:block; }
+    .brand-grid .brand-text .mission div span:last-child { color:#64748B; font-size:0.9rem; display:block; }
+    .brand-visual { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+    .brand-visual .logo-main-card { background:white; border-radius:20px; padding:20px; box-shadow:0 8px 24px rgba(0,0,0,0.06); text-align:center; grid-column: span 2; }
+    .brand-visual .logo-main-card img { max-width:100%; max-height:120px; object-fit:contain; }
+    .brand-visual .logo-main-card p { font-size:0.8rem; color:#94A3B8; margin-top:8px; }
+    .brand-visual .logo-card { background:white; border-radius:20px; padding:16px; box-shadow:0 8px 24px rgba(0,0,0,0.06); text-align:center; }
+    .brand-visual .logo-card img { max-width:100%; max-height:160px; object-fit:contain; }
+
+    /* ===== Products ===== */
+    .section-header { text-align:center; margin-bottom:40px; }
+    .section-header h2 { font-size:2rem; margin-bottom:12px; }
+    .section-header p { max-width:600px; margin:0 auto; color:#475569; }
+    .product-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:30px; }
+    .product-card { background:white; border-radius:24px; overflow:hidden; box-shadow:0 12px 28px -12px rgba(0,0,0,0.08); transition:all 0.35s; border:1px solid rgba(0,0,0,0.03); }
+    .product-card:hover { transform:translateY(-10px) scale(1.01); box-shadow:0 25px 40px -12px rgba(0,0,0,0.2); }
+    .card-img { height:180px; background:linear-gradient(145deg,#EFF6FF,#E2E8F0); display:flex; align-items:center; justify-content:center; font-size:48px; color:#3B82F6; }
+    .card-body { padding:20px; }
+    .card-body h3 { font-size:1.2rem; margin-bottom:8px; }
+    .card-body p { font-size:0.85rem; color:#475569; margin-bottom:12px; }
+    .specs { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:16px; }
+    .spec { background:#F1F5F9; padding:3px 10px; border-radius:40px; font-size:11px; font-weight:500; }
+    .product-disclaimer { font-size:0.7rem; color:#94A3B8; margin-top:20px; text-align:center; }
+
+    /* ===== Factory ===== */
+    .factory-grid { display:grid; grid-template-columns:1fr 1fr; gap:50px; align-items:center; }
+    .factory-stats { display:flex; gap:24px; margin:32px 0; flex-wrap:wrap; }
+    .stat-card { background:white; border-radius:28px; padding:16px 20px; flex:1; text-align:center; box-shadow:0 6px 14px rgba(0,0,0,0.02); border:1px solid #EFF6FF; }
+    .stat-number { font-size:32px; font-weight:800; color:#3B82F6; }
+    .plus { font-size:32px; font-weight:800; color:#3B82F6; }
+    .factory-img { background:linear-gradient(125deg,#CBD5E1,#E2E8F0); border-radius:36px; height:340px; display:flex; align-items:center; justify-content:center; font-size:52px; color:#1E293B; }
+
+    /* ===== Video ===== */
+    .featured-video { padding:70px 0; background:linear-gradient(135deg,#FFFFFF,#F8FAFC); }
+    .video-wrapper { position:relative; padding-bottom:56.25%; height:0; overflow:hidden; border-radius:28px; box-shadow:0 20px 35px -12px rgba(0,0,0,0.15); background:#000; margin-top:40px; }
+    .video-wrapper iframe { position:absolute; top:0; left:0; width:100%; height:100%; border:none; }
+
+    /* ===== Testimonials ===== */
+    .testimonials { background:linear-gradient(135deg,#FFFFFF,#F8FAFC); padding:70px 0; }
+    .testimonial-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:30px; margin-top:40px; }
+    .testimonial-card { background:white; border-radius:28px; padding:28px; box-shadow:0 12px 28px -8px rgba(0,0,0,0.08); transition:transform 0.3s, box-shadow 0.3s; border:1px solid #EFF6FF; }
+    .testimonial-card:hover { transform:translateY(-6px); box-shadow:0 20px 30px -12px rgba(0,0,0,0.12); }
+    .testimonial-stars { color:#F59E0B; margin-bottom:16px; font-size:18px; letter-spacing:2px; }
+    .testimonial-text { font-size:1rem; line-height:1.6; color:#334155; margin-bottom:20px; font-style:italic; }
+    .testimonial-author { display:flex; align-items:center; gap:12px; border-top:1px solid #E2E8F0; padding-top:18px; }
+    .testimonial-author i { font-size:42px; color:#3B82F6; }
+    .author-info h4 { font-size:1rem; margin-bottom:4px; }
+    .author-info p { font-size:0.8rem; color:#64748B; }
+
+    /* ===== Social ===== */
+    .social-video { padding:60px 0; background:linear-gradient(135deg,#F1F5F9,#EFF6FF); }
+    .video-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:30px; margin-top:40px; }
+    .video-card { background:white; border-radius:28px; overflow:hidden; box-shadow:0 12px 28px -8px rgba(0,0,0,0.1); transition:transform 0.3s ease; }
+    .video-card:hover { transform:translateY(-8px); }
+    .video-card-body { padding:20px; text-align:center; }
+    .video-card-body h3 { font-size:1.3rem; margin-bottom:8px; }
+    .social-link { display:inline-flex; align-items:center; gap:8px; margin-top:12px; background:#F1F5F9; padding:8px 20px; border-radius:40px; color:#1E293B; text-decoration:none; font-weight:600; transition:0.2s; }
+    .social-link i { font-size:18px; }
+    .social-link:hover { background:#3B82F6; color:white; transform:translateY(-2px); }
+
+    /* ===== Contact ===== */
+    .contact { background:linear-gradient(115deg,#F8FAFC,#EFF6FF); border-radius:48px 48px 0 0; margin-top:20px; }
+    .contact-grid { display:grid; grid-template-columns:1fr 1fr; gap:50px; }
+    .method { display:flex; align-items:center; gap:14px; margin-bottom:20px; background:white; padding:12px 20px; border-radius:60px; transition:0.2s; }
+    .method i { font-size:22px; color:#3B82F6; width:32px; }
+    .method:hover { transform:translateX(8px); background:#FFFFFF; box-shadow:0 8px 16px -8px rgba(0,0,0,0.08); }
+    .method a { color:inherit; text-decoration:none; }
+    .method a:hover { text-decoration:underline; }
+    form { background:white; padding:32px; border-radius:36px; box-shadow:0 20px 35px -12px rgba(0,0,0,0.1); }
+    .form-group { margin-bottom:16px; }
+    .form-group label { display:block; margin-bottom:6px; font-weight:500; font-size:14px; }
+    .form-group input, .form-group select, .form-group textarea { width:100%; border-radius:18px; padding:14px 18px; border:1.5px solid #E2E8F0; transition:all 0.2s; background:#FAFDFF; font-family:inherit; }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color:#3B82F6; outline:none; box-shadow:0 0 0 3px rgba(59,130,246,0.2); transform:scale(1.01); }
+    .checkbox-group { display:flex; align-items:flex-start; gap:10px; margin-top:8px; }
+    .checkbox-group input[type="checkbox"] { width:18px; height:18px; margin-top:2px; flex-shrink:0; }
+    .checkbox-group label { font-size:0.85rem; color:#475569; font-weight:400; }
+    .submit-btn { border-radius:40px; background:linear-gradient(95deg,#3B82F6,#2563EB); font-weight:700; letter-spacing:0.5px; width:100%; padding:14px; color:white; border:none; cursor:pointer; transition:0.2s; }
+    .submit-btn:hover { opacity:0.9; transform:translateY(-2px); }
+
+    /* ===== Footer ===== */
+    footer { background:#0F172A; border-top:1px solid #2D3A5E; color:#94A3B8; }
+    .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:30px; padding:40px 0 30px; }
+    .footer-grid h4 { color:white; margin-bottom:16px; font-size:1rem; }
+    .footer-grid ul { list-style:none; }
+    .footer-grid ul li { margin-bottom:8px; }
+    .footer-grid a { color:#94A3B8; text-decoration:none; cursor:pointer; }
+    .footer-grid a:hover { color:#3B82F6; }
+    .brand-note { font-size:0.75rem; opacity:0.7; margin-top:8px; max-width:300px; }
+    .footer-bottom { text-align:center; padding:20px 0; border-top:1px solid #2D3A5E; color:#62748e; font-size:0.8rem; }
+    .footer-legal-links { display:flex; gap:20px; justify-content:center; margin-top:10px; flex-wrap:wrap; }
+    .footer-legal-links a { color:#94A3B8; text-decoration:none; font-size:0.8rem; cursor:pointer; }
+    .footer-legal-links a:hover { color:#3B82F6; }
+
+    /* ===== Cookie Consent ===== */
+    #cookie-consent { position:fixed; bottom:0; left:0; right:0; background:#1E293B; color:#E2E8F0; padding:20px 24px; z-index:9999; display:none; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px; box-shadow:0 -4px 20px rgba(0,0,0,0.3); }
+    #cookie-consent.show { display:flex; }
+    #cookie-consent p { font-size:0.9rem; max-width:70%; margin:0; }
+    #cookie-consent a { color:#3B82F6; cursor:pointer; }
+    .cookie-buttons { display:flex; gap:12px; flex-wrap:wrap; }
+    .btn-cookie-accept { background:#3B82F6; color:white; border:none; border-radius:40px; padding:8px 20px; font-size:0.85rem; cursor:pointer; }
+    .btn-cookie-accept:hover { background:#2563EB; }
+    .btn-cookie-necessary { background:transparent; color:#E2E8F0; border:1px solid #64748B; border-radius:40px; padding:8px 20px; font-size:0.85rem; cursor:pointer; }
+    .btn-cookie-necessary:hover { background:#334155; }
+
+    /* ===== Legal Pages ===== */
+    .legal-content { padding:50px 0; background:white; border-radius:20px; margin:30px 0; box-shadow:0 4px 20px rgba(0,0,0,0.05); }
+    .legal-content h1 { font-size:2.2rem; margin-bottom:20px; }
+    .legal-content h2 { font-size:1.5rem; margin-top:30px; margin-bottom:15px; }
+    .legal-content ul { margin:15px 0 15px 20px; }
+    .legal-content .note-italic { color:#475569; font-style:italic; font-size:0.95rem; }
+    .legal-content .highlight-box { background:#F8FAFC; border-left:4px solid #3B82F6; padding:16px 20px; margin:20px 0; border-radius:0 8px 8px 0; }
+    .back-home { display:inline-block; margin-bottom:20px; color:#3B82F6; font-weight:600; cursor:pointer; }
+    .back-home:hover { text-decoration:underline; }
+
+    /* ===== 状态提示 ===== */
+    #translate-status { font-size:0.8rem; color:#94A3B8; margin-left:8px; }
+    #translate-status.error { color:#ef4444; }
+    #translate-status.success { color:#10B981; }
+
+    /* ===== Responsive ===== */
+    @media (max-width:992px){
+      .product-grid { grid-template-columns:repeat(2,1fr); }
+      .footer-grid { grid-template-columns:1fr 1fr; }
+      .brand-grid { grid-template-columns:1fr; }
+      .brand-visual { grid-template-columns:1fr 1fr; }
+      .brand-visual .logo-main-card { grid-column:span 2; }
+    }
+    @media (max-width:768px){
+      .mobile-menu-btn { display:block; }
+      nav ul { display:none; position:absolute; top:100%; left:0; right:0; background:white; flex-direction:column; padding:20px; box-shadow:0 12px 20px rgba(0,0,0,0.1); border-radius:0 0 24px 24px; }
+      nav ul.active { display:flex; }
+      .factory-grid, .contact-grid { grid-template-columns:1fr; }
+      .hero { padding:70px 0; }
+      .product-grid { grid-template-columns:1fr; }
+      .video-grid, .testimonial-grid { grid-template-columns:1fr; }
+      .footer-grid { grid-template-columns:1fr; }
+      .brand-grid .brand-text h2 { font-size:1.6rem; }
+      .brand-visual { grid-template-columns:1fr; }
+      .brand-visual .logo-main-card { grid-column:span 1; }
+      #cookie-consent p { max-width:100%; }
+      #cookie-consent { flex-direction:column; align-items:stretch; }
+    }
+    .skiptranslate iframe { display:none; }
+    .notranslate { transition:none; }
+  </style>
+</head>
+<body>
+<!-- ===== HEADER ===== -->
+<header>
+  <div class="container nav-wrapper">
+    <div>
+      <div class="logo-main notranslate">GTFI · <span>Great Third Front Industry</span></div>
+      <div class="logo-chinese notranslate">大三线工业</div>
+    </div>
+    <div class="nav-right">
+      <div id="google_translate_element" style="display:inline-block;"></div>
+      <span id="translate-status">Loading...</span>
+      <button class="mobile-menu-btn" onclick="toggleMenu()"><i class="fas fa-bars"></i></button>
+    </div>
+    <nav>
+      <ul id="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#brand">Brand</a></li>
+        <li><a href="#factory">OEM & Factory</a></li>
+        <li><a href="#featured-video">Video</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#social">Social</a></li>
+        <li><a href="#contact">Inquiry</a></li>
+        <li style="border-left:1px solid #E2E8F0; padding-left:16px;"><a onclick="showPage('privacy')">Privacy</a></li>
+        <li><a onclick="showPage('terms')">Terms</a></li>
+        <li><a onclick="showPage('warranty')">Warranty</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero section-anchor" id="hero">
+  <div class="container">
+    <h1>One-Stop Solution for Industrial & Agricultural Equipment</h1>
+    <p>Specialized in the R&D and supply of diesel engines, generator sets, off-road lights, welding machines, water pumps, industrial fans, drones, UAV transport vehicles, bearings, and industrial wiring harnesses for industrial and agricultural applications. With factory-direct pricing, all products are CE/ROHS certified, and we offer customized OEM services with efficient, reliable 24/7 response.</p>
+    <div class="disclaimer">* Note: All prices exclude import duties, taxes, and customs clearance fees. Buyers are responsible for verifying local import requirements.</div>
+    <div class="hero-btns">
+      <a href="#products" class="btn btn-primary" onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})"><i class="fas fa-tools"></i> Browse Products</a>
+      <a href="#contact" class="btn btn-outline" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})"><i class="fas fa-paper-plane"></i> Request Quote</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TRUST BAR ===== -->
+<section class="trust-bar">
+  <div class="container trust-items">
+    <div class="trust-item"><i class="fas fa-certificate"></i><div class="counter" data-target="12">0</div><h4>Certifications</h4><p>CE · RoHS · ISO</p></div>
+    <div class="trust-item"><i class="fas fa-microchip"></i><div class="counter" data-target="150">0</div><h4>OEM/ODM Solutions</h4><p>Custom design & branding</p></div>
+    <div class="trust-item"><i class="fas fa-globe-americas"></i><div class="counter" data-target="58">0</div><h4>Export Markets</h4><p>ASEAN · EU · Middle East · North America · Africa</p></div>
+    <div class="trust-item"><i class="fas fa-clock"></i><div class="counter" data-target="24">0</div><h4>Fast Response</h4><p>24h professional team</p></div>
+  </div>
+</section>
+
+<!-- ===== BRAND STORY ===== -->
+<section class="brand-story section-anchor" id="brand">
+  <div class="container">
+    <div class="brand-grid">
+      <div class="brand-text">
+        <div style="display:flex; align-items:center; gap:12px; margin-bottom:16px;">
+          <span style="background:#DBEAFE; color:#1E40AF; padding:4px 16px; border-radius:30px; font-size:0.8rem; font-weight:600;">BRAND ORIGIN</span>
+        </div>
+        <h2>GTFI · Great Third Front Industry</h2>
+        <p><strong>GTFI</strong> stands for <strong>Great Third Front Industry</strong>. Our brand originates from the national inland industrial development initiative known as the <strong>Great Third Front Construction</strong>, which was officially initiated in 1964 and reached its large-scale construction peak in 1965.</p>
+        <p>To consolidate national industrial security, numerous metallurgical, machinery and heavy manufacturing factories were relocated and newly constructed in China's inland central and western regions. Decades of solid heavy industry accumulation formed a set of strict processing standards and persistent craft spirit.</p>
+        <p><strong>We inherit this industrial heritage</strong>, focusing on reliable mechanical manufacturing and precision processing for global industrial clients.</p>
+        <div class="mission">
+          <div><span>INHERITING</span><span>Industrial Heritage</span></div>
+          <div><span>FOCUSING ON</span><span>Precision Manufacturing</span></div>
+          <div><span>SERVING</span><span>Global Industry</span></div>
+        </div>
+      </div>
+      <div class="brand-visual">
+        <div class="logo-main-card">
+          <img src="images/LOGO和名称.jpg" alt="GTFI Logo">
+          <p>GTFI · Great Third Front Industry · 大三线工业</p>
+        </div>
+        <div class="logo-card">
+          <img src="images/LOGO介绍.jpg" alt="Brand Origin">
+        </div>
+        <div class="logo-card">
+          <img src="images/LOGO合集.jpg" alt="Logo Meaning">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PRODUCTS ===== -->
+<section class="products section-anchor" id="products" style="padding:80px 0;">
+  <div class="container">
+    <div class="section-header fade-up">
+      <h2>Our Product Portfolio <i class="fas fa-cogs" style="color:#3B82F6;"></i></h2>
+      <p>High-quality industrial components and equipment for global B2B buyers. Custom specifications available.</p>
+    </div>
+    <div class="product-grid">
+      <!-- 1. 履带运输车 -->
+      <div class="product-card fade-up">
+        <div class="card-img"><i class="fas fa-tractor fa-3x"></i></div>
+        <div class="card-body">
+          <h3>履带运输车</h3>
+          <p>工地·山林·农业非铺装路面物料运输，1.5-5吨载重，工程履带底盘。</p>
+          <div class="specs"><span class="spec">1.5-5T</span><span class="spec">工程履带</span><span class="spec">液压自卸</span></div>
+          <a href="tracked-transporter.html" class="btn btn-outline" style="width:100%">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <!-- 2. 微型挖掘机 -->
+      <div class="product-card fade-up">
+        <div class="card-img"><i class="fas fa-digging fa-3x"></i></div>
+        <div class="card-body">
+          <h3>微型挖掘机</h3>
+          <p>农场·工地·室内破碎作业，紧凑灵活，高效动力。</p>
+          <div class="specs"><span class="spec">Coming Soon</span></div>
+          <a href="coming-soon.html" class="btn btn-outline" style="width:100%">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <!-- 3. 综合发电系统 -->
+      <div class="product-card fade-up">
+        <div class="card-img"><i class="fas fa-bolt fa-3x"></i></div>
+        <div class="card-body">
+          <h3>综合发电系统</h3>
+          <p>家用燃油·工业机组·光伏·风力发电，全场景电力解决方案。</p>
+          <div class="specs"><span class="spec">Coming Soon</span></div>
+          <a href="coming-soon.html" class="btn btn-outline" style="width:100%">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <!-- 4. 动力泵阀系列 -->
+      <div class="product-card fade-up">
+        <div class="card-img"><i class="fas fa-water fa-3x"></i></div>
+        <div class="card-body">
+          <h3>动力泵阀系列</h3>
+          <p>柴油机·水泵·工业阀门，动力与流体控制一体化。</p>
+          <div class="specs"><span class="spec">Coming Soon</span></div>
+          <a href="coming-soon.html" class="btn btn-outline" style="width:100%">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <!-- 5. 工业线缆 -->
+      <div class="product-card fade-up">
+        <div class="card-img"><i class="fas fa-plug fa-3x"></i></div>
+        <div class="card-body">
+          <h3>工业线缆</h3>
+          <p>矿山·港口·工程·工厂专用，耐磨损，高可靠性。</p>
+          <div class="specs"><span class="spec">Coming Soon</span></div>
+          <a href="coming-soon.html" class="btn btn-outline" style="width:100%">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <!-- 6. 电焊机全系列 -->
+      <div class="product-card fade-up">
+        <div class="card-img"><i class="fas fa-fire fa-3x"></i></div>
+        <div class="card-body">
+          <h3>电焊机全系列</h3>
+          <p>焊机·焊材·自动焊接机，全系列工业焊接解决方案。</p>
+          <div class="specs"><span class="spec">Coming Soon</span></div>
+          <a href="coming-soon.html" class="btn btn-outline" style="width:100%">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <!-- 7. 工业空调 -->
+      <div class="product-card fade-up">
+        <div class="card-img"><i class="fas fa-snowflake fa-3x"></i></div>
+        <div class="card-body">
+          <h3>工业空调</h3>
+          <p>可移动·大风量·节能·多用途，工业环境温控专家。</p>
+          <div class="specs"><span class="spec">Coming Soon</span></div>
+          <a href="coming-soon.html" class="btn btn-outline" style="width:100%">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <!-- 8. 工业风扇 -->
+      <div class="product-card fade-up">
+        <div class="card-img"><i class="fas fa-fan fa-3x"></i></div>
+        <div class="card-body">
+          <h3>工业风扇</h3>
+          <p>工厂·健身房·超市·户外活动，大风量散热通风。</p>
+          <div class="specs"><span class="spec">Coming Soon</span></div>
+          <a href="coming-soon.html" class="btn btn-outline" style="width:100%">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <!-- 9. 户外LED灯 -->
+      <div class="product-card fade-up">
+        <div class="card-img"><i class="fas fa-lightbulb fa-3x"></i></div>
+        <div class="card-body">
+          <h3>户外LED灯</h3>
+          <p>工程车·越野载具·户外照明，高亮耐用防水防震。</p>
+          <div class="specs"><span class="spec">Coming Soon</span></div>
+          <a href="coming-soon.html" class="btn btn-outline" style="width:100%">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="product-disclaimer">* All products are subject to applicable export control laws. Please check local import regulations before ordering.</div>
+  </div>
+</section>
+
+<!-- ===== FACTORY ===== -->
+<section class="factory section-anchor" id="factory" style="padding:80px 0;">
+  <div class="container factory-grid">
+    <div class="factory-img fade-up"><i class="fas fa-industry fa-5x"></i> <span style="margin-left:16px; font-size:1rem; background:rgba(0,0,0,0.1); padding:6px 14px; border-radius:40px;">ISO9001:2015</span></div>
+    <div class="factory-text fade-up">
+      <h2><i class="fas fa-hard-hat"></i> Direct from Manufacturing Hub</h2>
+      <p>Integrated production lines for engines, generators, lighting, and wiring. 100% quality control, in-house testing, and global logistics support.</p>
+      <div class="factory-stats">
+        <div class="stat-card"><div><span class="stat-number" data-target="25500">0</span><span class="plus">+</span></div><div>㎡ Production Base</div></div>
+        <div class="stat-card"><div><span class="stat-number" data-target="200">0</span><span class="plus">+</span></div><div>Export Partners</div></div>
+        <div class="stat-card"><div class="stat-number">0-3</div><div>Years Factory Warranty</div></div>
+      </div>
+      <ul class="features-list" style="list-style:none; margin:20px 0;">
+        <li><i class="fas fa-check-circle" style="color:#10B981;"></i> Sample orders & mixed containers supported (MOQ negotiable)</li>
+        <li><i class="fas fa-check-circle" style="color:#10B981;"></i> Free logo customization & private labeling</li>
+        <li><i class="fas fa-check-circle" style="color:#10B981;"></i> 24h technical drawing confirmation & fast prototyping</li>
+        <li><i class="fas fa-check-circle" style="color:#10B981;"></i> <strong>OEM Disclaimer:</strong> We do not undertake orders for counterfeit products or orders that infringe third-party patents/trademarks.</li>
+      </ul>
+      <a href="#contact" class="btn btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})"><i class="fas fa-file-pdf"></i> Download Corporate Catalog</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== VIDEO ===== -->
+<section class="featured-video section-anchor" id="featured-video">
+  <div class="container">
+    <div class="section-header fade-up">
+      <h2>Feature Video <i class="fas fa-play-circle" style="color:#3B82F6;"></i></h2>
+      <p>Watch our product demonstration and see the quality in action.</p>
+    </div>
+    <div class="video-wrapper fade-up">
+      <iframe src="https://www.youtube-nocookie.com/embed/dpM46FR2ku4?si=AzCm1sG0X9_7xEUq&rel=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="testimonials section-anchor" id="testimonials">
+  <div class="container">
+    <div class="section-header fade-up">
+      <h2>What Our Customers Say <i class="fas fa-star" style="color:#F59E0B;"></i></h2>
+      <p>Trusted by global distributors and engineering firms. Real feedback from real clients.</p>
+    </div>
+    <div class="testimonial-grid">
+      <div class="testimonial-card fade-up"><div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><div class="testimonial-text">“GTFI's diesel engines and generators have been powering our construction fleet for two years. Incredible reliability and after-sales support.”</div><div class="testimonial-author"><i class="fas fa-user-circle"></i><div class="author-info"><h4>Carlos Mendez</h4><p>Procurement Manager, Mexico</p></div></div></div>
+      <div class="testimonial-card fade-up"><div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><div class="testimonial-text">“The custom wiring harnesses they made for our automation line were perfect. Fast turnaround and excellent quality.”</div><div class="testimonial-author"><i class="fas fa-user-circle"></i><div class="author-info"><h4>Li Wei</h4><p>Engineering Director, China</p></div></div></div>
+      <div class="testimonial-card fade-up"><div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div><div class="testimonial-text">“We sourced off-road lights and bearings from them. Competitive pricing and they always reply within hours.”</div><div class="testimonial-author"><i class="fas fa-user-circle"></i><div class="author-info"><h4>Ahmed Al-Rashid</h4><p>Off-road Retailer, UAE</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SOCIAL ===== -->
+<section class="social-video section-anchor" id="social">
+  <div class="container">
+    <div class="section-header fade-up">
+      <h2>Follow Us on Social Media <i class="fas fa-hashtag" style="color:#3B82F6;"></i></h2>
+      <p>Watch product demos, factory tours, and industry updates on our official channels.</p>
+    </div>
+    <div class="video-grid">
+      <div class="video-card fade-up"><div class="card-img" style="height:160px;"><i class="fab fa-youtube fa-4x" style="color:#FF0000;"></i></div><div class="video-card-body"><h3><i class="fab fa-youtube"></i> YouTube</h3><p>Product showcases, installation guides.</p><a href="https://www.youtube.com/@GTFIndustry" target="_blank" class="social-link"><i class="fab fa-youtube"></i> Visit Channel</a></div></div>
+      <div class="video-card fade-up"><div class="card-img" style="height:160px;"><i class="fab fa-facebook fa-4x" style="color:#1877F2;"></i></div><div class="video-card-body"><h3><i class="fab fa-facebook"></i> Facebook</h3><p>Community updates, customer reviews.</p><a href="https://www.facebook.com/GTFIndustry" target="_blank" class="social-link"><i class="fab fa-facebook"></i> Follow us</a></div></div>
+      <div class="video-card fade-up"><div class="card-img" style="height:160px;"><i class="fab fa-tiktok fa-4x"></i></div><div class="video-card-body"><h3><i class="fab fa-tiktok"></i> TikTok</h3><p>Short clips of equipment in action.</p><a href="https://www.tiktok.com/@gtfindustry" target="_blank" class="social-link"><i class="fab fa-tiktok"></i> Follow on TikTok</a></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="contact section-anchor" id="contact">
+  <div class="container contact-grid">
+    <div class="contact-info fade-up">
+      <h2>Start Global Sourcing Today</h2>
+      <p>Tell us your target market, required products, and estimated volume. A sales engineer will reply within 24 hours with a tailored quote and solution.</p>
+      <div class="contact-methods">
+        <div class="method"><i class="fas fa-envelope"></i><a href="mailto:fuba6830@gmail.com">fuba6830@gmail.com</a></div>
+        <div class="method"><i class="fab fa-whatsapp"></i><a href="https://wa.me/8618710873319" target="_blank">WhatsApp: +86 187 1087 3319</a></div>
+        <div class="method"><i class="fas fa-map-marker-alt"></i><span>中国重庆两江新区工业园中心 (Chongqing Liangjiang New Area Industrial Park Center, China)</span></div>
+      </div>
+    </div>
+    <form id="inquiry-form" action="https://formspree.io/f/xqkrgvda" method="POST" class="fade-up">
+      <input type="hidden" name="_subject" value="GTFI Inquiry">
+      <div class="form-group"><label>Full Name *</label><input type="text" name="name" required placeholder="Your name / Company"></div>
+      <div class="form-group"><label>Company Name</label><input type="text" name="company" placeholder="Company name"></div>
+      <div class="form-group"><label>Email Address *</label><input type="email" name="email" required placeholder="sales@company.com"></div>
+      <div class="form-group"><label>WhatsApp / Phone</label><input type="text" name="phone" placeholder="+86 123 4567"></div>
+      <div class="form-group"><label>Product Interest *</label><select name="product" required><option value="">Select product</option><option>履带运输车</option><option>微型挖掘机</option><option>综合发电系统</option><option>动力泵阀系列</option><option>工业线缆</option><option>电焊机全系列</option><option>工业空调</option><option>工业风扇</option><option>户外LED灯</option><option>Custom OEM Project</option></select></div>
+      <div class="form-group"><label>Est. Quantity / Target Market</label><input type="text" name="quantity" placeholder="e.g., 200 units, Europe"></div>
+      <div class="form-group"><label>Additional Requirements</label><textarea name="message" rows="3" placeholder="Certifications, custom specifications, sample request..."></textarea></div>
+      <div class="checkbox-group">
+        <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+        <label for="newsletter">I agree to receive product updates and industry news via email (you can unsubscribe at any time).</label>
+      </div>
+      <button type="submit" class="submit-btn"><i class="fas fa-paper-plane"></i> Submit Inquiry (Quote in 24h)</button>
+    </form>
+  </div>
+</section>
+
+<!-- ===== LEGAL PAGES（占位） ===== -->
+<div id="page-privacy" class="page">
+  <div class="container">
+    <div class="legal-content">
+      <a class="back-home" onclick="showPage('home')">← Back to Home</a>
+      <h1>Privacy Policy</h1>
+      <p><strong>Last Updated:</strong> June 2025</p>
+      <h2>1. Information We Collect</h2>
+      <p>We collect the following types of personal data when you interact with our website...</p>
+    </div>
+  </div>
+</div>
+<div id="page-terms" class="page">
+  <div class="container">
+    <div class="legal-content">
+      <a class="back-home" onclick="showPage('home')">← Back to Home</a>
+      <h1>Terms of Service</h1>
+      <p><strong>Last Updated:</strong> June 2025</p>
+    </div>
+  </div>
+</div>
+<div id="page-warranty" class="page">
+  <div class="container">
+    <div class="legal-content">
+      <a class="back-home" onclick="showPage('home')">← Back to Home</a>
+      <h1>Warranty & After-Sales Policy</h1>
+      <p><strong>Last Updated:</strong> June 2025</p>
+    </div>
+  </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4 style="color:white;">GTFI · <span style="color:#3B82F6;">Great Third Front Industry</span></h4>
+        <p style="color:#94A3B8; margin-top:8px;" class="notranslate">大三线工业</p>
+        <div class="brand-note notranslate" style="color:#94A3B8; font-size:0.75rem; max-width:300px;">
+          Inheriting industrial heritage from China's Great Third Front Construction (1964–1980s).<br>
+          （传承中国大三线建设工业遗产，1964–1980年代）
+        </div>
+        <div style="margin-top:12px; font-size:0.7rem; color:#62748e;">GTFI · Great Third Front Industry</div>
+        <div style="margin-top:12px; font-size:0.75rem; color:#94A3B8;">
+          <strong>Address:</strong> 中国重庆两江新区工业园中心 (Chongqing Liangjiang New Area Industrial Park Center, China)<br>
+          <strong>Tel:</strong> +86 187 1087 3319<br>
+          <strong>Business License:</strong> 91500100MA5XXXXXX
+        </div>
+      </div>
+      <div>
+        <h4 style="color:white;">Quick Links</h4>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#brand">Brand</a></li>
+          <li><a href="#factory">OEM & Factory</a></li>
+          <li><a href="#featured-video">Video</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#social">Social Media</a></li>
+          <li><a href="#contact">Inquiry</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 style="color:white;">Legal</h4>
+        <ul>
+          <li><a onclick="showPage('privacy')">Privacy Policy</a></li>
+          <li><a onclick="showPage('terms')">Terms of Service</a></li>
+          <li><a onclick="showPage('warranty')">Warranty Policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 style="color:white;">Certifications</h4>
+        <ul>
+          <li style="color:#94A3B8;">CE / RoHS / ISO9001</li>
+          <li style="color:#94A3B8;">EPA / Euro5</li>
+          <li style="color:#94A3B8;">IP68 Waterproof</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2025 GTFI · Great Third Front Industry (大三线工业) — Inheriting Industrial Heritage · Serving Global Industry</div>
+      <div class="footer-legal-links">
+        <a onclick="showPage('privacy')">Privacy Policy</a>
+        <a onclick="showPage('terms')">Terms of Service</a>
+        <a onclick="showPage('warranty')">Warranty Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== COOKIE CONSENT ===== -->
+<div id="cookie-consent" class="show">
+  <p>We use cookies to improve your experience. <a onclick="showPage('privacy')" style="cursor:pointer;">Learn more</a> about our privacy practices. You can accept all cookies or only necessary ones.</p>
+  <div class="cookie-buttons">
+    <button class="btn btn-cookie-necessary" onclick="setCookieConsent('necessary')">Necessary Only</button>
+    <button class="btn btn-cookie-accept" onclick="setCookieConsent('all')">Accept All</button>
+  </div>
+</div>
+
+<script>
+  function showPage(pageId) {
+    document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+    var target=document.getElementById('page-'+pageId);
+    if(target){ target.classList.add('active'); window.scrollTo({top:0,behavior:'smooth'}); }
+    var nav=document.getElementById('nav-links'); if(nav) nav.classList.remove('active');
+  }
+  function toggleMenu(){ document.getElementById('nav-links').classList.toggle('active'); }
+
+  (function(){
+    var statusEl=document.getElementById('translate-status');
+    if(window.location.protocol==='file:'){ statusEl.textContent='⚠️ Translate unavailable in local preview'; statusEl.className='error'; return; }
+    statusEl.textContent='Loading...';
+    var script=document.createElement('script');
+    script.src='//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
+    script.onload=function(){ statusEl.textContent='✓ Translate ready'; statusEl.className='success'; };
+    script.onerror=function(){ statusEl.textContent='⚠️ Translate failed to load'; statusEl.className='error'; };
+    document.head.appendChild(script);
+  })();
+  window.googleTranslateElementInit=function(){
+    new google.translate.TranslateElement({pageLanguage:'en', includedLanguages:'en,zh-CN,es,ar,fr,ru,pt,ja', layout:google.translate.TranslateElement.InlineLayout.SIMPLE, autoDisplay:false}, 'google_translate_element');
+    document.querySelectorAll('.notranslate').forEach(el=>el.classList.add('notranslate'));
+  };
+
+  var tawkLoaded=false;
+  function loadTawkTo(){
+    if(tawkLoaded) return;
+    tawkLoaded=true;
+    var s1=document.createElement("script"), s0=document.getElementsByTagName("script")[0];
+    s1.async=true;
+    s1.src='https://embed.tawk.to/YOUR_PROPERTY_ID/YOUR_WIDGET_ID';
+    s1.charset='UTF-8';
+    s1.setAttribute('crossorigin','*');
+    s0.parentNode.insertBefore(s1,s0);
+  }
+  setTimeout(loadTawkTo,3000);
+  window.addEventListener('scroll', function checkScroll(){
+    var scrollPercent=(window.scrollY+window.innerHeight)/document.documentElement.scrollHeight;
+    if(scrollPercent>0.7){ loadTawkTo(); window.removeEventListener('scroll',checkScroll); }
+  });
+
+  function setCookieConsent(type){
+    document.getElementById('cookie-consent').classList.remove('show');
+    document.cookie="cookie_consent="+type+"; path=/; max-age=31536000";
+  }
+  if(document.cookie.indexOf('cookie_consent=')>-1) document.getElementById('cookie-consent').classList.remove('show');
+
+  var counters=document.querySelectorAll('.counter, .stat-number');
+  function startCounting(el){
+    var target=parseInt(el.getAttribute('data-target'));
+    if(isNaN(target)) return;
+    var current=0, step=Math.ceil(target/50);
+    function update(){ current+=step; if(current>=target){ el.innerText=target; return; } el.innerText=current; requestAnimationFrame(()=>setTimeout(update,20)); }
+    update();
+  }
+  var observerOptions={ threshold:0.2, rootMargin:"0px 0px -40px 0px" };
+  var observer=new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        entry.target.classList.add('visible');
+        if((entry.target.classList.contains('counter')||entry.target.classList.contains('stat-number'))&&!entry.target.dataset.animated){
+          startCounting(entry.target);
+          entry.target.dataset.animated='true';
+        }
+        observer.unobserve(entry.target);
+      }
+    });
+  }, observerOptions);
+  document.querySelectorAll('.fade-up, .counter, .stat-number, .product-card, .section-header, .factory-text, .factory-img, .contact-info, form, .testimonial-card, .video-card, .brand-text, .brand-visual').forEach(function(el){
+    el.classList.add('fade-up');
+    observer.observe(el);
+  });
+  window.addEventListener('load', function(){
+    setTimeout(function(){
+      document.querySelectorAll('.fade-up').forEach(function(el){
+        var rect=el.getBoundingClientRect();
+        if(rect.top<window.innerHeight-80) el.classList.add('visible');
+      });
+    },150);
+  });
+  setInterval(function(){
+    var iframe=document.querySelector('.goog-te-banner-frame');
+    if(iframe) iframe.style.display='none';
+    document.body.style.top='0px';
+  },1000);
+</script>
+</body>
+</html>
